@@ -1,0 +1,150 @@
+{
+  "id": 30,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "epsom-salt-golf-ball-balance-test",
+  "primaryKeyword": "epsom salt golf ball balance test",
+  "secondaryKeywords": [
+    "epsom salt golf ball balance test",
+    "Check-Go Pro Sweet Spot Finder",
+    "Line M Up Pro Stencil",
+    "US golf ball guide"
+  ],
+  "title": "How to Do the Epsom Salt Golf Ball Float Test",
+  "metaDescription": "Step-by-step home water-salt ratio to locate the heavy side of any golf ball, mark its balanced axis, and inspect budget boxes for core defects.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1279,
+  "readTimeMinutes": 6,
+  "directAnswer": "Dissolve 1 to 1.25 cups of plain Epsom salt into 2 cups (16 oz) of warm tap water until the solution reaches roughly 1.15 g/cm³ density and floats a golf ball. Spin the submerged ball gently: an off-center core settles with the exact same spot pointing straight up every time, letting you mark its balanced equator for straighter putts.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Check-Go Pro Sweet Spot Finder",
+    "Line M Up Pro Stencil"
+  ],
+  "comparisonTable": {
+    "caption": "Epsom Salt Float Test vs. Mechanical Balance Finders by Ball Tier",
+    "headers": [
+      "Test Method",
+      "Setup Cost",
+      "Time Per Dozen",
+      "Best For",
+      "Typical Eccentricity Findings"
+    ],
+    "rows": [
+      [
+        "Epsom Salt Float Bath",
+        "$4–$6 (drugstore salt)",
+        "12–15 minutes",
+        "Checking core defects & marking heavy pole",
+        "Flags obvious off-center cores on budget boxes"
+      ],
+      [
+        "Check-Go Pro Sweet Spot Finder",
+        "~$34.99 (motorized)",
+        "4–6 minutes",
+        "Finding dynamic spin equator quickly",
+        "Marks stable rotational equator for putting & tee shots"
+      ],
+      [
+        "Table Salt Saturation Bath",
+        "$2–$3 (kosher/table salt)",
+        "15–20 minutes",
+        "Quick float backup when out of Epsom salt",
+        "Works well, though leaves cloudier residue"
+      ],
+      [
+        "Calipers + Digital Scale Only",
+        "$15–$25",
+        "8–10 minutes",
+        "Catching out-of-round covers & soaked cores",
+        "Measures total weight (max 45.93g), not internal core shift"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-golf-balls-have-a-heavy-side",
+      "heading": "Why Budget and Even Mid-Tier Balls Can Be Off-Center",
+      "paragraphs": [
+        "A USGA-conforming golf ball cannot weigh more than 1.620 ounces (45.93 grams) or measure smaller than 1.680 inches (42.67 mm) in diameter, putting its specific gravity right around 1.12 to 1.13 g/cm³—slightly denser than plain tap water (1.00 g/cm³). During high-volume injection molding, the inner rubber core must sit dead center inside the mantle and outer cover mold.",
+        "Premium tour models like the Titleist Pro V1 ($54.99/dz) and TaylorMade TP5 undergo X-ray concentricity checks at the factory, yet budget $15-to-$24 two-piece boxes (such as Top-Flite XL, Pinnacle Rush, or older value batches) occasionally let slight core shift slip past quality control. When one hemisphere is even 0.2 grams heavier than the other, a 12-foot putt rolled across fast bentgrass greens can drift half an inch off your intended start line, and driver spin becomes slightly less predictable."
+      ],
+      "bullets": [
+        "Core shift happens when molten ionomer injection pressure nudges a soft polybutadiene core slightly off-axis inside the mold cavity.",
+        "Two-piece balls under $20/dozen show noticeably wider balance variance than X-rayed $50+ tour balls.",
+        "Testing takes 60 seconds per ball and requires zero permanent alterations."
+      ]
+    },
+    {
+      "id": "exact-water-and-epsom-salt-ratio",
+      "heading": "Exact Water-to-Epsom-Salt Ratio and Step-by-Step Setup",
+      "paragraphs": [
+        "Dissolving magnesium sulfate (plain unscented Epsom salt) boosts water density above 1.15 g/cm³ without turning cloudy like cheap iodized table salt. Grab a clear 20-ounce pint glass or wide-mouth Mason jar so you can watch the ball settle from eye level without it touching the sides.",
+        "Pour 2 cups (16 ounces) of hot tap water into the glass, then stir in 1 full cup of Epsom salt for 45 to 60 seconds until the crystals dissolve completely. Drop one clean, dry golf ball into the solution. If it sinks straight to the bottom, stir in another 2 to 4 tablespoons of Epsom salt (bringing the total near 1.25 cups) until the ball bobs comfortably near the surface with roughly a dime-sized cap poking above the waterline."
+      ],
+      "bullets": [
+        "1. Heat 2 cups (16 oz) of tap water until warm to hot—hot water dissolves magnesium sulfate three times faster.",
+        "2. Stir in 1 to 1.25 cups of plain Epsom salt until the water clears and the ball floats cleanly off the bottom.",
+        "3. Tap or spin the ball gently with a finger, wait 8 to 10 seconds for motion to stop, and dot the exact top center with a fine-tip Sharpie.",
+        "4. Push the ball underwater and spin it 180 degrees twice more; a severely unbalanced ball snaps back to the exact same Sharpie dot every single time."
+      ],
+      "proTip": "Always test balls with zero mud or wet grass clinging to the dimples, and rinse the balls briefly in cool tap water afterward so dried salt crystals do not scratch your putter face."
+    },
+    {
+      "id": "how-to-read-the-float-and-mark-the-axis",
+      "heading": "Interpreting Results and Marking a Balanced Putting Line",
+      "paragraphs": [
+        "Watch how aggressively the ball rotates back to its resting dot. If a ball drifts lazily to random spots on three consecutive spins, congratulations—its core is well centered and virtually balanced in any orientation. However, if the Sharpie dot immediately whips back upright like a weighted bobber within two seconds, the heavy pole sits at the very bottom while the light pole points straight at the ceiling.",
+        "To neutralize that imbalance on the greens and tee box, rotate the ball so the heavy dot sits directly on the equator plane—or snap a Line M Up Pro Stencil (~$9.99) over the ball and draw your alignment stripe 90 degrees away from the heavy/light axis. Rolling the ball end-over-end along a balanced plane keeps the center of mass from pulling the ball left or right as speed dies near the cup."
+      ],
+      "subheading": "Epsom Salt Float vs. Check-Go Pro Sweet Spot Finder",
+      "subParagraphs": [
+        "Static saltwater floating measures gravitational mass asymmetry, whereas a motorized device like the Check-Go Pro Sweet Spot Finder (~$34.99) spins the ball at roughly 10,000 RPM so centrifugal force automatically aligns its true dynamic equator. The float test costs pennies and catches blatant budget-box core defects, while the Check-Go Pro processes an entire dozen in five minutes with zero wet hands."
+      ]
+    },
+    {
+      "id": "which-balls-benefit-most-from-balance-testing",
+      "heading": "How Much Score Improvement Does Ball Balancing Actually Deliver?",
+      "paragraphs": [
+        "Be realistic about what balancing fixes. On a 150-yard 7-iron shot spinning at 6,500 RPM, minor core eccentricity barely registers compared to a 3-degree face-to-path miss. Where balance testing genuinely shines is putting inside 12 feet and diagnosing whether a suspiciously cheap bulk box—or a water-recovered lake ball—deserves a spot in your tournament bag.",
+        "Out of a dozen $18 value balls like Noodle Long & Soft or Kirkland Signature Performance+, you will commonly find eight or nine balls that settle slowly, two or three with a moderate heavy side you can mark out, and occasionally one severe wobbler worth demoting straight to your practice shag tube."
+      ],
+      "bullets": [
+        "If a ball spins wildly back to the same spot in under two seconds, reserve it for water-carry par 3s or range practice.",
+        "Re-test any recycled 4A/5A lake ball that feels strangely heavy; internal pond water pooling on one side shows up instantly in an Epsom salt bath.",
+        "Keep a waterproof fine-point Sharpie inside your bag pocket once you mark your gamer dozen so lines stay crisp through wet morning dew."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much Epsom salt do you need to float a golf ball?",
+      "answer": "Start with 1 cup of plain Epsom salt dissolved into 2 cups (16 oz) of warm tap water. Because golf balls vary slightly between 45.0 and 45.9 grams, you may need an extra 2 to 4 tablespoons of salt until the ball floats just below the surface."
+    },
+    {
+      "question": "Does soaking a golf ball in Epsom salt water for 2 minutes damage it?",
+      "answer": "No. A couple of minutes in warm saltwater will not penetrate either an ionomer or cast-urethane cover. Just rinse the ball with clean tap water and towel it dry once you finish marking the balance point."
+    },
+    {
+      "question": "Can I use regular table salt instead of Epsom salt?",
+      "answer": "Yes, plain table salt or kosher salt also raises water density enough to float a golf ball, though it takes more stirring and often leaves cloudy sediment at the bottom of the glass compared to Epsom salt."
+    },
+    {
+      "question": "Do Pro V1 and TaylorMade TP5 golf balls fail the float test?",
+      "answer": "Very rarely. Because Titleist, TaylorMade, and Callaway X-ray or precision-weigh tour-tier balls during manufacturing, almost every Pro V1 or TP5 drifts lazily without snapping violently to a single heavy side."
+    }
+  ],
+  "amazonProductFocus": "Ball Alignment Tools",
+  "relatedSlugs": [
+    "waterlogged-golf-balls-distance-loss",
+    "red-vs-yellow-stakes-golf-rules",
+    "how-to-stop-losing-golf-balls",
+    "do-golf-balls-expire-or-go-bad"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": 72,
+  "type": "informational",
+  "cluster": "golf-ball-physics-and-fitting",
+  "slug": "cast-urethane-vs-tpu-golf-balls",
+  "primaryKeyword": "cast urethane vs tpu golf balls",
+  "secondaryKeywords": [
+    "cast urethane vs tpu golf balls",
+    "Titleist Pro V1",
+    "Srixon Z-Star",
+    "US golf ball guide"
+  ],
+  "title": "Cast Thermoset Urethane vs. TPU Covers Explained",
+  "metaDescription": "Not all 'urethane' covers are equal. Learn why injection-molded TPU scuffs faster and costs less than cast thermoset urethane on tour balls.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1254,
+  "readTimeMinutes": 6,
+  "directAnswer": "Cast thermoset urethane—used on the Titleist Pro V1 ($55/dozen) and Srixon Z-Star ($48/dozen)—is chemically cross-linked in heated molds for an ultra-thin (~0.025\"), scuff-resistant tour cover. Injection-molded thermoplastic urethane (TPU) on budget urethane balls melts pellets rapidly at lower cost ($14–$35/dozen), yielding slightly thicker covers that scuff faster off milled wedges.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist Pro V1",
+    "Srixon Z-Star"
+  ],
+  "comparisonTable": {
+    "caption": "Golf Ball Cover Chemistry: Cast Thermoset Urethane vs. Injection TPU vs. Ionomer",
+    "headers": [
+      "Cover Chemistry",
+      "Representative Balls",
+      "Typical Cover Thickness",
+      "50-Yd Wedge Spin",
+      "Scuff Resistance",
+      "US Retail Price"
+    ],
+    "rows": [
+      [
+        "Cast Thermoset Urethane",
+        "Titleist Pro V1, Srixon Z-Star",
+        "0.020\"–0.030\"",
+        "9,600–10,800 RPM",
+        "High (elastic cross-links)",
+        "$48–$55 / dozen"
+      ],
+      [
+        "Cast Urethane + SeRM Coating",
+        "Srixon Z-Star Diamond / XV",
+        "0.022\"–0.028\"",
+        "9,800–10,900 RPM",
+        "Very High (flexible slide)",
+        "$48–$50 / dozen"
+      ],
+      [
+        "Injection-Molded TPU",
+        "Vice Pro, Maxfli Tour, Snell MTB",
+        "0.030\"–0.038\"",
+        "9,000–10,200 RPM",
+        "Moderate (grooves shear easier)",
+        "$28–$38 / dozen"
+      ],
+      [
+        "Value Injection TPU",
+        "Kirkland Signature V3",
+        "0.032\"–0.040\"",
+        "9,300–10,400 RPM",
+        "Low–Moderate (faster scuffing)",
+        "$14–$18 / dozen"
+      ],
+      [
+        "Injection Ionomer (Surlyn)",
+        "Titleist TruFeel, Callaway Supersoft",
+        "0.045\"–0.060\"",
+        "5,800–6,800 RPM",
+        "Highest (cart-path tough)",
+        "$22–$25 / dozen"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "thermoset-vs-thermoplastic-chemistry",
+      "heading": "Why Two Balls Both Labeled 'Urethane' Behave Differently",
+      "paragraphs": [
+        "Flip over a sleeve of $14 warehouse balls and a $55 sleeve of Titleist Pro V1s and both packages boast a soft urethane cover. In polymer chemistry, however, the manufacturing process behind that word creates two completely different materials. Tour flagships like the Titleist Pro V1, Srixon Z-Star, TaylorMade TP5, and Callaway Chrome Tour use cast thermoset urethane, poured as a liquid two-part prepolymer and curative into dimple-cupped molds and baked until permanent cross-linked chemical bonds lock the polymer chains together.",
+        "Once cured, thermoset urethane cannot be re-melted. Budget direct-to-consumer and warehouse balls—including early Kirkland Signature generations and several $28-to-$35 DTC models—typically mold thermoplastic urethane (TPU) by melting solid resin pellets and injecting them at high pressure around the mantle layer. Because TPU lacks irreversible chemical cross-linking, it cools quickly in seconds instead of minutes, slashing factory cycle times and cutting retail pricing nearly in half."
+      ],
+      "bullets": [
+        "Cast thermoset urethane curing takes several minutes per ball and requires grinding off parting-line flash.",
+        "Injection-molded TPU solidifies rapidly inside closed multi-cavity presses with minimal waste.",
+        "Both materials sit around 50 to 60 Shore D hardness—far softer than 65+ Shore D Surlyn/ionomer covers."
+      ],
+      "proTip": "Check the seam line on any urethane ball: cast thermoset covers undergo precision buffing to eliminate seam ridges, whereas cheap TPU balls sometimes show a faint equatorial mold witness line."
+    },
+    {
+      "id": "cover-thickness-and-ball-speed",
+      "heading": "Cover Thickness, Mantle Synergy, and Driver Ball Speed",
+      "paragraphs": [
+        "Thickness matters just as much as resin chemistry. Because liquid thermoset urethane flows effortlessly into intricate 338-dimple or 388-dimple mold cavities before curing, engineers at Titleist and Acushnet cast Pro V1 covers down to roughly 0.025 inches—about the thickness of six sheets of printer paper. Keeping that soft outer shell paper-thin lets the firmer high-flex ionomer casing layer and polybutadiene core dominate off a driver face at 100+ mph swing speeds.",
+        "Molten TPU has higher viscosity during injection molding, which forces factories to pour slightly thicker 0.032-to-0.040-inch covers to guarantee uniform dimple fill without short-shots or air pockets. When a soft outer cover grows thicker, driver impact compresses more low-resilience urethane before reaching the energetic core. Well-tuned three-piece and four-piece TPU balls like the Maxfli Tour and Vice Pro offset that thickness with firmer dual-mantle layers, whereas bargain TPU models can give up 1 to 2 mph of ball speed and add 300 to 500 RPM of unwanted driver spin."
+      ]
+    },
+    {
+      "id": "wedge-grooves-and-scuff-durability",
+      "heading": "Wedge Groove Bite and Why TPU Scuffs Faster",
+      "paragraphs": [
+        "On a crisp 50-yard pitch with a fresh Vokey SM10 or Cleveland RTX 6 ZipCore wedge, sharp milled groove edges dig directly through paint and into the urethane cover for 500 microseconds. That mechanical deformation creates the 9,500 to 10,800 RPM backspin golfers pay for—preventing flyers from wet rough and checking approach shots on firm greens.",
+        "Here is where thermoset cross-linking separates a $48 Srixon Z-Star from a $15 value TPU ball. Thermoset polymer chains stretch around sharp groove edges like a vulcanized rubber band and snap back to their original dimple geometry. Srixon even coats its Z-Star family in Spin Skin with SeRM (Slide Ring Material), allowing molecular rings to glide under shear rather than tearing. Non-cross-linked TPU chains shear and peel more easily under identical wedge friction, leaving fuzzy white whiskers after just two or three full sand-wedge swings."
+      ],
+      "bullets": [
+        "Cast thermoset urethane routinely survives 18 to 36 holes of wedge play unless it strikes concrete or cart paths.",
+        "Budget TPU balls often develop noticeable wedge fuzz within 6 to 9 holes against fresh milled grooves.",
+        "Scuffed dimples raise aerodynamic drag and can cost 5 to 10 yards of carry in crosswinds."
+      ]
+    },
+    {
+      "id": "cost-per-round-when-tpu-wins",
+      "heading": "Cost-Per-Hole Reality: When TPU Beats Tour Cast Urethane",
+      "paragraphs": [
+        "Superior chemistry does not automatically make cast thermoset urethane the smartest buy for every handicap. If you average three or more lost balls per 18 holes in ponds, woods, or desert scrub, losing $4.58 Titleist Pro V1s drains roughly $250 extra per season compared to $2.33 Maxfli Tour or $1.25 Kirkland Signature TPU balls. You rarely keep a ball in play long enough for wedge scuffing to matter.",
+        "Conversely, single-digit golfers or careful ball-strikers who routinely play the same golf ball for 18 to 36 holes get genuine durability value from cast urethane like the Srixon Z-Star or Pro V1—especially during spring buy-two-get-one promotions that drop effective cost near $32 to $36 per dozen."
+      ],
+      "subheading": "Quick Rule of Thumb for Your Bag",
+      "subParagraphs": [
+        "Losing 2+ balls per round? Stick with $28–$35 injection TPU balls (Maxfli Tour, Vice Pro, Snell MTB Prime) so you retain 95% of tour greenside spin without financial pain. Losing fewer than 1 ball per round? Cast thermoset urethane rewards you with cleaner flight and longer cover life."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do any direct-to-consumer (DTC) golf balls use real cast thermoset urethane?",
+      "answer": "Yes—a handful of premium DTC brands manufacture cast thermoset urethane models rather than injection TPU, including certain generations of Snell MTB Prime X, OnCore Vero X1/X2, and Vice Pro Plus runs depending on factory line. Always check whether the brand specifies 'cast urethane' instead of generic 'urethane' or 'TPU.'"
+    },
+    {
+      "question": "Does cast urethane spin more than TPU on full wedge shots?",
+      "answer": "Peak spin numbers are very close—often within 200 to 400 RPM on clean fairway lies. Both cast urethane and injection TPU generate roughly 9,000 to 10,800 RPM from 50 yards, which is 3,000+ RPM higher than any ionomer/Surlyn two-piece distance ball. Cast urethane's real edge is durability and thinner cover speed."
+    },
+    {
+      "question": "How can you tell cast urethane from TPU just by looking at a golf ball?",
+      "answer": "You cannot reliably tell by naked eye on a brand-new ball, though cast thermoset balls generally show crisp, shallow paint gloss and virtually invisible dimple seams. After three full sand-wedge shots, an injection TPU cover usually shows deeper groove teeth marks and tiny fuzz ribbons compared to cast thermoset."
+    },
+    {
+      "question": "Is a $48 Srixon Z-Star worth $20 more per dozen than a Maxfli Tour?",
+      "answer": "If you rarely lose balls and play firm greens with fresh-grooved wedges, yes—cast urethane holds aerodynamic dimple crispness longer over 27–36 holes. If you lose a couple of balls every Saturday, the Maxfli Tour's 3-piece TPU build delivers almost identical launch and spin for roughly 35% less money."
+    }
+  ],
+  "amazonProductFocus": "urethane golf balls",
+  "relatedSlugs": [
+    "golf-ball-compression-chart-by-swing-speed",
+    "urethane-vs-ionomer-surlyn-golf-balls",
+    "2-piece-vs-3-piece-vs-4-piece-golf-balls",
+    "how-cold-weather-affects-golf-balls"
+  ]
+}

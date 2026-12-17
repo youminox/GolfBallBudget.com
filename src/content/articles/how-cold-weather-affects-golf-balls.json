@@ -1,0 +1,145 @@
+{
+  "id": 42,
+  "type": "informational",
+  "cluster": "golf-ball-physics-and-fitting",
+  "slug": "how-cold-weather-affects-golf-balls",
+  "primaryKeyword": "how cold weather affects golf balls",
+  "secondaryKeywords": [
+    "how cold weather affects golf balls",
+    "Callaway Supersoft",
+    "Wilson Duo Soft",
+    "US golf ball guide"
+  ],
+  "title": "How Cold Weather Affects Golf Balls (Yardage Chart)",
+  "metaDescription": "Exact 2-yards-per-10-degrees rule explaining dense cold air vs. stiffened cores, why hand warmers help, and the best winter compression range.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1069,
+  "readTimeMinutes": 5,
+  "directAnswer": "Expect to lose roughly 2 yards of driver carry for every 10°F temperature drop below 70°F—about 6 to 8 yards at 40°F, plus another 4 to 6 yards if your body is stiff in winter layers. Dense cold air causes most of the drag loss, while cold polybutadiene cores stiffen 10–15 compression points; switching to 35–60 compression balls (Callaway Supersoft, Wilson Duo Soft) preserves winter feel.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Callaway Supersoft",
+    "Wilson Duo Soft"
+  ],
+  "comparisonTable": {
+    "caption": "Cold-Weather Carry Yardage Loss Chart (Baseline: 250-Yard Driver & 150-Yard 7-Iron at 75°F)",
+    "headers": [
+      "Air Temperature",
+      "Air Density Change",
+      "Est. Driver Carry",
+      "Est. 7-Iron Carry",
+      "Recommended Ball Compression"
+    ],
+    "rows": [
+      [
+        "75°F (Summer Baseline)",
+        "Baseline (0%)",
+        "250 yards",
+        "150 yards",
+        "Match normal swing speed (60–100)"
+      ],
+      [
+        "60°F (Crisp Morning)",
+        "+2.8% denser",
+        "247 yards (-3 yds)",
+        "148 yards (-2 yds)",
+        "Normal gamer or 60–75 compression"
+      ],
+      [
+        "50°F (Brisk Autumn)",
+        "+4.8% denser",
+        "245 yards (-5 yds)",
+        "147 yards (-3 yds)",
+        "40–70 compression (Q-Star Tour / Soft Feel)"
+      ],
+      [
+        "40°F (Cold Frost Round)",
+        "+6.9% denser",
+        "243 yards (-7 yds)",
+        "145 yards (-5 yds)",
+        "35–55 compression (Supersoft / Duo Soft)"
+      ],
+      [
+        "32°F (Freezing Turf)",
+        "+8.7% denser",
+        "240–241 yards (-9–10 yds)",
+        "143–144 yards (-6–7 yds)",
+        "35–45 compression + pocket rotation"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "two-yards-per-ten-degrees-rule",
+      "heading": "The Two-Yards-Per-Ten-Degrees Physics Rule",
+      "paragraphs": [
+        "TrackMan and Titleist aerodynamic data establish a dependable winter baseline: for a 250-yard driver swing, carry drops roughly 2 yards for every 10°F fall below 70°F—assuming your swing speed stays identical. Drop from a 75°F July afternoon to a 45°F November morning, and a pure strike gives up 6 yards before wind or heavy winter sweaters even enter the picture.",
+        "Mid-irons lose proportionally less because they spend less time in flight, typically giving up 1 to 1.5 yards per 10°F drop on a 150-yard 7-iron. Factor in bulky jackets, cold hamstrings, and zero fairway roll on damp turf, and smart winter players automatically pull one extra club on every approach once temps dip below 50°F."
+      ],
+      "bullets": [
+        "Real-world compound loss: Expect 10 to 15 total yards lost on tee shots at 40°F once restricted body turn is factored in.",
+        "Wet vs. frozen turf: Damp winter fairways kill roll, whereas frozen fairways can add 25+ yards of unpredictable bounce."
+      ]
+    },
+    {
+      "id": "dense-cold-air-vs-stiff-rubber-cores",
+      "heading": "Dense Air vs. Stiff Cores: Which One Actually Steals Distance?",
+      "paragraphs": [
+        "Most golfers blame frozen golf balls for short drives, yet cold air is the primary culprit. According to the ideal gas law, 40°F air is roughly 7% denser than 75°F air. Moving a dimpled sphere through 7% thicker air increases aerodynamic drag throughout the entire 5-second flight, slowing the ball down and steepening its descent angle.",
+        "That does not mean ball temperature is irrelevant. When a golf ball sits in a cold garage trunk overnight at 35°F, its polybutadiene rubber core temporarily stiffens by 10 to 15 compression points. A cold 90-compression tour ball loses roughly 1 to 2 mph of initial ball velocity and transmits sharp, unpleasant vibration up the shaft on slight mishits."
+      ],
+      "proTip": "Never store golf balls in an unheated car trunk during winter. Bring your bag inside the night before so your balls start the round at 68°F—a core takes nearly two hours of sitting outside to drop all the way to ambient air temperature."
+    },
+    {
+      "id": "pocket-rotation-and-usga-heating-rules",
+      "heading": "Pocket Rotation, Hand Warmers, and USGA Rule 4.2a",
+      "paragraphs": [
+        "Rotating two golf balls in your front pants pocket between holes keeps core temperatures near 70°F to 80°F using simple body heat—protecting feel and that 1 to 2 mph of ball speed without spending a dime. On casual winter rounds, dropping a chemical hand warmer into the same pocket keeps balls toasty even when frost lingers past noon.",
+        "Just watch the rulebook during handicap or tournament play. Under USGA Rule 4.2a, a player is prohibited from deliberately altering a ball's playing characteristics during a round, and USGA interpretations explicitly ban using an artificial external heat source—including pocket hand warmers—to warm a golf ball once play begins. Warming balls *before* your tee time or relying strictly on body heat in your pocket remains 100% legal."
+      ],
+      "bullets": [
+        "Legal during rounds: Storing spare balls in your pocket next to normal body heat.",
+        "Illegal under USGA Rule 4.2a: Using battery warmers, microwave pouches, or chemical hand warmers to heat balls mid-round."
+      ]
+    },
+    {
+      "id": "best-winter-compression-range",
+      "heading": "Why 35–60 Compression Balls Shine Below 50°F",
+      "paragraphs": [
+        "Even after stiffening by 10 to 15 points in 40°F air, a 38-compression Callaway Supersoft or 37-compression Wilson Duo Soft behaves like a pleasant 50-compression ball at impact—eliminating the bone-jarring sting of a winter thin iron shot. A 60-compression Srixon Soft Feel also holds up nicely while offering slightly firmer putter feedback.",
+        "Winter courses also play softer and slower, meaning you rarely need 10,000 RPM of cast-urethane wedge spin to hold a damp December green. Stepping down to a bright yellow, red, or optic green $24 2-piece winter ball keeps your hands comfortable, stands out against dormant brown rough, and saves your $55 Pro V1s for warm spring rounds."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should you switch to a softer golf ball in winter?",
+      "answer": "Yes, once temperatures fall below 50°F. A 35- to 60-compression ball like the Callaway Supersoft (38) or Wilson Duo Soft (37) compensates for core stiffening in the cold, protects your hands from harsh sting on mishits, and matches soft, receptive winter greens."
+    },
+    {
+      "question": "Are hand warmers legal for keeping golf balls warm during a round?",
+      "answer": "Not in USGA-sanctioned rounds or scores posted for handicap. Under USGA Rule 4.2a, artificially heating a ball during a round with a hand warmer or electric warmer is a breach carrying the general penalty (two strokes) or disqualification for serious misconduct. Body heat in a pocket is permitted."
+    },
+    {
+      "question": "Does freezing temperatures permanently ruin golf balls?",
+      "answer": "No. Sitting in a 20°F garage for a week only temporarily stiffens the polybutadiene core; once warmed back to 70°F indoors, modern balls regain full elasticity. Prolonged heat above 120°F in a summer car trunk causes far more permanent core degradation."
+    },
+    {
+      "question": "How much shorter does a golf ball fly at 45 degrees Fahrenheit?",
+      "answer": "Pure ball physics costs roughly 5 to 6 yards on a 250-yard drive and 3 to 4 yards on a 150-yard 7-iron at 45°F. Including stiff muscles, extra clothing layers, and wet turf with minimal rollout, play for 10 to 15 yards shorter overall."
+    }
+  ],
+  "amazonProductFocus": "soft winter golf balls",
+  "relatedSlugs": [
+    "2-piece-vs-3-piece-vs-4-piece-golf-balls",
+    "matte-vs-gloss-golf-balls",
+    "easiest-color-golf-ball-to-see",
+    "golf-ball-compression-chart-by-swing-speed"
+  ]
+}

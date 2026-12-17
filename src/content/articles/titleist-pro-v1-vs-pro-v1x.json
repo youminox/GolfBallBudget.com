@@ -1,0 +1,249 @@
+{
+  "id": 21,
+  "type": "transactional",
+  "cluster": "golf-ball-comparisons",
+  "slug": "titleist-pro-v1-vs-pro-v1x",
+  "primaryKeyword": "pro v1 vs pro v1x",
+  "secondaryKeywords": [
+    "pro v1 vs pro v1x",
+    "Titleist Pro V1",
+    "Titleist Pro V1x",
+    "pro v1 vs comparison"
+  ],
+  "title": "Titleist Pro V1 vs. Pro V1x: Exact Launch & Spin",
+  "metaDescription": "Compare 3-piece Pro V1 (87 comp., mid flight) against 4-piece Pro V1x (96 comp., high flight & higher spin) so you buy the right $55 Titleist box.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 2115,
+  "readTimeMinutes": 10,
+  "directAnswer": "Titleist Pro V1 is a 3-piece, 87-compression ball built for mid trajectory, softer feel, and lower long-game spin. Pro V1x is a 4-piece, 96-compression dual-core ball producing a noticeably higher peak apex, firmer feedback, and 250–450 RPM more iron and wedge spin. Both retail at $54.99/dozen.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist Pro V1",
+    "Titleist Pro V1x",
+    "Titleist AVX",
+    "Titleist Pro V1 Left Dash"
+  ],
+  "comparisonTable": {
+    "caption": "Titleist Tour Urethane Lineup: Exact Construction, Compression, Launch & Spin",
+    "headers": [
+      "Model",
+      "Price / Dozen",
+      "Layers & Core",
+      "Compression",
+      "Flight & Dimples",
+      "Iron / Wedge Spin"
+    ],
+    "rows": [
+      [
+        "Titleist Pro V1",
+        "$54.99",
+        "3-Piece, High-Gradient Single Core",
+        "87",
+        "Mid Flight, 388 Tetrahedral",
+        "High (Softer Feel)"
+      ],
+      [
+        "Titleist Pro V1x",
+        "$54.99",
+        "4-Piece, High-Gradient Dual Core",
+        "96",
+        "High Flight, 348 Tetrahedral",
+        "Highest (Firmer Feel)"
+      ],
+      [
+        "Titleist AVX",
+        "$49.99",
+        "3-Piece, Low-Comp. Single Core",
+        "77",
+        "Low-Mid Flight, 346 Catenary",
+        "Medium-High (Softest)"
+      ],
+      [
+        "Titleist Pro V1 Left Dash",
+        "$54.99",
+        "4-Piece, ZG Dual Core",
+        "102",
+        "High Flight, 328 Tetrahedral",
+        "Low-Mid (Firmest)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "core-architecture-3-piece-vs-4-piece",
+      "heading": "Inside the Shell: Why 3-Piece Pro V1 and 4-Piece Pro V1x Fly Differently",
+      "paragraphs": [
+        "Many golfers assume Pro V1x is simply a higher-compression version of Pro V1 designed solely for 115 mph tour pros, yet both balls actually generate nearly identical driver ball speeds down to 90 mph. The real separation happens inside the core architecture and outer dimple geometry. Titleist builds the standard Pro V1 as a three-piece ball around a single high-gradient polybutadiene core, wrapped in a high-flex ionomeric casing layer and a thin cast thermoset urethane elastomer cover.",
+        "Pro V1x adds a fourth layer by splitting its engine into a softer inner core surrounded by a firmer outer core shell, raising overall compression from roughly 87 to 96. Paired with a 348-dimple tetrahedral pattern—versus 388 tighter dimples on the Pro V1—the Pro V1x launches about 0.8 to 1.2 degrees higher on iron shots and climbs to a higher peak apex before dropping softly onto firm greens."
+      ],
+      "bullets": [
+        "Driver spin: Pro V1 typically sits 150–250 RPM lower off a 10.5° driver than Pro V1x, creating a flatter, more penetrating wind flight.",
+        "7-iron window: Pro V1x flies 5 to 8 feet higher at peak apex and carries 350–450 RPM more backspin for steeper descent angles.",
+        "Wedge and putter acoustics: Pro V1 delivers a slightly quieter, cushioned click off milled putters, whereas Pro V1x produces sharper tactile feedback."
+      ],
+      "proTip": "When fitting yourself between Pro V1 and Pro V1x, start on the putting green and 50-yard pitch area—if both spin adequately on approach shots, pick the feel and flight window that matches your natural iron trajectory."
+    },
+    {
+      "id": "where-avx-and-left-dash-fit-into-titleist-fitting",
+      "heading": "When Neither Flagship Fits: Enter AVX and Pro V1x Left Dash",
+      "paragraphs": [
+        "Titleist expanded its tour urethane family because launch-monitor fitting revealed two vocal groups of golfers stranded between Pro V1 and Pro V1x. Players who naturally hit steep, spinny iron shots often found even the Pro V1 climbing too high into coastal gusts; Titleist answered with the 77-compression AVX, which cuts driver and iron spin even further while shaving $5 per dozen off the $54.99 flagship price.",
+        "At the opposite end of the speed spectrum sit high-spin power hitters swinging 108 to 122 mph who love Pro V1x's tall flight window but lose 10+ yards off the tee to excess backspin. For them, Pro V1x Left Dash retains high launch while dropping full-swing spin by 300 to 500 RPM compared to standard Pro V1x, turning high draws into long, flat-running missiles."
+      ],
+      "subheading": "The Budget Reality of Playing $55 Cast Urethane",
+      "subParagraphs": [
+        "All four models use true cast thermoset urethane rather than cheaper injection-molded TPU, explaining their $50 to $55 street price and elite groove grab on wet 40-yard pitches. If you regularly lose two or more balls per nine holes, stepping down to a $25 two-piece ionomer ball saves roughly $12 per round; if you keep the same ball in play for 18 holes, picking the exact Titleist spin profile directly lowers approach proximity."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "rank": 1,
+      "brandModel": "Titleist Pro V1",
+      "name": "Titleist Pro V1 Golf Balls",
+      "badge": "Best All-Around Tour Control",
+      "bestFor": "90–115+ mph golfers wanting mid trajectory, soft urethane feel, and wind penetration",
+      "priceTier": "$54–$55 / dozen",
+      "keySpecs": [
+        "87 Compression",
+        "3-Piece High-Gradient Core",
+        "Cast Thermoset Urethane",
+        "388 Spherically-Tiled Dimples"
+      ],
+      "analysis": "Titleist Pro V1 remains the benchmark tour golf ball because its mid-trajectory window and softer 87-compression response suit the widest slice of skilled amateurs and professionals. Compared directly against Pro V1x, the three-piece Pro V1 cuts roughly 200 RPM of driver spin and 350 RPM off a 7-iron, replacing high-arching carry with a boring flight that resists crosswinds and delivers extra fairway roll. Off a wedge or milled blade putter, Pro V1's single high-gradient core feels noticeably softer and quieter than the 96-compression Pro V1x and dramatically gentler than the 102-compression Left Dash. Yet unlike the lower-flying Titleist AVX, Pro V1 refuses to give up greenside Drop-and-Stop bite on firm summer surfaces; its cast thermoset urethane shell grabs fresh wedge grooves for crisp one-hop check from 45 yards. At $54.99 per dozen, Pro V1 is rarely discounted outside spring multi-dozen loyalty promotions, so value-minded buyers should watch for 4-for-3 packs. For golfers who launch irons naturally high and demand tour-grade short-game friction without harsh putter feedback, Pro V1 beats every sibling in the lineup.",
+      "pros": [
+        "Penetrating 388-dimple mid flight holds its line better in headwinds than Pro V1x",
+        "Softest acoustic feel among Titleist's $55 tour flagships",
+        "Elite Drop-and-Stop greenside spin without ballooning full 6-iron shots"
+      ],
+      "cons": [
+        "Fewer steep descent angles on firm greens than Pro V1x for low-spin players",
+        "Premium $54.99/dozen pricing punishes frequent water-hazard misses"
+      ],
+      "amazonQueryUS": "Titleist Pro V1 golf balls dozen",
+      "amazonQueryES": "Titleist Pro V1 pelotas de golf docena"
+    },
+    {
+      "rank": 2,
+      "brandModel": "Titleist Pro V1x",
+      "name": "Titleist Pro V1x Golf Balls",
+      "badge": "Best High Flight & Max Iron Spin",
+      "bestFor": "95–120 mph ball strikers seeking higher apex, steeper landing angles, and firmer click",
+      "priceTier": "$54–$55 / dozen",
+      "keySpecs": [
+        "96 Compression",
+        "4-Piece Dual Core",
+        "Cast Thermoset Urethane",
+        "348 Spherically-Tiled Dimples"
+      ],
+      "analysis": "Titleist Pro V1x is engineered for golfers who want maximum stopping power on firm, fast greens and prefer unmistakable crisp feedback off the clubface. By shifting to a four-piece dual-core design at 96 compression beneath a 348-dimple shell, Pro V1x launches higher than Pro V1 across every club in the bag—particularly from 5-iron through sand wedge—adding 300 to 450 RPM of iron spin for steeper descent angles. If you play low-bounce irons or struggle to hold elevated greens with a Pro V1, the Pro V1x adds noticeable height and one-hop bite without resorting to a lower-compression distance ball. The trade-off shows up in windy conditions and off the driver: higher launch and slightly higher spin can exaggerate a big slice compared with the flatter Pro V1 or low-spin Left Dash, and putter impact produces an audible, firmer click that softer-feel fans occasionally dislike. Compared with AVX, Pro V1x sits at the opposite end of Titleist's flight chart—higher, spinnier, and firmer—making it the clear choice for shallow swingers who need help elevating approach shots.",
+      "pros": [
+        "Highest iron and partial-wedge spin in the entire Titleist catalog",
+        "4-piece dual core elevates low-trajectory swings to hold firm greens",
+        "Crisp, distinct feedback helps speed control on fast bentgrass greens"
+      ],
+      "cons": [
+        "More susceptible to ballooning in strong headwinds than Pro V1 or AVX",
+        "96 compression feels brisk off forged irons and hard-faced putters"
+      ],
+      "amazonQueryUS": "Titleist Pro V1x golf balls dozen",
+      "amazonQueryES": "Titleist Pro V1x bolas de golf docena"
+    },
+    {
+      "rank": 3,
+      "brandModel": "Titleist AVX",
+      "name": "Titleist AVX Golf Balls",
+      "badge": "Best Low-Spin Soft Tour Value",
+      "bestFor": "80–102 mph golfers fighting high, spinny flights who want urethane at $5 less",
+      "priceTier": "$48–$50 / dozen",
+      "keySpecs": [
+        "77 Compression",
+        "3-Piece Low-Compression Core",
+        "Softer Cast Urethane Cover",
+        "346 Catenary Dimples"
+      ],
+      "analysis": "Titleist AVX quietly solves two headaches for mid-handicap players considering a $55 Pro V1 box: it trims long-game spin to straighten tee dispersion and saves roughly $5 per dozen at retail. Built around a 77-compression core and a catenary 346-dimple pattern, AVX flies noticeably lower than both Pro V1 and Pro V1x while cutting driver and mid-iron spin by roughly 300 to 600 RPM compared to Pro V1x. For a golfer with an over-the-top move or steep angle of attack who balloons 7-irons into the wind, AVX turns high, weak fades into lower, piercing carries that pick up 5 to 10 yards of total distance. Off wedges and putters, its softer cast urethane cover feels plusher than Pro V1 and dramatically softer than Left Dash, though it sacrifices the ultra-aggressive hop-and-stop spin of Pro V1x on short-sided chips. Think of AVX as the logical bridge between the $25 ionomer Titleist TruFeel and the $55 Pro V1: you keep genuine cast-urethane greenside grip at $49.99 while gaining low-spin forgiveness.",
+      "pros": [
+        "Softest feel and lowest trajectory in Titleist's cast-urethane range",
+        "Reduced driver sidespin keeps tee shots in play more reliably than Pro V1x",
+        "Cheaper by $5/dozen than Pro V1 and Pro V1x while preserving urethane check"
+      ],
+      "cons": [
+        "Lower iron spin means slightly more rollout on firm, downhill greens",
+        "High-speed players above 108 mph may over-compress the 77-compression core"
+      ],
+      "amazonQueryUS": "Titleist AVX golf balls dozen",
+      "amazonQueryES": "Titleist AVX pelotas de golf docena"
+    },
+    {
+      "rank": 4,
+      "brandModel": "Titleist Pro V1 Left Dash",
+      "name": "Titleist Pro V1x Left Dash Golf Balls",
+      "badge": "Best for High-Speed Low-Spin Bombers",
+      "bestFor": "108+ mph swingers needing Pro V1x height without excess driver and iron spin",
+      "priceTier": "$54–$55 / dozen",
+      "keySpecs": [
+        "102 Compression",
+        "4-Piece ZG Dual Core",
+        "Cast Urethane Cover",
+        "328 Spherically-Tiled Dimples"
+      ],
+      "analysis": "Originally a tour-only Custom Performance Option, Titleist Pro V1x Left Dash targets a very specific powerhouse profile: golfers swinging 108 mph or faster who love Pro V1x's tall flight window but watch standard Pro V1x drives climb and stall into the wind. Using a 102-compression ZG dual core and a shallower 328-dimple layout, Left Dash matches Pro V1x launch height while slashing full-swing spin by 350 to 500 RPM. Off the driver, that spin reduction regularly unlocks 8 to 14 yards of carry-plus-roll for high-spin hitters, and long irons cut cleanly through crosswinds without ballooning. Compared with the 77-compression AVX—which also cuts spin but flies low and feels soft—Left Dash flies high and feels noticeably firm off every club in the bag. Around the greens, its cast urethane cover still grabs far better than any ionomer distance ball, though it releases slightly more on 40-yard pitches than standard Pro V1 or Pro V1x. If your swing speed falls below 100 mph, skip Left Dash in favor of Pro V1 or AVX.",
+      "pros": [
+        "High launch combined with dramatically lower driver and iron spin",
+        "102 compression maximizes ball speed for 108–125 mph swingers",
+        "Holds line exceptionally well in heavy crosswinds for high-spin players"
+      ],
+      "cons": [
+        "Firmest impact sound and feel in the Titleist lineup—can feel harsh in cold weather",
+        "Noticeably less greenside spin on delicate pitches than Pro V1x"
+      ],
+      "amazonQueryUS": "Titleist Pro V1x Left Dash golf balls",
+      "amazonQueryES": "Titleist Pro V1x Left Dash bolas de golf"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Pick Your Exact Titleist Box Before Spending $55",
+    "paragraphs": [
+      "Ignore the myth that swing speed alone dictates Pro V1 versus Pro V1x. Titleist tour staffers swinging 118 mph split almost evenly between the two models because trajectory and iron spin—not driver ball speed—separate them. Start by evaluating your 7-iron apex and green firmness: if your approaches already climb high and stop within a few feet of their pitch mark, the 3-piece Pro V1 gives you cleaner wind control and a softer touch. If your irons fly low or bounce over firm pins, the 4-piece Pro V1x supplies needed height and extra backspin.",
+      "If you lose more than one ball per round or want maximum value from your golf budget, test a sleeve of AVX at $49.99 or compare two-piece ionomer balls before buying multi-dozen Pro V1 cases on Amazon. Buying 2025/2026 current-generation boxes guarantees Titleist's latest high-gradient core formulation, though previous-generation Pro V1 boxes discounted to $44–$47 deliver virtually identical amateur performance."
+    ],
+    "checklist": [
+      "Want mid flight, softer feel, and lower long-game spin? Buy Titleist Pro V1.",
+      "Need higher iron apex, firmer feedback, and maximum wedge bite? Buy Titleist Pro V1x.",
+      "Fight ballooning shots and want softer urethane at $50/dozen? Buy Titleist AVX.",
+      "Swing 108+ mph with excessive driver spin? Buy Pro V1x Left Dash."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is Pro V1x only for faster swing speeds than Pro V1?",
+      "answer": "No. Both balls compress efficiently down to roughly 85–90 mph driver speeds and produce nearly identical ball speed. Pro V1x simply feels firmer (96 vs. 87 compression) and launches higher with more iron spin—meaning even a 92 mph swinger who hits low irons can benefit from Pro V1x."
+    },
+    {
+      "question": "How much distance difference exists between Pro V1 and Pro V1x?",
+      "answer": "For most golfers, total driver distance differs by less than 2 to 4 yards. High-spin players sometimes gain 4 to 7 yards of roll with Pro V1 due to its slightly lower driver spin, while low-spin players who need extra carry height often fly Pro V1x slightly farther."
+    },
+    {
+      "question": "Is Titleist AVX a cheaper Pro V1?",
+      "answer": "AVX costs roughly $5 less per dozen ($49.99 vs. $54.99) and uses a cast urethane cover, but it plays differently rather than being a budget clone. AVX has softer 77 compression, lower launch, and noticeably less full-swing and greenside spin than Pro V1."
+    },
+    {
+      "question": "How many rounds does one Pro V1 or Pro V1x last?",
+      "answer": "Without hitting cart paths or trees, a cast thermoset urethane cover holds full aerodynamic performance for 36 to 54 holes. Sharp new wedge grooves will scuff the soft outer urethane faster than an ionomer ball, though minor cover fuzz rarely costs measurable distance."
+    }
+  ],
+  "amazonProductFocus": "Titleist Pro V1 vs Pro V1x",
+  "relatedSlugs": [
+    "pro-v1-vs-kirkland-signature-golf-balls",
+    "srixon-q-star-tour-vs-taylormade-tour-response",
+    "callaway-supersoft-vs-srixon-soft-feel",
+    "callaway-supersoft-vs-titleist-trufeel"
+  ]
+}

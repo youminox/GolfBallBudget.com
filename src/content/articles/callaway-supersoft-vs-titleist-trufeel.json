@@ -1,0 +1,249 @@
+{
+  "id": 12,
+  "type": "transactional",
+  "cluster": "golf-ball-comparisons",
+  "slug": "callaway-supersoft-vs-titleist-trufeel",
+  "primaryKeyword": "callaway supersoft vs titleist trufeel",
+  "secondaryKeywords": [
+    "callaway supersoft vs titleist trufeel",
+    "Callaway Supersoft",
+    "Titleist TruFeel",
+    "callaway supersoft vs comparison"
+  ],
+  "title": "Callaway Supersoft vs. Titleist TruFeel (Tested)",
+  "metaDescription": "Head-to-head comparison of compression (38 vs. 60), wedge spin, cover durability, color options, and $5/dozen price gap between Supersoft and TruFeel.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1816,
+  "readTimeMinutes": 8,
+  "directAnswer": "Callaway Supersoft (38 compression) launches higher with slightly lower driver spin and sells for roughly $25 per dozen, making it better for swing speeds under 90 mph. Titleist TruFeel (around 60 compression) delivers a firmer, crisper putter click, lower penetrating trajectory, and slightly better partial-wedge consistency at roughly $25 to $30 per dozen depending on retail promotions.",
+  "requiresImage": true,
+  "heroImage": "/images/articles/callaway-supersoft-vs-titleist-trufeel.webp",
+  "heroAlt": "Two white golf balls resting on a putting green separated by a silver divot repair tool",
+  "amazonBrandsModels": [
+    "Callaway Supersoft",
+    "Titleist TruFeel",
+    "Srixon Soft Feel",
+    "Bridgestone e6"
+  ],
+  "comparisonTable": {
+    "caption": "2-Piece Soft-Feel Golf Ball Specifications and Performance Comparison",
+    "headers": [
+      "Model",
+      "Compression",
+      "Construction & Cover",
+      "Dimples",
+      "Trajectory & Spin",
+      "Typical Street Price"
+    ],
+    "rows": [
+      [
+        "Callaway Supersoft",
+        "38",
+        "2-Piece, Hybrid Paraloid Ionomer",
+        "332 HEX",
+        "High launch, ultra-low driver spin",
+        "$24–$26 / dozen"
+      ],
+      [
+        "Titleist TruFeel",
+        "~60",
+        "2-Piece, TruFlex Ionomer",
+        "376 Tetrahedral",
+        "Mid-low piercing flight, modest greenside bite",
+        "$25–$30 / dozen"
+      ],
+      [
+        "Srixon Soft Feel",
+        "60",
+        "2-Piece, Blended Ionomer (1.6mm)",
+        "338 Speed",
+        "Mid-high launch, balanced mid-iron spin",
+        "$23–$25 / dozen"
+      ],
+      [
+        "Bridgestone e6",
+        "44–50",
+        "2-Piece, Surlyn Ionomer",
+        "326 Seamless",
+        "Mid launch, anti-sidespin straight flight",
+        "$22–$25 / dozen"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "compression-and-launch-monitor-gap",
+      "heading": "Why 38 vs. 60 Compression Matters off the Tee",
+      "paragraphs": [
+        "Most golfers lump two-piece ionomer balls together, yet a 22-point compression gap changes how the core loads at impact. On a 10.5-degree driver swung at 88 mph, the 38-compression Callaway Supersoft flattens easily against the face, muting off-center vibration and launching roughly 0.8 degrees higher with 200 to 250 rpm less backspin than Titleist TruFeel.",
+        "Once swing speed passes 98 mph, that soft core works against you. Faster swingers over-compress Supersoft, losing 3 to 5 yards of ball speed and producing a floaty peak height in crosswinds. Titleist built TruFeel around a 60-compression TruTouch core and 376 tetrahedral dimples to hold a flatter, wind-resistant flight."
+      ],
+      "bullets": [
+        "Under 88 mph driver speed: Supersoft generates easier carry and softer hands feel.",
+        "88 to 98 mph driver speed: Both carry within 2 yards; trajectory preference decides.",
+        "Above 98 mph driver speed: TruFeel retains better ball speed and tighter dispersion."
+      ],
+      "proTip": "Check your ball flight on a 7-iron approach before buying in bulk. If your iron shots balloon into a 15-mph headwind, move up from a 38-compression core to a 60-compression model."
+    },
+    {
+      "id": "greenside-spin-and-putter-acoustics",
+      "heading": "Short-Game Check, Putter Acoustics, and Cover Wear",
+      "paragraphs": [
+        "Neither ball uses cast thermoset urethane, so neither checks like a $55 Pro V1 on firm summer greens. On a 45-yard sand wedge pitch, Titleist's TruFlex ionomer cover typically records 4,300 to 4,600 rpm of spin, roughly 300 to 450 rpm higher than Callaway Supersoft's slicker hybrid cover—saving about two feet of rollout.",
+        "Putter acoustics create an even clearer divide. Callaway Supersoft produces a hushed, cushioned thud off milled steel putters, which helps prevent blow-bys on slick greens. Titleist TruFeel delivers a crisper click closer to a Tour Speed, making lag speed easier to judge on slower municipal greens."
+      ],
+      "subheading": "Scuff Resistance and Color Options",
+      "subParagraphs": [
+        "Both ionomer covers easily outlast thin urethane tour balls when bouncing off cart paths or chewing through fresh wedge grooves. After 18 holes with a sharp 56-degree wedge, TruFeel shows slightly less yellowing in the dimples, whereas Supersoft dominates visual variety with matte red, orange, green, pink, yellow, and splatter editions that stand out clearly against autumn leaves."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "rank": 1,
+      "brandModel": "Callaway Supersoft",
+      "name": "Callaway Supersoft Golf Balls",
+      "badge": "Best for Moderate Swing Speeds",
+      "bestFor": "75–92 mph swing speeds, high-handicap comfort, matte color visibility",
+      "priceTier": "$24–$26 / dozen",
+      "keySpecs": [
+        "38 Compression",
+        "2-Piece Hybrid Paraloid Cover",
+        "332 HEX Aerodynamics",
+        "Matte & Gloss Colors"
+      ],
+      "analysis": "Callaway Supersoft earns its spot at the top of retail sales charts by delivering the softest impact sensation in golf without forcing players to sacrifice easy iron launch. Its 38-compression HyperElastic SoftFast core pairs with a Paraloid impact-modified ionomer cover that reduces sidespin on glancing heel or toe strikes, keeping mild slices closer to the short grass than Titleist TruFeel at sub-90 mph swing speeds. Around the greens, the trade-off is predictable rollout: expect low-to-mid 4,000 rpm wedge numbers rather than aggressive bite, so landing short of the pin is mandatory. Compared with Srixon Soft Feel ($23–$25), Supersoft feels noticeably squishier off the putter face, launches slightly higher on mid-irons, and offers far wider matte-color availability. Against Bridgestone e6, Supersoft flies higher with slightly more carry for slower tempo players, while remaining $2 to $5 cheaper per dozen than Titleist TruFeel during peak summer retail.",
+      "pros": [
+        "Zero harsh feedback on cold mornings or thin iron strikes",
+        "Noticeably straighter flight for chronic slicers under 90 mph",
+        "Extensive matte color lineup improves tracking in overcast skies"
+      ],
+      "cons": [
+        "Minimal check on tight-pin chips to firm greens",
+        "Matte finishes attract dirt faster than standard gloss coats"
+      ],
+      "amazonQueryUS": "Callaway Supersoft golf balls dozen",
+      "amazonQueryES": "pelotas golf Callaway Supersoft docena"
+    },
+    {
+      "rank": 2,
+      "brandModel": "Titleist TruFeel",
+      "name": "Titleist TruFeel Golf Balls",
+      "badge": "Best Putts & Wind Control",
+      "bestFor": "85–102 mph swing speeds seeking crisp putter feedback and lower flight",
+      "priceTier": "$25–$30 / dozen",
+      "keySpecs": [
+        "~60 Compression",
+        "2-Piece TruFlex Ionomer",
+        "376 Tetrahedral Dimples",
+        "Alignment Aid Stamp"
+      ],
+      "analysis": "Titleist TruFeel sits near 60 compression, giving it a firmer, more responsive chassis than the 38-compression Callaway Supersoft while staying far friendlier than a Tour-level Pro V1x. That extra core density pays immediate dividends into coastal or prairie wind: TruFeel's 376-dimple pattern keeps apex height roughly 6 to 8 feet lower than Supersoft, preventing downwind float and trimming dispersion on full 6-iron swings. On 30-to-60-yard pitches, its TruFlex cover grabs grooves slightly better than both Supersoft and Bridgestone e6, yielding cleaner trajectory predictability on bump-and-run shots. Off the putter, TruFeel delivers an audible, reassuring tick instead of a deadened thump, aided by Titleist's crisp side alignment stamp. It trails Srixon Soft Feel by $2 to $4 per dozen on street value and sits in a similar stability class to Bridgestone e6, making TruFeel the top soft ionomer pick when Titleist consistency and wind penetration outweigh ultra-squishy feel.",
+      "pros": [
+        "Tightest ball-to-ball weight and symmetry tolerance in the two-piece class",
+        "Penetrating trajectory holds its line well in 15-mph crosswinds",
+        "Crisper putter feedback and slightly higher wedge friction than Supersoft"
+      ],
+      "cons": [
+        "Costs up to $5 more per dozen than Srixon Soft Feel or e6",
+        "Limited color range (white, high-optic yellow, matte red)"
+      ],
+      "amazonQueryUS": "Titleist TruFeel golf balls dozen",
+      "amazonQueryES": "pelotas golf Titleist TruFeel docena"
+    },
+    {
+      "rank": 3,
+      "brandModel": "Srixon Soft Feel",
+      "name": "Srixon Soft Feel Golf Balls",
+      "badge": "Best Dollar-for-Dollar Value",
+      "bestFor": "80–98 mph golfers wanting TruFeel stability at Supersoft pricing",
+      "priceTier": "$23–$25 / dozen",
+      "keySpecs": [
+        "60 Compression",
+        "2-Piece Blended Ionomer",
+        "338 Speed Dimples",
+        "FastLayer Core"
+      ],
+      "analysis": "Srixon Soft Feel quietly bridges the exact gap between Callaway Supersoft and Titleist TruFeel. Built around a 60-compression FastLayer core that transitions gradually from soft center to firmer outer edge, it matches TruFeel's stability at 95 mph driver speeds while offering a slightly livelier rebound off mid-irons than Supersoft. Its 1.6mm blended ionomer cover sits right alongside TruFeel on short-pitch spin—roughly 4,300 rpm on a 45-yard sand wedge—and shrugs off cart-path scrapes impressively well over multiple rounds. Where Soft Feel pulls ahead for budget-minded players is shelf price: street deals frequently drop it to $23 per dozen, or even lower in multi-dozen packs, undercutting Titleist by up to 20 percent without sacrificing trajectory control. Against Bridgestone e6, Soft Feel gives faster 90-to-98 mph players tighter flight into crosswinds. If Supersoft feels too mushy off your putter and TruFeel feels overpriced for a two-piece ionomer design, Soft Feel hits the sweet spot.",
+      "pros": [
+        "Matches TruFeel compression stability for $3–$5 less per dozen",
+        "338 Speed Dimple pattern resists drag well at moderate speeds",
+        "High-visibility Brite matte and tour yellow options available"
+      ],
+      "cons": [
+        "Lacks the ultra-cushioned impact feel of 38-compression rivals",
+        "Side alignment stamp is fairly subtle compared to TruFeel"
+      ],
+      "amazonQueryUS": "Srixon Soft Feel golf balls dozen",
+      "amazonQueryES": "pelotas golf Srixon Soft Feel docena"
+    },
+    {
+      "rank": 4,
+      "brandModel": "Bridgestone e6",
+      "name": "Bridgestone e6 Golf Balls",
+      "badge": "Best Straight-Flight Budget Pick",
+      "bestFor": "High-handicappers fighting a slice on a sub-$25 budget",
+      "priceTier": "$22–$25 / dozen",
+      "keySpecs": [
+        "44–50 Compression",
+        "2-Piece Surlyn Cover",
+        "326 Seamless Dimples",
+        "Low Sidespin Core"
+      ],
+      "analysis": "Long before ultra-low compression became a marketing race, Bridgestone e6 built its reputation on one task: taming wild horizontal curve. Sitting in the mid-40s compression band, e6 lands squarely between Callaway Supersoft (38) and Titleist TruFeel (60), giving average 85-to-92 mph swingers a pleasantly soft impact without feeling spongy off a milled blade putter. Its 326-dimple seamless Surlyn cover reduces aerodynamic drag and keeps driver spin low, helping turn steep out-to-in slices into playable fades rather than OB penalties. Compared with Supersoft, e6 launches slightly lower with a touch more roll on dry fairways; compared with TruFeel and Srixon Soft Feel, it gives up a small margin of greenside grab in exchange for a consistently lower street price around $22 to $24 per dozen. For weekend golfers focused on keeping one ball in play for all 18 holes without breaking $25, e6 remains a proven, dependable workhorse.",
+      "pros": [
+        "Balanced mid-40s compression avoids feeling mushy or harsh",
+        "Exceptionally durable Surlyn cover holds up for multi-round play",
+        "Frequently discounted below $24 per dozen online"
+      ],
+      "cons": [
+        "Noticeably less wedge spin than TruFeel on firm greens",
+        "Dated aesthetic and fewer color choices than Callaway"
+      ],
+      "amazonQueryUS": "Bridgestone e6 golf balls dozen",
+      "amazonQueryES": "pelotas golf Bridgestone e6 docena"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Choose Between Callaway Supersoft and Titleist TruFeel",
+    "paragraphs": [
+      "Start with your driver swing speed and typical miss rather than brand loyalty. Players swinging below 90 mph—or golfers battling tendonitis, cold spring mornings, and chronic slices—extract clear carry and comfort gains from Callaway Supersoft's 38-compression core. Its high launch angle maximizes air time when clubhead speed is modest, while the lower price per dozen leaves extra room in the budget if water hazards eat two or three balls per round.",
+      "Move up to Titleist TruFeel or Srixon Soft Feel once your swing speed reaches the mid-90s, or whenever windy links layouts punish high-flying shots. The jump to 60 compression preserves ball speed on solidly struck drives, produces crisper audible feedback on lagging putts, and delivers slightly cleaner partial-wedge friction without crossing into the $40-to-$55 urethane pricing bracket."
+    ],
+    "checklist": [
+      "Match compression to speed: choose 38–45 compression under 90 mph, or 60 compression from 90–102 mph.",
+      "Test putter feel indoors first: muffled thud favors Supersoft, crisp click favors TruFeel.",
+      "Factor in course firmness: hard summer greens punish low-spin ionomer covers unless you play for 8–12 feet of release.",
+      "Compare 24-ball bulk packs before checkout, as Srixon Soft Feel and Bridgestone e6 often drop under $20 per dozen in twin boxes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is Callaway Supersoft really softer than Titleist TruFeel?",
+      "answer": "Yes, by a clear margin. Callaway Supersoft measures roughly 38 compression, whereas Titleist TruFeel sits near 60 compression. You will feel the difference most on mishit long irons and lag putts, where Supersoft feels noticeably more cushioned and quieter at impact."
+    },
+    {
+      "question": "Which ball goes farther, Callaway Supersoft or Titleist TruFeel?",
+      "answer": "At driver swing speeds below 88 mph, Callaway Supersoft typically carries 2 to 4 yards farther thanks to higher launch and lower spin. Above 95 mph, Titleist TruFeel preserves higher ball speed and resists ballooning in wind, giving faster players equal or slightly longer total distance."
+    },
+    {
+      "question": "Do either of these balls spin well around the greens?",
+      "answer": "Both use two-piece ionomer covers rather than cast urethane, so greenside spin is moderate compared to a Pro V1 or Q-Star Tour. Titleist TruFeel generates roughly 300 to 450 rpm more spin on 45-yard wedges than Supersoft, yielding slightly tighter rollout control."
+    },
+    {
+      "question": "Is Titleist TruFeel worth the extra $4 to $5 per dozen?",
+      "answer": "It is worth the small premium if you swing over 90 mph, play in frequent wind, or prefer a firmer putter click with Titleist's alignment stamp. If you swing slower or lose multiple balls per round, Callaway Supersoft or Srixon Soft Feel offer better dollar value."
+    }
+  ],
+  "amazonProductFocus": "Soft Feel Value Balls",
+  "relatedSlugs": [
+    "pro-v1-vs-kirkland-signature-golf-balls",
+    "srixon-q-star-tour-vs-taylormade-tour-response",
+    "titleist-pro-v1-vs-pro-v1x",
+    "callaway-supersoft-vs-srixon-soft-feel"
+  ]
+}

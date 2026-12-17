@@ -1,0 +1,145 @@
+{
+  "id": 102,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "how-many-holes-does-a-golf-ball-last",
+  "primaryKeyword": "how many holes does a golf ball last",
+  "secondaryKeywords": [
+    "how many holes does a golf ball last",
+    "Titleist Pro V1",
+    "Srixon Q-Star Tour",
+    "US golf ball guide"
+  ],
+  "title": "How Long Does One Golf Ball Last? (Core Fatigue)",
+  "metaDescription": "Even without cart-path rash, repeated 100+ mph impacts eventually fatigue a golf ball—typically 72 to 108 holes (4 to 6 clean rounds).",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1195,
+  "readTimeMinutes": 5,
+  "directAnswer": "If you avoid cart paths, trees, and water hazards, a modern golf ball remains aerodynamically and structurally sound for roughly 72 to 108 holes—about 4 to 6 full 18-hole rounds. After 250 to 400 full-swing strikes, micro-cracking in the polybutadiene core and cover shear wear gradually drop ball speed by 1 to 2 mph and destabilize spin.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist Pro V1",
+    "Srixon Q-Star Tour"
+  ],
+  "comparisonTable": {
+    "caption": "Expected Lifespan of Modern Golf Balls by Cover Type & Swing Speed (Clean Strikes Only)",
+    "headers": [
+      "Golf Ball Category",
+      "Example Model",
+      "Cover Chemistry",
+      "Typical Holes Before Retirement",
+      "Primary Failure Mode"
+    ],
+    "rows": [
+      [
+        "Tour Cast Urethane (3-Piece)",
+        "Titleist Pro V1",
+        "Cast Thermoset Urethane",
+        "72–108 holes (4–6 rounds)",
+        "Wedge groove shear & core fatigue"
+      ],
+      [
+        "Mid-Compression Urethane",
+        "Srixon Q-Star Tour",
+        "Thin Urethane + Spin Skin+",
+        "72–90 holes (4–5 rounds)",
+        "Paint/coating wear & slight scuffing"
+      ],
+      [
+        "Budget TPU Urethane",
+        "Direct-to-consumer TPU",
+        "Injection-Molded TPU",
+        "36–72 holes (2–4 rounds)",
+        "Cover yellowing, seam splitting, peeling"
+      ],
+      [
+        "2-Piece Distance Ionomer",
+        "Hard Surlyn / Ionomer",
+        "Blended Ionomer Resin",
+        "108–144+ holes (6–8 rounds)",
+        "Core hysteresis loss before cover cracks"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-pros-change-balls-every-few-holes",
+      "heading": "Tour Pros vs. Amateurs: Separating Marketing From Physics",
+      "paragraphs": [
+        "Watch any PGA Tour broadcast and you will notice players tossing a fresh ball to a caddie or young fan after three or four holes, even without hitting a tree. Tour staffers do that because they receive unlimited free inventory and rely on pristine dimple edges to hold razor-sharp greens from 150 yards. One aggressive 58-degree wedge strike with fresh tour grooves can shave tiny ribbons off a soft urethane cover, altering aerodynamic lift by a fraction of a percent—enough to turn a 12-foot birdie putt into a 25-footer.",
+        "For everyday golfers paying $3 to $4.50 per ball, retiring a ball every four holes makes zero financial sense. Independent robot impact testing shows that a clean Titleist Pro V1 or Srixon Q-Star Tour loses virtually zero measurable carry distance across its first 54 to 72 holes, provided the dimple lattice remains intact and free of raised burrs."
+      ],
+      "bullets": [
+        "Tour pros swap balls every 3 to 6 holes primarily to protect micro-aerodynamics and wedge-spin consistency.",
+        "An average 15-handicap golfer shoots ~90 strokes minus ~33 putts = ~57 full or partial strikes per 18-hole round.",
+        "Across 4 clean rounds (72 holes), a single ball absorbs roughly 225 to 250 non-putter impacts."
+      ]
+    },
+    {
+      "id": "what-core-fatigue-actually-is",
+      "heading": "Inside Core Fatigue: How 100+ mph Strikes Break Down Polybutadiene",
+      "paragraphs": [
+        "Golf ball cores are compression-molded from synthetic polybutadiene rubber blended with zinc diacrylate cross-linking agents. Every time a 460cc titanium driver face strikes the ball at 100 mph, the sphere flattens into an oval against the clubface for roughly 450 microseconds before springing back. Over hundreds of violent deformations—especially in indoor simulator bays where one ball takes 150 driver swings in a single evening—the internal polymer cross-links begin experiencing mechanical hysteresis fatigue.",
+        "You will not see core fatigue from the outside, yet launch monitors catch it. After roughly 300 to 400 high-speed driver strikes, an aging core warms up less efficiently, sheds 1 to 2 mph of peak ball speed (worth 3 to 5 yards of carry), and can develop slight out-of-round compression asymmetries. Harder ionomer distance balls tolerate slightly more total strikes before losing rebound, while softer 70-compression cores like the Srixon Q-Star Tour (~70–74 compression, 3-piece) trade extreme simulator endurance for buttery iron feel."
+      ],
+      "proTip": "Never use your tournament or weekend gamer balls for high-rep garage simulator sessions—one 120-shot simulator workout ages a core faster than three outdoor 18-hole rounds."
+    },
+    {
+      "id": "cover-wear-and-dimple-damage",
+      "heading": "Cover Abrasion: When Scuffs Cost You Real Yards and Accuracy",
+      "paragraphs": [
+        "In real outdoor play, cover abrasion usually ends a ball's useful life long before internal core fatigue sets in. Modern cast thermoset urethane covers on models such as the Titleist Pro V1 (388 dimples) resist cracking remarkably well, yet a single skip across an asphalt cart path or a sharp groove edge out of sandy rough raises jagged flaps of urethane. Those raised burrs disrupt boundary-layer airflow around the dimples, increasing aerodynamic drag and forcing unstable knuckleball curvature.",
+        "Wind-tunnel tests demonstrate that a dime-sized cart-path scuff can steal 8 to 15 yards of carry and push shots offline by 10 yards or more in crosswinds. By contrast, light cosmetic grass stains, Sharpie bleed, or minor paint dullness from bunker sand do not distort airflow—a quick wipe with a wet towel restores 100 percent of performance."
+      ],
+      "subheading": "Cast Urethane vs. TPU vs. Ionomer Durability",
+      "subParagraphs": [
+        "Cast thermoset urethane is chemically cured into a permanent cross-linked shell, so it scuffs smoothly without splitting or delaminating. Cheaper injection-molded TPU covers found on several budget urethane balls look similar out of the sleeve, yet tend to shear in thicker strips along sharp wedge grooves and can crack along the molding seam after 36 to 54 holes."
+      ]
+    },
+    {
+      "id": "the-retirement-checklist-for-budget-golfers",
+      "heading": "Practical Rules for Retiring a Ball Without Wasting Money",
+      "paragraphs": [
+        "Most amateurs lose a golf ball to a pond or fescue patch every 12 to 25 holes anyway, which explains why few weekend players ever witness true core fatigue. Whenever you actually nurse one ball across a whole month of Saturday mornings, track its mileage simply by marking a small dot next to the number after every completed 18-hole round. Four dots—72 holes—is an ideal checkpoint to downgrade a clean ball from your gamer pocket into your practice shag bag.",
+        "Between rounds, avoid leaving your golf bag parked in a 130-degree car trunk during July or an uninsulated freezing shed in January. Extreme heat accelerates polymer hardening inside the core, while hitting a frozen 35-degree ball at 105 mph can micro-fracture an otherwise fresh ionomer or urethane mantle in one swing."
+      ],
+      "bullets": [
+        "Retire immediately if a scuff catches your fingernail across multiple dimples.",
+        "Retire immediately if you spot any hairline crack along the cover seam or discoloration from pond submersion.",
+        "Downgrade clean balls to your practice chipping bag after 4 to 6 full rounds (72 to 108 holes).",
+        "Store sleeves indoors between 55°F and 75°F to preserve factory polybutadiene elasticity."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How many rounds can a simulator golf ball last before cracking?",
+      "answer": "In an indoor launch monitor bay—where every shot hits an impact screen and the ball absorbs constant 100+ mph driver impacts without putting breaks—a premium cast urethane ball typically lasts 150 to 300 full swings before losing ball speed or splitting the cover."
+    },
+    {
+      "question": "Does washing a golf ball with soap and warm water hurt its lifespan?",
+      "answer": "No. Mild dish soap, lukewarm water, and a soft nylon brush clean dimple bottoms safely without hurting urethane or ionomer covers. Avoid soaking balls overnight in harsh bleach or acetone solvents, which can dry out clear coats and soften paint."
+    },
+    {
+      "question": "Do higher-compression balls last longer than soft 50-compression balls?",
+      "answer": "Generally yes. Firmer 90-to-100-compression cores deform less dramatically against the driver face, reducing internal polymer heat buildup and maintaining initial rebound longer—especially for players swinging above 100 mph."
+    },
+    {
+      "question": "Are scuffed balls still legal to play under USGA Rules?",
+      "answer": "Yes, normal play scuffs do not make a ball illegal, and you may continue playing a scuffed ball until a hole is finished. Under Rule 4.2c, you are only allowed to substitute a ball mid-hole if it is visibly cut or cracked—not merely scraped or scratched."
+    }
+  ],
+  "amazonProductFocus": "Durable Tour Golf Balls",
+  "relatedSlugs": [
+    "epsom-salt-golf-ball-balance-test",
+    "red-vs-yellow-stakes-golf-rules",
+    "when-to-retire-a-scuffed-golf-ball",
+    "waterlogged-golf-balls-distance-loss"
+  ]
+}

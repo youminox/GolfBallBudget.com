@@ -1,0 +1,150 @@
+{
+  "id": 156,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "provisional-golf-ball-rule-explained",
+  "primaryKeyword": "provisional golf ball rule explained",
+  "secondaryKeywords": [
+    "provisional golf ball rule explained",
+    "TaylorMade Distance+",
+    "Titleist TruFeel",
+    "US golf ball guide"
+  ],
+  "title": "Provisional Golf Ball Rule Explained (Rule 18.3)",
+  "metaDescription": "Exact announcement wording, when you cannot hit a provisional (water penalty areas), and how Local Rule E-5 keeps pace of play moving.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1491,
+  "readTimeMinutes": 7,
+  "directAnswer": "Under USGA Rule 18.3, you may hit a provisional ball only when your original shot might be lost outside a penalty area or out of bounds. You must clearly announce 'I am hitting a provisional ball' before swinging, and you cannot hit a provisional if the ball is known or virtually certain to be inside a red or yellow penalty area.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "TaylorMade Distance+",
+    "Titleist TruFeel"
+  ],
+  "comparisonTable": {
+    "caption": "USGA Rule 18.3 & Local Rule E-5 Decision Matrix",
+    "headers": [
+      "On-Course Situation",
+      "Provisional Allowed?",
+      "Governing Rule",
+      "Penalty & Next Action"
+    ],
+    "rows": [
+      [
+        "Ball sliced toward deep woods or thick rough",
+        "Yes",
+        "Rule 18.3a",
+        "Announce provisional; play from same spot (counts as 1 penalty stroke if original isn't found in 3 minutes)."
+      ],
+      [
+        "Ball headed near white Out-of-Bounds stakes",
+        "Yes",
+        "Rule 18.3a",
+        "Announce provisional; becomes ball in play under stroke-and-distance if original is OB."
+      ],
+      [
+        "Ball clearly splashed into pond or red-staked creek",
+        "No",
+        "Rule 17.1 & 18.3a",
+        "Must take penalty-area relief (1-stroke penalty); hitting a second ball without announcing puts it in play under stroke-and-distance."
+      ],
+      [
+        "Ball may be lost in woods, OR may be in penalty area",
+        "Yes",
+        "Rule 18.3a",
+        "Allowed because ball could be lost outside the penalty area; abandon provisional if original is found in bounds or known in penalty area."
+      ],
+      [
+        "Ball lost or OB when Local Rule E-5 is active",
+        "Optional",
+        "Model Local Rule E-5",
+        "Skip walking back; drop within two club-lengths of nearest fairway edge for a 2-stroke penalty."
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "exact-announcement-wording-rule-18-3",
+      "heading": "Exact Announcement Wording Required Under Rule 18.3",
+      "paragraphs": [
+        "Teeing up a second ball without saying the right words is one of the costliest unforced errors in recreational and club golf. Under USGA Rule 18.3b, you must explicitly inform your playing partners or opponent that you are playing a provisional ball before you make your stroke. Using the word 'provisional'—such as saying 'I am hitting a provisional ball, Titleist 4'—removes all ambiguity.",
+        "Vague phrases like 'Let me hit another one just in case' or 'I'm going to reload' fail the USGA requirement. Without a clear provisional announcement, that second tee shot immediately becomes your ball in play under stroke-and-distance penalty (Rule 18.1), meaning even if you walk forward and find your original ball sitting cleanly in the light rough, your first ball is dead and you are hitting four from the fairway."
+      ],
+      "bullets": [
+        "Timing matters: you must declare and hit the provisional before walking forward to search for the original ball.",
+        "If the whole group walks 120 yards down the fairway first, you lose the right to hit a provisional and must return to the tee if the ball isn't found.",
+        "Always use a different ball number, brand, or color—such as pulling a yellow TaylorMade Distance+ after hitting a white Titleist TruFeel—so both balls are impossible to confuse."
+      ],
+      "proTip": "Speak loud enough for at least one playing partner to acknowledge your declaration, and call out the brand and ball number before setting the ball on the tee."
+    },
+    {
+      "id": "when-provisional-is-illegal-penalty-areas",
+      "heading": "Why You Cannot Hit a Provisional for a Water Penalty Area",
+      "paragraphs": [
+        "Many weekend foursomes mistakenly hit a provisional whenever a drive flies toward a lake or red-staked marsh. Under Rule 18.3a, a provisional ball is strictly limited to shots that might be lost outside a penalty area or out of bounds. If everyone watches your ball splash into a pond or disappear into a well-defined yellow- or red-staked wetland with no chance of being lost outside the stakes, a provisional is not permitted.",
+        "If you drop a second ball on the tee anyway and hit it into the fairway, that second ball automatically becomes your ball in play under stroke-and-distance (hitting three off the tee), forfeiting your right to drop near the water hazard's point of entry. The single exception occurs when you cannot tell whether the ball went into the penalty area or got lost in tall fescue or trees outside the penalty stakes. When reasonable doubt exists that the ball could be lost outside the line, a provisional is legal."
+      ],
+      "bullets": [
+        "Known or virtually certain (95%+ likelihood) inside red/yellow stakes = no provisional allowed; proceed forward for Rule 17.1 relief.",
+        "Uncertain whether the ball stopped short in heavy rough outside the stakes or bounced in = provisional allowed.",
+        "If you hit a legal provisional and then discover your original ball definitely lies inside the penalty area, you must abandon the provisional and take relief from the penalty area."
+      ]
+    },
+    {
+      "id": "playing-the-provisional-and-abandoning-it",
+      "heading": "Advancing a Provisional Ball Until You Reach the Search Area",
+      "paragraphs": [
+        "Once your provisional is airborne and lands 30 yards short of where your original drive disappeared, you are allowed to keep playing that provisional ball all the way up to the spot where the original ball is likely located—without turning the provisional into your permanent ball yet. For example, if your provisional lies 190 yards out and your original ball disappeared near a 250-yard dogleg, you can hit your provisional approach shot toward the green before walking up to look.",
+        "However, the moment you hit the provisional from a point closer to the hole than where the original ball is estimated to be (or from the same distance), the provisional officially becomes your ball in play and the original ball is abandoned, even if someone spots it a minute later. Also remember the 2019 USGA search clock: you get exactly three minutes to look for the original ball once you reach the search area, not five minutes."
+      ],
+      "subheading": "What If You Lose the Provisional Ball Too?",
+      "subParagraphs": [
+        "You are permitted to hit a second provisional ball for your first provisional—announcing 'second provisional'—from the same spot if both shots sail toward the woods. That second provisional lies five off the tee if neither earlier ball turns up inside three minutes."
+      ]
+    },
+    {
+      "id": "model-local-rule-e5-and-budget-tips",
+      "heading": "Model Local Rule E-5: The Two-Stroke Fairway Drop Alternative",
+      "paragraphs": [
+        "Walk-of-shame trips back to the tee destroy four-hour pace of play when players fail to hit a provisional. To fix that bottleneck for casual rounds and club play, the USGA introduced Model Local Rule E-5. Where a golf course adopts E-5 on its scorecard or local rules sheet, a golfer whose ball is lost or out of bounds may take a two-stroke penalty drop instead of returning to the previous spot.",
+        "To execute E-5 properly, estimate the point where the original ball went out of bounds or became lost, find the nearest fairway edge (no closer to the hole), and imagine a line connecting both points. You may drop anywhere within two club-lengths into the fairway or between those reference lines. Because you incur two penalty strokes rather than one, a lost drive means you are hitting your fourth shot from the fairway—the exact same score position as hitting three off the tee and finding the fairway—while saving ten minutes and another $2 golf ball."
+      ],
+      "bullets": [
+        "Model Local Rule E-5 applies to general play and club events only when the committee adopts it; it is never used in elite or PGA Tour competitions.",
+        "You cannot use E-5 if you already played a provisional ball—once a provisional is hit, E-5 is off the table for that shot.",
+        "Carry bright matte or yellow value balls like TaylorMade Distance+ or Titleist TruFeel in a side pocket specifically for provisional tee shots so you never confuse them with your primary gamer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "If I find my original ball in a terrible unplayable lie, can I just play my provisional instead?",
+      "answer": "No. Under Rule 18.3c, if your original ball is found in bounds within the three-minute search window, you must abandon your provisional ball immediately—even if your original sits behind a tree root or deep inside a bush. At that point, your options are playing it as it lies or taking unplayable-ball relief under Rule 19 for one penalty stroke."
+    },
+    {
+      "question": "Do I get extra time to search if I hit a provisional ball?",
+      "answer": "No. Whether you hit a provisional or not, the search window for your original ball is strictly three minutes starting when you or your caddie reach the area where the ball is likely to be. Once three minutes expire without finding it, the ball is lost and your provisional automatically becomes the ball in play."
+    },
+    {
+      "question": "Does a provisional ball count toward my score if I find my original ball?",
+      "answer": "No. Any strokes made solely with the provisional ball—including penalty strokes connected to that provisional—are completely wiped away the moment your original ball is found in bounds within three minutes, provided you haven't already played the provisional from nearer the hole than the original ball's estimated spot."
+    },
+    {
+      "question": "Can I hit a provisional ball from the fairway or rough, not just the tee?",
+      "answer": "Yes. Rule 18.3 applies anywhere on the golf course outside a penalty area. If you blade a 5-iron from the fairway toward out-of-bounds stakes or deep woods, you can drop a provisional ball at that exact fairway spot (or place it if your original was on a tee), announce 'provisional,' and hit before walking forward."
+    }
+  ],
+  "amazonProductFocus": "Distance+ TruFeel Golf Balls",
+  "relatedSlugs": [
+    "how-uv-flashlight-finds-golf-balls",
+    "how-mud-affects-golf-ball-flight",
+    "why-wet-grass-reduces-golf-ball-spin",
+    "do-golf-balls-expire-or-go-bad"
+  ]
+}

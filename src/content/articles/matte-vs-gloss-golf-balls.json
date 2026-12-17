@@ -1,0 +1,145 @@
+{
+  "id": 43,
+  "type": "informational",
+  "cluster": "golf-ball-physics-and-fitting",
+  "slug": "matte-vs-gloss-golf-balls",
+  "primaryKeyword": "matte vs gloss golf balls",
+  "secondaryKeywords": [
+    "matte vs gloss golf balls",
+    "Callaway Supersoft Matte",
+    "Volvik Vivid",
+    "US golf ball guide"
+  ],
+  "title": "Matte vs. Gloss Golf Balls: Spin, Roll & Wet Grip",
+  "metaDescription": "Lab data shows matte clearcoats lose dramatic spin when damp and roll slightly slower on greens. Compare glare, visibility, and durability.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 977,
+  "readTimeMinutes": 4,
+  "directAnswer": "In dry conditions, matte golf balls (Callaway Supersoft Matte, Volvik Vivid) perform nearly identically to gloss balls off the tee and eliminate sun glare. When wet from dew or rain, however, micro-textured matte clearcoats trap moisture and lose 25%–40% of wedge spin compared to gloss covers, launch higher, roll slightly slower on greens, and pick up dirt faster.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Callaway Supersoft Matte",
+    "Volvik Vivid"
+  ],
+  "comparisonTable": {
+    "caption": "Matte vs. Gloss Golf Ball Finish: Dry, Wet, and Putting Performance",
+    "headers": [
+      "Category",
+      "Matte Clearcoat Finish",
+      "Traditional Gloss Finish",
+      "Practical Winner"
+    ],
+    "rows": [
+      [
+        "Dry Driver Carry & Spin",
+        "Virtually identical to gloss",
+        "Baseline tour & distance spec",
+        "Tie (within 1–2 yards)"
+      ],
+      [
+        "Wet 50-Yard Wedge Spin",
+        "Sharp drop (25%–40% spin loss)",
+        "Moderate drop (10%–18% spin loss)",
+        "Gloss (much tighter check)"
+      ],
+      [
+        "Sun Glare at Address",
+        "Zero glare; diffused light",
+        "Bright specular hotspot in noon sun",
+        "Matte"
+      ],
+      [
+        "Putting Roll Speed",
+        "Slightly higher surface friction",
+        "Cleaner, slightly faster roll",
+        "Gloss (by a few inches on 20-ft putts)"
+      ],
+      [
+        "Dirt & Scuff Resistance",
+        "Holds grass stains; scuffs visibly",
+        "Wipes clean easily with towel",
+        "Gloss"
+      ],
+      [
+        "Popular Models",
+        "Callaway Supersoft Matte, Volvik Vivid",
+        "Titleist Pro V1, Callaway Supersoft Gloss",
+        "Depends on morning dew vs. bright glare"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-creates-a-matte-clearcoat",
+      "heading": "What Actually Separates a Matte Ball From a Gloss Ball",
+      "paragraphs": [
+        "Underneath the paint, a Callaway Supersoft Matte Red and a standard gloss white Callaway Supersoft share the exact same 38-compression polybutadiene core, 332 HEX aerodynamic dimples, and hybrid ionomer cover. The performance difference lives entirely in the microscopic top clearcoat sprayed over the pigment.",
+        "Traditional gloss balls use a smooth, high-gloss urethane clearcoat that reflects sunlight directly and sheds water droplets quickly. Matte finishes like those on the Volvik Vivid, Callaway Supersoft Matte, or Titleist Velocity Matte introduce fine silica or flattening agents into the topcoat, creating microscopic peaks and valleys that scatter light in every direction to produce that bold, velvety flat look."
+      ],
+      "bullets": [
+        "Same core engine: A matte finish never alters compression or static COR rebound.",
+        "Aerodynamic parity in dry air: Dimple geometry—not paint sheen—governs dry driver carry and flight stability."
+      ]
+    },
+    {
+      "id": "wet-wedge-spin-collapse-explained",
+      "heading": "The Wet-Wedge Trap: Why Matte Covers Slip in Morning Dew",
+      "paragraphs": [
+        "Independent robot testing by equipment analysts has uncovered a major hidden flaw with matte finishes: water turns them into flyers around the greens. When morning dew, wet rough, or light rain coats a micro-textured matte ball, water clings inside those tiny clearcoat valleys rather than beading off cleanly like it does on a slick gloss shell.",
+        "At impact on a 40- to 60-yard wedge shot, that trapped moisture forms a boundary film between clubface grooves and cover. Launch jumps 4 to 7 degrees higher while backspin plunges—often dropping 25% to 40% compared to a dry strike, and significantly worse than a wet gloss cover. Your crisp pitch slides up the wedge face and bounds 15 feet past the hole."
+      ],
+      "proTip": "Love the high-contrast look of Callaway Supersoft Matte Red or Green? Keep a sleeve of standard gloss balls in your bag for early-morning tee times before the dew burns off or any round with rain in the forecast."
+    },
+    {
+      "id": "putting-friction-and-sun-glare",
+      "heading": "Putting Roll Speed and Midday Glare Reduction",
+      "paragraphs": [
+        "That same micro-rough surface slightly increases rolling resistance on fast greens. Robot putting tests on 11- to 12-Stimp greens show matte balls finishing a couple of inches shorter than identical gloss models on 20-foot putts—small enough to adjust for within three holes, yet noticeable if you switch finishes mid-round.",
+        "Where matte finishes genuinely shine is visual comfort at address. Gloss white spheres reflect harsh midday sun straight back into your eyes when standing over a short putt or wedge shot, especially with polarized sunglasses. Matte orange, green, and red covers diffuse glare completely while delivering stark neon contrast against fairways and deep rough."
+      ],
+      "bullets": [
+        "Best visibility pairing: Matte orange or neon green against green summer rough; gloss yellow or matte red on overcast winter days.",
+        "Optical illusion: Bright matte colors make the ball appear slightly larger at address, which boosts confidence for many players."
+      ]
+    },
+    {
+      "id": "cleaning-durability-and-when-to-choose-each",
+      "heading": "Stain Resistance, Durability, and Smart Bag Choices",
+      "paragraphs": [
+        "After 18 holes, a matte ball tells the story of every bunker and fairway strike. The textured clearcoat grabs dark clay smudges, cart-path scrapes, and green chlorophyll stains far more stubbornly than a slick gloss coat, meaning a quick wipe with a dry towel rarely restores that fresh-out-of-the-sleeve pop.",
+        "Even so, matte balls earn a rightful spot in many bags when matched to the right conditions. Dry afternoon rounds under blinding sun? A Callaway Supersoft Matte ($25/dozen) or Volvik Vivid ($30–$33/dozen) tracks effortlessly in flight and never blinds you over a three-footer. Play at 7:00 a.m. in heavy dew, or rely on precision wedge spin? Stick with gloss."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do matte golf balls go as far as gloss golf balls?",
+      "answer": "In dry weather, yes. TrackMan and robot driver tests show dry matte and gloss versions of the exact same model—such as the Callaway Supersoft—carry within 1 to 2 yards of each other with virtually identical ball speed and driver spin."
+    },
+    {
+      "question": "Why do matte golf balls lose so much spin when wet?",
+      "answer": "The flattening agents that create a non-reflective finish leave microscopic surface roughness that holds a thin film of moisture. When a wedge strikes a damp matte ball, water prevents the cover from gripping the grooves, causing high-launching, low-spin shots that release unexpectedly."
+    },
+    {
+      "question": "Are there matte urethane tour golf balls?",
+      "answer": "They are rare, because tour players reject wet-spin unpredictability. Most matte balls—including Volvik Vivid, Callaway Supersoft Matte, and Titleist Velocity Matte—use 2-piece or 3-piece ionomer covers, though limited models like certain Vice Pro Drip/Shade editions offer matte-toned urethane finishes."
+    },
+    {
+      "question": "How do you clean stubborn grass stains off a matte golf ball?",
+      "answer": "Use a wet brush-style ball washer or a damp microfiber towel with a drop of mild dish soap after the round. Avoid harsh abrasive scrub pads, which polish shiny spots into the matte clearcoat."
+    }
+  ],
+  "amazonProductFocus": "matte finish golf balls",
+  "relatedSlugs": [
+    "how-cold-weather-affects-golf-balls",
+    "easiest-color-golf-ball-to-see",
+    "golf-ball-compression-chart-by-swing-speed",
+    "urethane-vs-ionomer-surlyn-golf-balls"
+  ]
+}

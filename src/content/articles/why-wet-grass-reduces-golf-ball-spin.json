@@ -1,0 +1,148 @@
+{
+  "id": 124,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "why-wet-grass-reduces-golf-ball-spin",
+  "primaryKeyword": "wet grass reduces golf ball spin",
+  "secondaryKeywords": [
+    "wet grass reduces golf ball spin",
+    "Frogger Amphibian Towel",
+    "Srixon Z-Star",
+    "US golf ball guide"
+  ],
+  "title": "Wet Grass & Flier Lies: Why Dew Kills Wedge Spin",
+  "metaDescription": "Hydroplaning water trapped between clubface grooves and a wet cover drops spin by up to 50%, sending irons 10 yards long over the green.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1205,
+  "readTimeMinutes": 5,
+  "directAnswer": "Wet grass reduces golf ball spin through microscopic hydroplaning: during the 0.0004-second impact window, water and crushed grass blades trapped between the clubface grooves and ball cover slash friction by 35% to 50%. On a 100-yard wedge shot, backspin can drop from 9,500 rpm to under 5,000 rpm, launching higher and carrying 8 to 12 yards long.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Frogger Amphibian Towel",
+    "Srixon Z-Star"
+  ],
+  "comparisonTable": {
+    "caption": "Typical Launch & Spin Loss Across Dry vs. Wet Turf Conditions (Mid-Handicap Benchmark)",
+    "headers": [
+      "Turf & Moisture Condition",
+      "8-Iron Backspin",
+      "54° Wedge (100 yds) Spin",
+      "Launch Angle Shift",
+      "On-Course Result"
+    ],
+    "rows": [
+      [
+        "Dry Tight Fairway",
+        "~7,400 rpm",
+        "~9,600 rpm",
+        "Baseline (~26° wedge)",
+        "Target carry with crisp 1-hop check"
+      ],
+      [
+        "Morning Dew Fairway",
+        "~5,500 rpm",
+        "~6,200 rpm",
+        "+2° to +3° higher",
+        "+3 to +6 yds carry, noticeable rollout"
+      ],
+      [
+        "Wet First-Cut Rough",
+        "~4,200 rpm",
+        "~4,600 rpm",
+        "+4° to +5° higher",
+        "+8 to +12 yds flier, minimal bite"
+      ],
+      [
+        "Rainy Semi-Rough (Ionomer Ball)",
+        "~3,300 rpm",
+        "~3,800 rpm",
+        "+5° higher",
+        "Knuckleball jump; up to 15 yds long"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "hydroplaning-impact-physics",
+      "heading": "The 0.0004-Second Hydroplane: How Moisture Kills Friction",
+      "paragraphs": [
+        "Every approach shot relies on friction between your clubface and the golf ball cover during a collision lasting roughly 400 microseconds (0.0004 seconds). On dry turf, crisp face milling and sharp wedge grooves channel air away and bite straight into the outer cover, forcing the ball to roll up the lofted face slightly before springing forward with 7,000 to 10,000 rpm of backspin.",
+        "Introduce morning dew, light rain, or juicy rough grass, and the collision acts exactly like an automobile tire hitting standing water at highway speed. If the grooves cannot evacuate that microscopic layer of moisture and plant sap fast enough, a thin film separates steel from urethane. Friction plunges by 35% to 50%, causing the ball to slide straight up the clubface instead of gripping it."
+      ],
+      "bullets": [
+        "Contact time lasts ~400 microseconds—too brief for clogged or worn grooves to clear thick water.",
+        "Wedge shots suffer the worst percentage drop because high-lofted faces rely heavily on tangential friction.",
+        "Wet grass blades crushed at impact coat the face in slick chlorophyll, magnifying the hydroplane effect."
+      ]
+    },
+    {
+      "id": "flier-lies-launch-numbers",
+      "heading": "Why Losing Spin Sends Approaches Flying Over the Green",
+      "paragraphs": [
+        "Golfer intuition suggests a wet lie should slow the ball down and leave shots short, yet the exact opposite happens whenever clean contact occurs on a 'flier lie.' Because the ball slides up the wet clubface rather than biting cleanly, two launch changes happen simultaneously: dynamic launch angle jumps 2 to 5 degrees higher while backspin collapses by 3,000 to 5,000 rpm.",
+        "In aerodynamics, backspin generates lift—up to a point—but excessive spin creates drag that caps forward travel. Dropping a 9-iron or pitching wedge from 8,800 rpm down to 4,800 rpm removes substantial air drag while keeping ball speed intact. The resulting 'knuckleball' trajectory sails higher, hangs longer, and lands shallowly 8 to 12 yards past your dry-fairway yardage before chasing straight into the back bunker."
+      ],
+      "subheading": "When Wet Rough Turns Heavy Instead",
+      "subParagraphs": [
+        "Fliers only happen when the clubhead reaches the back of the ball at near-full speed—typical in wet fairways, light first-cut rough, or clover lies sitting slightly perched.",
+        "If the ball settles deep into thick, soaked 3-inch rough, tangling grass grabs the hosel before impact, cutting clubhead speed by 10 to 15 mph and leaving the shot dead short instead."
+      ]
+    },
+    {
+      "id": "cover-chemistry-wet-conditions",
+      "heading": "Urethane Covers vs. Ionomer and Hydrophobic Coatings",
+      "paragraphs": [
+        "Not every golf ball loses spin equally when the fairway is soaked. Independent wet-wedge launch monitor testing consistently exposes a stark gap between cast thermoset urethane covers and slick 2-piece ionomer (Surlyn) shells. An ionomer distance ball that already peaks near 6,500 rpm on dry 50-yard pitches can crater below 3,500 rpm in morning dew—losing nearly half its stopping power and rolling across the green like a putt.",
+        "Modern tour urethane covers retain meaningfully more wet friction, especially models engineered with hydrophilic or micro-textured outer coatings. For example, Srixon's Spin Skin+ coating on the Z-Star and Q-Star Tour, alongside laser-etched micro-grooves on TaylorMade's raw wedge faces and Ping's Hydropearl chrome finishes, helps disperse surface water during impact so spin remains closer to 6,500–7,200 rpm rather than collapsing completely."
+      ]
+    },
+    {
+      "id": "groove-towel-discipline",
+      "heading": "Groove Maintenance and Towel Tactics for Dew Sweepers",
+      "paragraphs": [
+        "If you regularly tee off at 7:00 a.m. in dew or play in coastal drizzle, equipment prep protects more strokes than swing adjustments. Once a standard cotton towel gets soaked on hole four, wiping your wedge face only smears dirty water back across the grooves, guaranteeing your next approach hydroplanes.",
+        "Carrying a dual-layer waterproof towel like the Frogger Amphibian Towel keeps an inner microfiber layer bone-dry under a waterproof outer shell, letting you wipe both the wedge face and the golf ball completely dry on the green or whenever lift-clean-and-place applies. Pair that dry towel with a stiff nylon or brass groove brush clipped to your bag so mud and grass never sit inside the bottom three grooves where most wedge contact occurs."
+      ],
+      "proTip": "On dewy mornings, wipe the clubface with a bone-dry inner towel immediately before stepping into your address position—waiting 30 seconds after cleaning lets mist settle back onto the metal."
+    },
+    {
+      "id": "club-selection-strategy",
+      "heading": "Playing the Wet Flier: Smart Adjustments Inside 160 Yards",
+      "paragraphs": [
+        "When you cannot dry the ball under normal rules—such as an approach resting in wet fairway or damp first-cut rough—manage the lie like a tournament caddie instead of swinging harder. Take one less club than the yardage calls for (a smooth 9-iron instead of a stock 8-iron), choke down half an inch to steepen your strike slightly, and aim toward the front third of the green rather than a tucked back pin.",
+        "Finally, check your wedge groove age. Wedges played 70+ rounds lose sharp groove-edge radius, stripping away the drainage channels that prevent wet-lie hydroplaning. Keeping your 54- and 58-degree grooves clean and reasonably fresh is the cheapest way to restore morning-dew stopping power."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much spin does wet grass take off a wedge shot?",
+      "answer": "Moisture trapped between clubface grooves and the ball cover typically cuts spin by 35% to 50%. A dry 54-degree wedge producing 9,500 rpm from a clean fairway often drops to 4,600–6,200 rpm in morning dew or wet first-cut rough."
+    },
+    {
+      "question": "Why do flier lies go farther if the ball has less spin?",
+      "answer": "Lower backspin reduces aerodynamic drag while increasing vertical launch angle by 2 to 5 degrees as the ball slides up the wet face. With less drag slowing forward flight, the shot sails higher and carries 8 to 12 yards past normal distance."
+    },
+    {
+      "question": "Do urethane golf balls spin better in wet conditions than ionomer balls?",
+      "answer": "Yes. Cast thermoset urethane balls like the Srixon Z-Star and Titleist Pro V1 maintain substantially higher wet friction than slick ionomer balls. Wet tests frequently show ionomer covers dropping below 4,000 rpm on wedges, causing severe rollout."
+    },
+    {
+      "question": "Does a dry towel really change spin out of wet rough?",
+      "answer": "Even though you cannot dry the ball in the fairway unless lift-clean-and-place is active, wiping every speck of dew and grass off your clubface grooves with a dry towel like a Frogger Amphibian minimizes trapped moisture and restores predictable strike."
+    }
+  ],
+  "amazonProductFocus": "Frogger Amphibian Towel",
+  "relatedSlugs": [
+    "how-uv-flashlight-finds-golf-balls",
+    "how-mud-affects-golf-ball-flight",
+    "how-to-stop-losing-golf-balls",
+    "red-vs-yellow-stakes-golf-rules"
+  ]
+}

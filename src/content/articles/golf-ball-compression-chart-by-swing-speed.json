@@ -1,0 +1,186 @@
+{
+  "id": 39,
+  "type": "informational",
+  "cluster": "golf-ball-physics-and-fitting",
+  "slug": "golf-ball-compression-chart-by-swing-speed",
+  "primaryKeyword": "golf ball compression chart",
+  "secondaryKeywords": [
+    "golf ball compression chart",
+    "Callaway Supersoft",
+    "Srixon Q-Star Tour",
+    "US golf ball guide"
+  ],
+  "title": "Golf Ball Compression Chart by Swing Speed (34–105)",
+  "metaDescription": "Complete reference table mapping 20+ popular Titleist, Callaway, TaylorMade, Srixon, and Bridgestone compression ratings to driver swing speed.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1100,
+  "readTimeMinutes": 5,
+  "directAnswer": "Match your driver swing speed to golf ball compression on a 35–105 scale: sub-80 mph swings suit 35–55 compression balls like the Callaway Supersoft (38), 80–95 mph swings pair well with 60–75 compression models such as the Srixon Q-Star Tour (74), 95–105 mph fits 75–90 compression (Titleist Pro V1, ~87), and 105+ mph suits 90–105 compression balls like the Pro V1x.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Callaway Supersoft",
+    "Srixon Q-Star Tour"
+  ],
+  "comparisonTable": {
+    "caption": "2026 Golf Ball Compression Chart Mapped to Driver Swing Speed",
+    "headers": [
+      "Ball Model",
+      "Compression",
+      "Construction / Cover",
+      "Target Driver Speed",
+      "Approx. US Price"
+    ],
+    "rows": [
+      [
+        "Wilson Duo Soft",
+        "37",
+        "2-Piece / Ionomer",
+        "Under 85 mph",
+        "$22–$24 / doz"
+      ],
+      [
+        "Callaway Supersoft",
+        "38",
+        "2-Piece / Hybrid Ionomer",
+        "Under 90 mph",
+        "$24–$26 / doz"
+      ],
+      [
+        "Srixon Soft Feel",
+        "60",
+        "2-Piece / Soft Ionomer",
+        "75–95 mph",
+        "$23–$25 / doz"
+      ],
+      [
+        "Bridgestone Tour B RX",
+        "66",
+        "3-Piece / Cast Urethane",
+        "85–105 mph",
+        "$48–$50 / doz"
+      ],
+      [
+        "TaylorMade Tour Response",
+        "70",
+        "3-Piece / Cast Urethane",
+        "85–100 mph",
+        "$42–$45 / doz"
+      ],
+      [
+        "Srixon Q-Star Tour",
+        "74",
+        "3-Piece / Cast Urethane",
+        "80–98 mph",
+        "$35–$40 / doz"
+      ],
+      [
+        "TaylorMade TP5",
+        "85",
+        "5-Piece / Cast Urethane",
+        "95–110 mph",
+        "$54–$56 / doz"
+      ],
+      [
+        "Titleist Pro V1",
+        "~87 (est.)",
+        "3-Piece / Cast Urethane",
+        "95–115 mph",
+        "$55 / doz"
+      ],
+      [
+        "Vice Pro Plus",
+        "95",
+        "4-Piece / Cast Urethane",
+        "105+ mph",
+        "$35–$40 / doz"
+      ],
+      [
+        "Srixon Z-Star XV",
+        "102",
+        "4-Piece / Cast Urethane",
+        "105+ mph",
+        "$48–$50 / doz"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "how-golf-ball-compression-is-measured",
+      "heading": "How Compression Ratings Are Measured on Modern Balls",
+      "paragraphs": [
+        "Compression measures how much a golf ball deforms under a standardized compressive load—traditionally a 200-pound force applied inside an Atti-style mechanical spring gauge. A reading of 100 means the ball deflects roughly 0.100 inches under that load, while a lower number like 38 on a Callaway Supersoft indicates far greater deflection and a softer polybutadiene rubber core.",
+        "Several major manufacturers, notably Titleist and Bridgestone, stopped printing official compression numbers on retail boxes because modern multi-layer cores react differently depending on impact speed. Independent launch-monitor and durometer testing still places the Titleist Pro V1 around 87 and the Pro V1x near 100, giving golfers a reliable baseline when cross-shopping brands."
+      ],
+      "bullets": [
+        "Scale range: Modern USGA-conforming balls span roughly 34 to 105 on the compression scale.",
+        "Core vs. mantle effect: Multi-piece balls combine soft inner cores with stiffer mantles, raising overall compression while keeping wedge feel responsive.",
+        "Temperature sensitivity: Cold rounds below 50°F temporarily stiffen rubber cores by 10 to 15 compression points."
+      ]
+    },
+    {
+      "id": "swing-speed-brackets-explained",
+      "heading": "Matching Compression Brackets to Driver Swing Speed",
+      "paragraphs": [
+        "Choosing the right bracket starts with an honest launch-monitor driver speed rather than a wishful number. Golfers swinging under 85 mph generate less impact force, so a 37- to 60-compression ball like the Wilson Duo Soft or Srixon Soft Feel maximizes perceived softness, launches easily, and trims excess side-spin off the tee.",
+        "Once your driver speed settles between 85 and 100 mph, mid-compression urethane models such as the TaylorMade Tour Response (70) and Srixon Q-Star Tour (74) offer a sharp upgrade. You keep manageable driver compression without surrendering the greenside friction that firmer 3-piece and 5-piece tour covers provide on 60-yard pitches."
+      ],
+      "proTip": "Ignore clubhead speed labels if you carry a single-digit handicap at 90 mph. A 74-compression urethane ball like the Srixon Q-Star Tour holds firm greens far better than a 38-compression 2-piece distance ball.",
+      "subheading": "What Happens Above 105 mph",
+      "subParagraphs": [
+        "Tour-speed players exceeding 105 mph risk over-compressing ultra-soft 38-compression cores against a thin titanium driver face. Robot testing consistently shows that firmer 85- to 102-compression balls—including the TaylorMade TP5, Vice Pro Plus, and Srixon Z-Star XV—convert high impact force into 2 to 4 mph more ball speed and tighter dispersion in crosswinds."
+      ]
+    },
+    {
+      "id": "myth-vs-reality-distance-loss",
+      "heading": "Separating Distance Myths From Launch-Monitor Reality",
+      "paragraphs": [
+        "A common misconception claims slow swingers lose 20 yards if they touch a 90-compression ball, or that tour balls only work at 110 mph. In reality, a golf ball compresses on impact at every swing speed from 70 mph upward, and Titleist Pro V1 testing across 85 mph amateurs routinely shows driver carry within 2 to 4 yards of soft 2-piece models.",
+        "Where compression truly separates balls is acoustic feedback, spin slope, and iron trajectory. Softer 35–55 compression cores create a muted thump off the putter and wedges, whereas 90+ compression cores deliver crisp click feedback and slightly higher spin off short irons for players who attack tucked pins."
+      ],
+      "bullets": [
+        "Driver carry spread: Usually 2 to 6 yards between 40 and 95 compression at 90 mph when launch and spin match.",
+        "Spin separation: Soft 2-piece ionomer balls spin 1,500–2,500 RPM less on half-wedges than 74-compression urethane models.",
+        "Feel preference: Roughly 70% of golfers perceive softer sound as 'better feel' even when ball speeds are identical."
+      ]
+    },
+    {
+      "id": "how-to-test-two-compressions-on-course",
+      "heading": "A Simple 9-Hole Compression Test on Your Home Course",
+      "paragraphs": [
+        "Skip buying four dozen balls at once. Pick up two sleeves that sit roughly 20 to 30 compression points apart—for example, a 38-compression Callaway Supersoft and a 74-compression Srixon Q-Star Tour, or a 70-compression Tour Response and an 87-compression Pro V1—and play them side by side during a quiet evening nine.",
+        "Pay close attention to three checkpoints: carry distance on solid 7-iron approaches, roll-out on 40-yard pitch shots, and sound off your putter face. If the firmer ball launches lower and finishes within five feet on chips while feeling crisp rather than harsh, you have found your optimal compression floor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What happens if a slow swinger uses a high-compression golf ball?",
+      "answer": "At 75 to 85 mph, a 95- or 100-compression ball like the Srixon Z-Star XV feels notably firmer and slightly clicky off irons and wedges. You will only lose roughly 2 to 5 yards of driver carry compared to a 40-compression ball, though launch may sit 1 to 2 degrees lower."
+    },
+    {
+      "question": "Does lower compression always mean more distance?",
+      "answer": "No. While ultra-soft 37- to 45-compression balls help slower swings launch higher with reduced driver backspin, fast swings above 105 mph actually lose 2 to 4 mph of ball speed on ultra-soft cores because the core deforms past its ideal elastic rebound window."
+    },
+    {
+      "question": "Why doesn't Titleist publish Pro V1 compression numbers?",
+      "answer": "Titleist argues that a static single-point squeeze gauge oversimplifies how a multi-layer core and casing mantle respond under dynamic 100-mph impact. Independent compression gauges still consistently measure the standard Pro V1 around 85–88 and the Pro V1x near 98–102."
+    },
+    {
+      "question": "Should seniors automatically play 35–40 compression golf balls?",
+      "answer": "Not automatically. Senior golfers swinging under 80 mph benefit from 35–55 compression models like the Callaway Supersoft for easy launch and soft feel on thin strikes, while senior players swinging 85–92 mph who rely on short-game spin often score better with a 70–74 compression urethane ball."
+    }
+  ],
+  "amazonProductFocus": "compression golf balls",
+  "relatedSlugs": [
+    "easiest-color-golf-ball-to-see",
+    "urethane-vs-ionomer-surlyn-golf-balls",
+    "2-piece-vs-3-piece-vs-4-piece-golf-balls",
+    "how-cold-weather-affects-golf-balls"
+  ]
+}

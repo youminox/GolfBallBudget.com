@@ -1,0 +1,146 @@
+{
+  "id": 106,
+  "type": "informational",
+  "cluster": "golf-ball-physics-and-fitting",
+  "slug": "what-do-numbers-on-golf-balls-mean",
+  "primaryKeyword": "what do numbers on golf balls mean",
+  "secondaryKeywords": [
+    "what do numbers on golf balls mean",
+    "Titleist Pro V1",
+    "Titleist Pro V1x",
+    "US golf ball guide"
+  ],
+  "title": "What Do the Numbers on Golf Balls Mean? (1–4, 5–8)",
+  "metaDescription": "Myth-busting guide: why 1, 2, 3, 4 and high numbers (5–8) are strictly identification marks—not compression ratings—plus colored-number meaning.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1308,
+  "readTimeMinutes": 6,
+  "directAnswer": "The single-digit numbers printed beneath a golf ball logo (1–4 or 5–8) are strictly identification marks—they do not indicate compression, softness, quality, or distance. Under USGA Rule 6.3a, players must identify their own ball. A Titleist Pro V1 #1 and Pro V1 #4 are physically identical; only ink color (black for Pro V1, red for Pro V1x) signals a different model.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist Pro V1",
+    "Titleist Pro V1x"
+  ],
+  "comparisonTable": {
+    "caption": "Golf Ball Number Markings Explained: Identification vs. Engineering Specs",
+    "headers": [
+      "Number or Marking",
+      "Example Model",
+      "Actual Purpose",
+      "Common Myth",
+      "USGA Rule Context"
+    ],
+    "rows": [
+      [
+        "1, 2, 3, 4 (Standard)",
+        "Titleist Pro V1, TaylorMade TP5",
+        "Sleeve-by-sleeve player identification",
+        "Higher numbers fly farther or feel harder",
+        "Required differentiation under Rule 6.3a"
+      ],
+      [
+        "5, 6, 7, 8 (High Numbers)",
+        "Titleist Pro V1 / Pro V1x High #",
+        "Prevents duplicate numbers in foursomes",
+        "Tournament-reject or firmer tour batch",
+        "Identical spec to 1–4; reduces wrong-ball penalties"
+      ],
+      [
+        "Black vs. Red Ink",
+        "Titleist Pro V1 (Black) vs. Pro V1x (Red)",
+        "Quick visual distinction between models",
+        "Ink color marks seasonal manufacturing date",
+        "Black = ~87 comp mid flight; Red = ~96 comp high flight"
+      ],
+      [
+        "00–99 (Double Digits)",
+        "Titleist Custom Play Numbers / Callaway",
+        "Personalization (lucky number, birth year)",
+        "00 or 99 denotes compression rating",
+        "Conforming as long as model stays on USGA list"
+      ],
+      [
+        "90 or 100 (Vintage Stamp)",
+        "Classic 1970s–90s Tour Balata",
+        "Historical compression rating stamp",
+        "Modern 1–4 numbers evolved from this system",
+        "Discontinued on modern multilayer tour balls"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-play-numbers-exist",
+      "heading": "Why Sleeves Come Numbered 1, 2, 3, and 4—And Nothing More",
+      "paragraphs": [
+        "Open any standard dozen of Titleist Pro V1, Callaway Chrome Tour, or TaylorMade TP5 golf balls and you will find four three-ball sleeves stamped 1 through 4. Every ball inside that box shares the exact same core formula, mantle thickness, dimple mold, and compression rating. Manufacturers stamp four different digits solely so four golfers in the same group can play the identical popular ball without confusing whose Titleist sits in the left rough.",
+        "Under USGA Rule 6.3a, playing a wrong ball in stroke play carries a two-stroke penalty—and you must go back and play your original ball from the correct spot. Having three #1s or three #3s in a single sleeve also gives you an immediate provisional identification tool: if you tee off with a Titleist #1 and hit into the trees, announcing 'provisional Titleist #3' removes any ambiguity when searching downrange."
+      ],
+      "bullets": [
+        "A Titleist Pro V1 #1 and a Pro V1 #4 come off the exact same production line with identical ~87 compression.",
+        "Buying 'high numbers' (5, 6, 7, 8) simply guarantees nobody else in your weekend foursome is playing your number.",
+        "Always check both the brand logo and play number before swinging—a Sharpie dot adds a crucial second layer of certainty."
+      ],
+      "proTip": "Keep two different numbers in your pocket on tight driving holes—for example, tee off with a #1 and keep a #4 ready for a provisional so you never confuse first and second balls in deep rough."
+    },
+    {
+      "id": "where-the-compression-myth-started",
+      "heading": "Where the Compression Number Myth Actually Came From",
+      "paragraphs": [
+        "If play numbers have nothing to do with stiffness, why do so many golfers swear a #4 feels firmer than a #1? The confusion traces back to two real golf customs from the wound-ball era of the 1960s through the late 1990s. Back then, manufacturers stamped actual Atti compression ratings—most commonly 80, 90, or 100—right next to the play number in smaller font (or with color-coded text: red 90, black 100) on balls like the Titleist Tour Balata and Top-Flite Tour.",
+        "As solid-core multilayer balls replaced liquid-center rubber windings in the early 2000s, companies dropped stamped compression numbers from the cover because modern dual-core designs deform differently than wound balls. Meanwhile, a handful of golfers misremembered the old 90/100 stamps and fused them in clubhouse lore with the 1–4 play digits—or confused play numbers with the 2-piece, 3-piece, and 4-piece layer counts printed on retail boxes."
+      ]
+    },
+    {
+      "id": "colored-numbers-pro-v1-vs-pro-v1x",
+      "heading": "What Ink Colors Actually Signal on Titleist and Rival Balls",
+      "paragraphs": [
+        "While the digit itself means nothing mechanically, the ink color used to print that number often identifies the exact ball model at a glance. Titleist established the best-known color code in golf: standard Pro V1 balls carry black play numbers (and a black 'Pro V1' sidestamp), whereas Pro V1x balls carry red play numbers. That small visual cue matters because the two balls play noticeably differently—the Pro V1 (~87 compression, 388 dimples) flies lower with softer feel and slightly less iron spin, while the Pro V1x (~96 compression, 348 dimples) launches higher with firmer feedback and extra wedge bite.",
+        "Titleist extends this color system across specialty models as well: the Pro V1x Left Dash swaps in a black number paired with a distinct `-Pro V1x` left-dash sidestamp, and the softer Titleist AVX uses black numbers with its own AVX alignment arrow. Other brands use ink or font variations similarly—for example, Bridgestone distinguishes Tour B X, Tour B XS, Tour B RX, and Tour B RXS via clear sidestamps and colored accents on the sleeve packaging."
+      ]
+    },
+    {
+      "id": "high-numbers-and-custom-double-digits",
+      "heading": "High Numbers (5–8), Double Digits (00–99), and Model Numbers",
+      "paragraphs": [
+        "When you see a Titleist Pro V1 stamped with a 5, 6, 7, or 8, you are looking at a High Number box. They sell at the exact same $54.99 MSRP as 1–4 boxes and undergo identical quality control at Titleist's Ball Plant 3 in New Bedford, Massachusetts. Because Pro V1 accounts for roughly 70% of balls found in typical country club fairway traffic, grabbing a High Number box cuts your odds of sharing a number with a playing partner dramatically.",
+        "Double-digit balls like 00, 22, 67, or 99 come from custom print runs or limited tour editions (such as Rory McIlroy's #22 TaylorMade TP5 or Jordan Spieth's #00 Titleist). The only numbers printed on golf equipment that describe actual engineering sit on the box, not the ball cover: dimple counts (like 388 on Pro V1 or 332 on Callaway Supersoft), layer counts (2-piece vs. 5-piece), and compression ratings (such as Callaway Supersoft's ~38 or Srixon Z-Star XV's ~102)."
+      ],
+      "subheading": "Watch Out for Model Numbers That Look Like Specs",
+      "subParagraphs": [
+        "Brands also use numbers inside model names—Bridgestone e6 and e12 Contact, TaylorMade TP5 and TP5x, or Vice Pro vs. Vice Pro Plus. Here, '5' in TP5 genuinely stands for its 5-layer construction, while 'e6' and 'e12' mark different generations and target segments in Bridgestone's lineup. Always read the sidestamp rather than guessing from the play digit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a Titleist #1 fly differently than a Titleist #4?",
+      "answer": "No. Within the same model—for instance, two black-numbered Titleist Pro V1 balls—#1, #2, #3, #4, and high numbers #5–#8 are manufactured to identical core, mantle, dimple, and compression tolerances. There is zero difference in distance, spin, or durability between numbers."
+    },
+    {
+      "question": "Why do some golfers refuse to play a #2 or #4 golf ball?",
+      "answer": "Pure superstition. Many amateurs avoid #2 because it reminds them of double bogey, or avoid #4 because they associate four with high scores or four-putts. Conversely, tour players and club golfers often favor #1, #3, or custom double-digit numbers solely out of habit and confidence."
+    },
+    {
+      "question": "What does a black number vs. a red number mean on a Titleist ball?",
+      "answer": "On modern Titleist tour balls, black play numbers identify the standard 3-piece Pro V1 (mid trajectory, softer ~87 compression) or the specialty Pro V1x Left Dash, while red play numbers identify the 4-piece Pro V1x (higher trajectory, higher spin, ~96 compression)."
+    },
+    {
+      "question": "Are compression ratings ever printed on modern golf balls?",
+      "answer": "Almost never on current mainstream balls. Unlike 1970s–1990s wound balls that stamped '90' or '100' right on the cover, modern brands publish compression specs in fitting guides or occasionally on packaging, while reserving the cover exclusively for the brand logo, model sidestamp, and 1–4 or 5–8 play numbers."
+    }
+  ],
+  "amazonProductFocus": "Titleist Pro V1 high numbers",
+  "relatedSlugs": [
+    "driver-swing-speed-to-golf-ball-guide",
+    "cast-urethane-vs-tpu-golf-balls",
+    "golf-ball-driver-spin-vs-wedge-spin",
+    "matte-vs-gloss-golf-balls"
+  ]
+}

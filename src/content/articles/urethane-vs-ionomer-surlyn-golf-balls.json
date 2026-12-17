@@ -1,0 +1,145 @@
+{
+  "id": 40,
+  "type": "informational",
+  "cluster": "golf-ball-physics-and-fitting",
+  "slug": "urethane-vs-ionomer-surlyn-golf-balls",
+  "primaryKeyword": "urethane vs ionomer golf balls",
+  "secondaryKeywords": [
+    "urethane vs ionomer golf balls",
+    "Srixon Q-Star Tour",
+    "Callaway Supersoft",
+    "US golf ball guide"
+  ],
+  "title": "Urethane vs. Surlyn (Ionomer) Golf Balls Explained",
+  "metaDescription": "Side-by-side chemistry, wedge spin (RPM), scuff durability, and price comparison between cast-urethane tour covers and 2-piece ionomer.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1016,
+  "readTimeMinutes": 5,
+  "directAnswer": "Cast-urethane covers are thin (0.020–0.032 in.), soft, thermoset shells that grip wedge grooves for 9,000–10,500 RPM of spin, costing $35–$55 per dozen (e.g., Srixon Q-Star Tour or Titleist Pro V1). Surlyn/ionomer covers are thicker (0.050–0.065 in.), resilient thermoplastics priced at $18–$28 (e.g., Callaway Supersoft) that spin ~2,500 RPM less on wedges but resist scuffs far longer.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Srixon Q-Star Tour",
+    "Callaway Supersoft"
+  ],
+  "comparisonTable": {
+    "caption": "Cast Urethane vs. Surlyn (Ionomer) Cover Performance Breakdown",
+    "headers": [
+      "Performance Metric",
+      "Cast Thermoset Urethane",
+      "Surlyn / Ionomer Blend",
+      "On-Course Impact"
+    ],
+    "rows": [
+      [
+        "Typical Cover Thickness",
+        "0.020–0.032 inches",
+        "0.050–0.065 inches",
+        "Thinner urethane lets mantle boost ball speed"
+      ],
+      [
+        "56° Wedge Spin (Full Swing)",
+        "9,200–10,500 RPM",
+        "6,200–7,400 RPM",
+        "Urethane checks within 3–6 ft; ionomer releases"
+      ],
+      [
+        "50-Yard Pitch Launch",
+        "28°–31° (lower, biting)",
+        "34°–38° (higher, sliding)",
+        "Ionomer rides up the face before spinning"
+      ],
+      [
+        "Scuff & Cart-Path Durability",
+        "Moderate (18–36 holes)",
+        "High (36–72+ holes)",
+        "Ionomer shrugs off sharp wedge grooves"
+      ],
+      [
+        "Representative Models",
+        "Srixon Q-Star Tour, Pro V1",
+        "Callaway Supersoft, TruFeel",
+        "Tour control vs. straight forgiveness"
+      ],
+      [
+        "Typical US Retail Price",
+        "$35–$55 / dozen",
+        "$18–$28 / dozen",
+        "Save $15–$30/doz with ionomer if you lose balls"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "cover-chemistry-cast-urethane-vs-ionomer",
+      "heading": "The Chemistry Behind Urethane and Surlyn Covers",
+      "paragraphs": [
+        "Surlyn is DuPont's trademarked ionomer resin—a tough, injection-molded thermoplastic created by neutralizing ethylene-acid copolymers with metal ions like zinc or sodium. Manufacturers melt ionomer pellets and inject them cleanly around a core in seconds, creating an elastic, abrasion-resistant shell around 0.055 inches thick on balls like the Callaway Supersoft or Titleist TruFeel.",
+        "Cast thermoset urethane is a completely different chemical animal. Liquid prepolymers and curatives are mixed and poured into dimpled mold halves, forming permanent cross-linked molecular bonds under heat. Because thermoset urethane cannot simply be remelted once cured, production takes longer and raises retail cost, yet yields a supple 0.025-inch cover that stays tacky against scored clubfaces."
+      ],
+      "bullets": [
+        "Thermoplastic urethane (TPU): A middle-ground injection-molded urethane occasionally found on budget tour balls, though top models like Pro V1, TP5, and Srixon Q-Star Tour use cast thermoset urethane.",
+        "Hybrid ionomer: Additives blended into Surlyn (seen on Callaway Supersoft) soften acoustic feel without matching true urethane groove bite."
+      ]
+    },
+    {
+      "id": "wedge-spin-and-launch-angle-physics",
+      "heading": "Why Urethane Launches Lower and Spins Higher on Wedges",
+      "paragraphs": [
+        "When a 56-degree sand wedge strikes a hard ionomer cover, the ball slips slightly upward along the clubface before compressing and springing off. That vertical slip raises launch angle into the 34- to 38-degree window while starving the ball of friction, capping full-wedge backspin around 6,200 to 7,400 RPM.",
+        "A cast-urethane cover behaves like a soft racing tire gripping rough asphalt. Instead of sliding up the lofted face, the urethane momentarily deforms into the sharp edges of your wedge grooves, transferring tangential force into spin. Launch drops 3 to 5 degrees—producing that crisp, low tour flight—while backspin climbs past 9,500 RPM so approach shots hop once and stop."
+      ],
+      "proTip": "Notice your 40-yard pitches flying higher than expected and rolling past the flag? That high, floaty launch is classic ionomer face-slip—switching to a $35–$40 urethane ball like the Srixon Q-Star Tour lowers the flight window immediately."
+    },
+    {
+      "id": "driver-spin-and-straight-flight-tradeoffs",
+      "heading": "What Happens Off the Driver Face?",
+      "paragraphs": [
+        "Surprisingly, cover material plays a much smaller role off a 9- to 10.5-degree driver than off a 56-degree wedge. High-speed driver impact compresses the inner core and mantle layers deeply, so core stiffness and mantle design dictate most of your tee-shot spin and ball speed.",
+        "Still, 2-piece ionomer balls intentionally pair their thick Surlyn shells with low-compression cores to shave 200 to 400 RPM of driver spin. For golfers fighting a banana slice or high-handicap misses, that modest spin drop keeps tee shots straighter in the fairway, whereas a multi-layer urethane ball prioritizes iron and wedge control without giving away tee distance."
+      ],
+      "bullets": [
+        "Tee dispersion: Ionomer reduces slight gear-effect side-spin on toe and heel driver strikes.",
+        "Iron gapping: Urethane balls maintain tighter 10- to 12-yard gaps between 7-iron, 8-iron, and pitching wedge on firm greens."
+      ]
+    },
+    {
+      "id": "durability-cost-and-who-should-play-each",
+      "heading": "Durability, Cost Per Round, and the Smart-Budget Threshold",
+      "paragraphs": [
+        "Surlyn earns its reputation as a tank on municipal courses. A Callaway Supersoft or Titleist TruFeel can survive 36 holes of bunker shots, tree grazes, and aggressive wedge strikes with barely a smudge. Cast urethane, being softer and half as thick, picks up minor fuzzy groove tears from fresh wedges and noticeably scuffs if it clips a cart path.",
+        "Deciding which cover belongs in your bag comes down to your ball-loss rate and green firmness. If you lose three or more balls per round, paying $55 a dozen for Titleist Pro V1s burns cash for green-stopping spin you rarely use from the rough. Once you keep one ball in play for 9 to 18 holes—or play quick, sloped greens—stepping into value urethane like the Srixon Q-Star Tour ($35–$40) or Vice Pro transforms your short game."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do urethane golf balls go as far as Surlyn balls off the driver?",
+      "answer": "Yes, for most players. Modern 3-piece and 4-piece urethane balls use a firm mantle layer underneath the thin urethane cover to keep driver ball speed high and driver spin low, matching or beating 2-piece Surlyn balls once swing speeds reach 85+ mph."
+    },
+    {
+      "question": "How can I tell if a golf ball has a urethane or ionomer cover?",
+      "answer": "Check the box specs first—manufacturers always advertise 'cast urethane' because it costs more to make. By touch, urethane feels slightly duller, grippier, and less plasticky against a fingernail than slick, glossy ionomer."
+    },
+    {
+      "question": "Are all Srixon Q-Star golf balls urethane?",
+      "answer": "No—only the Srixon Q-Star Tour uses a cast-urethane cover. Standard Srixon Q-Star and Q-Star Ultispeed models feature ionomer covers built for straighter distance and lower cost, so double-check the 'Tour' badge before buying."
+    },
+    {
+      "question": "Is urethane worth it for a 20-handicap golfer?",
+      "answer": "Only if your tee game keeps balls out of hazards and water. A 20-handicapper who loses four balls per round saves significant money and hits straighter drives with a $25 ionomer ball like the Callaway Supersoft before upgrading once short-game scoring becomes the bottleneck."
+    }
+  ],
+  "amazonProductFocus": "urethane vs ionomer balls",
+  "relatedSlugs": [
+    "golf-ball-compression-chart-by-swing-speed",
+    "2-piece-vs-3-piece-vs-4-piece-golf-balls",
+    "how-cold-weather-affects-golf-balls",
+    "matte-vs-gloss-golf-balls"
+  ]
+}

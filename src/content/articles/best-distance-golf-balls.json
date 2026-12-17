@@ -1,0 +1,280 @@
+{
+  "id": 103,
+  "type": "transactional",
+  "cluster": "budget-and-distance-golf-balls",
+  "slug": "best-distance-golf-balls",
+  "primaryKeyword": "best distance golf balls",
+  "secondaryKeywords": [
+    "best distance golf balls",
+    "Titleist Velocity",
+    "Callaway Warbird",
+    "best distance golf comparison"
+  ],
+  "title": "Best Distance Golf Balls for Maximum Carry & Roll",
+  "metaDescription": "Add total yards with firm, low-spin cores. Compare Titleist Velocity, Callaway Warbird, TaylorMade Distance+, Pinnacle Rush, and Srixon Marathon on Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1609,
+  "readTimeMinutes": 7,
+  "directAnswer": "For maximum carry and fairway roll without paying tour prices, the Titleist Velocity (84 compression, 350 octahedral dimples) leads on high-launch driver carry, while the Callaway Warbird (90–95 compression, 386 HEX dimples) generates explosive speed for faster swingers. Budget shoppers looking for the lowest cost per yard should grab 15-ball packs of Pinnacle Rush or Srixon Marathon.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist Velocity",
+    "Callaway Warbird",
+    "TaylorMade Distance+",
+    "Pinnacle Rush",
+    "Srixon Marathon"
+  ],
+  "comparisonTable": {
+    "caption": "Specs & Value Comparison of Top Distance-Focused Ionomer Golf Balls",
+    "headers": [
+      "Model",
+      "Construction & Cover",
+      "Compression",
+      "Dimple Pattern",
+      "Pack Size & Price",
+      "Best For"
+    ],
+    "rows": [
+      [
+        "Titleist Velocity",
+        "2-Piece / NaZ+ Ionomer",
+        "~84 (Mid-Firm)",
+        "350 Octahedral",
+        "12 balls / $30–$35",
+        "High-launch carry & straight flight"
+      ],
+      [
+        "Callaway Warbird",
+        "2-Piece / Ionomer",
+        "~90–95 (Firm)",
+        "386 HEX Aero",
+        "12 balls / $22–$25",
+        "95+ mph swings chasing raw ball speed"
+      ],
+      [
+        "TaylorMade Distance+",
+        "2-Piece / Ionomer",
+        "~77 (Moderate)",
+        "342 Extended Flight",
+        "12 balls / ~$25",
+        "Softer feel with lower driver spin"
+      ],
+      [
+        "Pinnacle Rush",
+        "2-Piece / Ionomer",
+        "~75–80 (Mid)",
+        "332 Icosahedral",
+        "15 balls / $18–$22",
+        "Lowest cost per yard & forgiving flight"
+      ],
+      [
+        "Srixon Marathon",
+        "2-Piece / Tough Ionomer",
+        "~98 (Very Firm)",
+        "333 Speed Dimple",
+        "15 balls / ~$20",
+        "Extreme durability & hot fairway roll"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "how-distance-balls-create-extra-yards",
+      "heading": "The Physics Behind Low-Spin, High-Rebound Distance Balls",
+      "paragraphs": [
+        "Every USGA-conforming golf ball sits beneath the same velocity ceiling, yet dedicated distance balls still out-drive tour models for many amateurs through two levers: core rebound efficiency and low driver spin. Distance balls pair a large 2-piece polybutadiene core with a firm ionomer cover that slips off driver grooves with 300 to 500 fewer rpm of backspin and sidespin.",
+        "Dropping excess driver backspin from 3,100 rpm to 2,500 rpm eliminates ballooning drives, creating a shallower descent angle that chases forward 10 to 15 extra yards. The trade-off is predictable greenside release on partial pitches."
+      ],
+      "bullets": [
+        "2-piece ionomer shells cut driver backspin and reduce slice/hook curvature.",
+        "Firm cores (80–98 compression) preserve velocity for 90+ mph swings without over-flattening.",
+        "Lower dimple drag keeps peak flight high enough to extend carry on links or windy tracks."
+      ]
+    },
+    {
+      "id": "choosing-compression-for-your-swing-speed",
+      "heading": "Matching Distance Compression to Your Driver Speed",
+      "paragraphs": [
+        "Buying the hardest rock on the shelf regardless of swing speed is a common trap. A 98-compression Srixon Marathon rockets off a 105 mph driver face, yet an 80 mph swinger often struggles to elevate such a stiff core. Conversely, a 77-compression TaylorMade Distance+ gives 85-to-95-mph golfers easier launch height without sacrificing low driver spin.",
+        "Match dimple flight to turf too: soft wet fairways favor high-launch Titleist Velocity aerodynamics, while baked summer layouts reward low-flight roll."
+      ],
+      "proTip": "When switching from a cast urethane ball to a 2-piece ionomer distance ball, aim your 50-yard pitches 10 feet shorter of the pin—expect roughly double the rollout on firm greens."
+    }
+  ],
+  "products": [
+    {
+      "rank": 1,
+      "brandModel": "Titleist Velocity",
+      "name": "Titleist Velocity Golf Balls",
+      "badge": "Best Overall Distance & Carry",
+      "bestFor": "Mid-to-high handicappers (85–105 mph) seeking maximum high-launching carry and tight quality control",
+      "priceTier": "$30–$35 / dozen",
+      "keySpecs": [
+        "~84 Compression",
+        "2-Piece High-Speed LSX Core",
+        "NaZ+ Ionomer Cover",
+        "350 Octahedral Dimples"
+      ],
+      "analysis": "Titleist Velocity leads the pure distance tier by pairing tight manufacturing tolerances with a lively ~84-compression LSX core engineered for effortless carry. While bargain 15-packs occasionally show minor seam variances, Titleist's 350-dimple octahedral pattern yields predictable peak height and tight left-to-right dispersion. Compared directly against the firmer Callaway Warbird, Velocity launches noticeably higher off drivers and fairway woods, helping 85-to-98-mph swingers carry hazards instead of relying solely on bounce. Its NaZ+ cover feels slightly firmer off wedges than the 77-compression TaylorMade Distance+, yet delivers cleaner acoustic feedback on putts. At $30 to $35 per dozen, it costs more than Pinnacle or Srixon value boxes, but remains the sharpest all-around distance performer.",
+      "pros": [
+        "High-launch flight maximizes carry distance",
+        "Tight weight tolerances for straighter roll",
+        "Lower driver sidespin than tour balls"
+      ],
+      "cons": [
+        "Highest price in this 2-piece comparison",
+        "Minimal check on tight-pin chips"
+      ],
+      "amazonQueryUS": "Titleist Velocity Golf Balls",
+      "amazonQueryES": "bolas de golf Titleist Velocity"
+    },
+    {
+      "rank": 2,
+      "brandModel": "Callaway Warbird",
+      "name": "Callaway Warbird Golf Balls",
+      "badge": "Best for Faster Swing Speeds",
+      "bestFor": "95+ mph swingers chasing raw ball speed and long fairway roll under $25",
+      "priceTier": "$22–$25 / dozen",
+      "keySpecs": [
+        "~90–95 Compression",
+        "2-Piece High-Energy Core",
+        "Thin Ionomer Cover",
+        "386 HEX Aerodynamics"
+      ],
+      "analysis": "Callaway Warbird anchors the budget speed tier because its 90-to-95-compression core resists collapsing at faster clubhead speeds. When a golfer swinging 100+ mph compresses a softer ball like TaylorMade Distance+, excess deformation can leak ball speed; the firmer Warbird returns crisp energy off the center. Paired with Callaway's 386 HEX aerodynamics, it delivers a penetrating trajectory that hits firm fairways running. Against the Titleist Velocity, Warbird carries slightly lower yet costs nearly $10 less per dozen and holds steady in crosswinds. The trade-off is unmistakable firmness—mishits rattle the hands and pitches release.",
+      "pros": [
+        "Crisp ball speed for 95–110 mph swings",
+        "386 HEX dimples hold steady in wind",
+        "Strong sub-$25 per dozen street price"
+      ],
+      "cons": [
+        "Too firm for sub-85 mph launch height",
+        "Loud click off firm milled putters"
+      ],
+      "amazonQueryUS": "Callaway Warbird Golf Balls",
+      "amazonQueryES": "bolas de golf Callaway Warbird"
+    },
+    {
+      "rank": 3,
+      "brandModel": "TaylorMade Distance+",
+      "name": "TaylorMade Distance+ Golf Balls",
+      "badge": "Best Soft-Feel Distance Balance",
+      "bestFor": "80–95 mph players who want low-spin length without a harsh, rocky feel",
+      "priceTier": "$20–$25 / dozen",
+      "keySpecs": [
+        "~77 Compression",
+        "2-Piece React Speed Core",
+        "Ionomer Cover",
+        "342 Extended Flight Dimples"
+      ],
+      "analysis": "Most distance balls force you to tolerate rocky compression for extra yards. TaylorMade Distance+ softens that trade-off at roughly 77 compression while keeping a slick ionomer cover and 342 Extended Flight dimples. On driver strikes between 82 and 95 mph, the React Speed core loads smoothly without feeling spongy, keeping backspin low enough to straighten minor fades. Compared directly against the 98-compression Srixon Marathon or 95-compression Callaway Warbird, Distance+ feels dramatically smoother on iron approaches and short putts. You give up a sliver of speed above 105 mph, yet two-dozen packs around $40 make it an effortless value pick.",
+      "pros": [
+        "Smooth ~77 compression avoids rocky feel",
+        "Side alignment stamp aids putting setup",
+        "Two-dozen value packs often under $40"
+      ],
+      "cons": [
+        "105+ mph swings favor Warbird or Marathon",
+        "Scuffs faster than ultra-hard ionomer covers"
+      ],
+      "amazonQueryUS": "TaylorMade Distance+ Golf Balls",
+      "amazonQueryES": "bolas de golf TaylorMade Distance+"
+    },
+    {
+      "rank": 4,
+      "brandModel": "Pinnacle Rush",
+      "name": "Pinnacle Rush Golf Balls (15-Ball Pack)",
+      "badge": "Best Cost Per Yard",
+      "bestFor": "High-handicap golfers losing 2+ balls per round who still want Acushnet-backed distance",
+      "priceTier": "$18–$22 / 15 balls",
+      "keySpecs": [
+        "~75–80 Compression",
+        "2-Piece High-Energy Core",
+        "Durable Ionomer Cover",
+        "332 Icosahedral Dimples"
+      ],
+      "analysis": "Built under the Acushnet umbrella alongside Titleist, Pinnacle Rush uses proven 332-dimple icosahedral aerodynamics and packs 15 balls per box for roughly $20—around $1.33 per ball brand new. Unlike sketchy bargain-bin overruns, Rush shows clean seam finishing and steady mid-trajectory flight. Against Titleist Velocity, Pinnacle Rush peaks slightly lower and skips bright matte colorways, yet covers 95 percent of the same yardage for half the per-ball cost. Compared with the ultra-firm Srixon Marathon, Rush feels noticeably gentler off hybrids and putters, making it friendlier for moderate 80-to-92-mph swingers navigating tree-lined municipal tracks.",
+      "pros": [
+        "15-ball box drops cost to ~$1.33 per ball",
+        "Reliable Acushnet quality at budget pricing",
+        "Playable mid-compression feel on irons"
+      ],
+      "cons": [
+        "Pitches run out briskly on fast greens",
+        "Limited color options in standard packs"
+      ],
+      "amazonQueryUS": "Pinnacle Rush Golf Balls 15 Pack",
+      "amazonQueryES": "bolas de golf Pinnacle Rush"
+    },
+    {
+      "rank": 5,
+      "brandModel": "Srixon Marathon",
+      "name": "Srixon Marathon Golf Balls (15-Ball Pack)",
+      "badge": "Best Extreme Durability & Roll",
+      "bestFor": "Firm-fairway players and fast swingers prioritizing cut-proof longevity at $1.33 per ball",
+      "priceTier": "$19–$21 / 15 balls",
+      "keySpecs": [
+        "~98 Compression",
+        "2-Piece Energetic Gradient Core",
+        "Cut-Resistant Ionomer",
+        "333 Speed Dimples"
+      ],
+      "analysis": "Srixon Marathon survives cart paths, desert pebbles, and sharp wedge grooves that shred softer covers in one round. At ~98 compression, it is the firmest ball here—paired with a cut-resistant ionomer shell and Srixon's 333 Speed Dimple pattern. For 100+ mph swingers or baked summer fairways where rollout matters more than soft iron acoustics, Marathon delivers hot launch velocity and straight flight. Against Pinnacle Rush, Marathon lasts twice as long and rolls further on dry turf, though sub-85 mph players will find it clackier on cold mornings. At $20 for 15 balls, it is golf's toughest new ball.",
+      "pros": [
+        "Cut-resistant cover survives cart-path scrapes",
+        "Low driver spin drives long summer roll",
+        "15-ball pack costs roughly $1.33 per ball"
+      ],
+      "cons": [
+        "98 compression feels hard in cold weather",
+        "Requires playing for generous chip rollout"
+      ],
+      "amazonQueryUS": "Srixon Marathon Golf Balls 15 Pack",
+      "amazonQueryES": "bolas de golf Srixon Marathon"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Pick the Right Distance Ball Without Losing Short-Game Control",
+    "paragraphs": [
+      "Start by separating carry distance from total distance. If your drives peak too low and drop early, lean toward higher-launch designs like Titleist Velocity or 77-compression TaylorMade Distance+. If your high fade balloons into crosswinds, firmer 90-to-98-compression spheres like Callaway Warbird or Srixon Marathon flatten apex and add valuable roll.",
+      "Always weigh cost per lost ball alongside raw yardage. A $34 dozen of Velocity makes sense when you lose under one ball per round; if hazards claim three balls every Saturday, 15-ball boxes of Pinnacle Rush or Srixon Marathon deliver similar low-spin length at half the price."
+    ],
+    "checklist": [
+      "Match compression: 75–85 for <92 mph; 90–98 for 95+ mph.",
+      "Pick high-launch dimples (Velocity) on soft turf; penetrating dimples (Warbird) in wind.",
+      "Land chips 8 to 12 feet shorter to allow for ionomer rollout.",
+      "Compare per-ball cost across 15-ball boxes vs. 12-ball dozens."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "How many extra yards do distance golf balls actually add over a tour ball?",
+      "answer": "For players who generate excess driver spin above 3,000 rpm, switching from a high-spin tour ball to a low-spin 2-piece distance ball typically adds 5 to 12 total yards, mostly through reduced ballooning and extra fairway roll. Faster players already optimized around 2,200 rpm see closer to 2 to 5 yards."
+    },
+    {
+      "question": "Are distance golf balls harder to stop on the green?",
+      "answer": "Yes. Because distance balls wrap their cores in slick ionomer instead of soft cast urethane, full wedges generate roughly 1,500 to 2,500 fewer rpm of backspin and partial chips release noticeably further after the first bounce."
+    },
+    {
+      "question": "Do distance golf balls help reduce a slice?",
+      "answer": "They reduce slice severity slightly. Lower cover friction and firmer 2-piece spin profiles lower total spin axis tilt off the driver face, turning a 35-yard banana slice into a more manageable 25-to-28-yard fade—though swing path still determines most curvature."
+    },
+    {
+      "question": "Which is longer: Titleist Velocity or Callaway Warbird?",
+      "answer": "It depends on clubhead speed and turf firmness. Below 95 mph or on soft fairways, Titleist Velocity tends to carry further thanks to its higher-launching 350 octahedral dimples. Above 98 mph on firm courses, the 90–95 compression Warbird often edges ahead on total roll."
+    }
+  ],
+  "amazonProductFocus": "Distance Golf Balls",
+  "relatedSlugs": [
+    "best-golf-balls-under-30-dollars",
+    "best-golf-balls-for-mid-handicappers",
+    "best-womens-golf-balls",
+    "best-golf-balls-for-slow-swing-speed"
+  ]
+}

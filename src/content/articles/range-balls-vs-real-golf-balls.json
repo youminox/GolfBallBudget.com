@@ -1,0 +1,157 @@
+{
+  "id": 144,
+  "type": "informational",
+  "cluster": "golf-ball-budget-and-economics",
+  "slug": "range-balls-vs-real-golf-balls",
+  "primaryKeyword": "range balls vs real golf balls",
+  "secondaryKeywords": [
+    "range balls vs real golf balls",
+    "Titleist TruFeel",
+    "TaylorMade Distance+",
+    "US golf ball guide"
+  ],
+  "title": "Range Balls vs. Real Golf Balls: Yardage Loss Data",
+  "metaDescription": "Why driving-range rocks carry 8% to 15% shorter than gamers, how limited-flight cores fool your stock yardages, and why you shouldn't play them.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1035,
+  "readTimeMinutes": 5,
+  "directAnswer": "Driving-range balls carry 8% to 15% shorter than real golf balls—typically costing 15 to 30 yards on a driver and 8 to 14 yards on a 7-iron—because one-piece Surlyn constructions, harder limited-flight cores, and worn dimples drop ball speed by 3 to 7 mph. Never use range flags to set stock yardages or play range rocks on the course.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist TruFeel",
+    "TaylorMade Distance+"
+  ],
+  "comparisonTable": {
+    "caption": "Launch Monitor & On-Course Differences: Range Balls vs. Budget Gamers",
+    "headers": [
+      "Ball Category",
+      "Construction",
+      "Driver Ball Speed (95 mph)",
+      "7-Iron Carry Variance",
+      "Flight & Legality"
+    ],
+    "rows": [
+      [
+        "1-Piece Range Ball",
+        "Solid molded Surlyn",
+        "134–137 mph (-4 to -7 mph)",
+        "-10% to -15% (130–138 yds)",
+        "Worn dimples dip; range property"
+      ],
+      [
+        "Limited-Flight (80%–90%)",
+        "2-piece reduced-COR core",
+        "126–131 mph (-10+ mph)",
+        "-12% to -20% (122–134 yds)",
+        "Drops short of 250-yd fences"
+      ],
+      [
+        "2-Piece Club Range",
+        "Standard core, thick shell",
+        "138–140 mph (-2 to -3 mph)",
+        "-4% to -7% (142–147 yds)",
+        "Closer arc, ~400 RPM less spin"
+      ],
+      [
+        "TaylorMade Distance+",
+        "2-piece REACT Speed Core",
+        "141–143 mph (Baseline)",
+        "Baseline (e.g., 152 yds)",
+        "342 dimples; ~$19.99/doz"
+      ],
+      [
+        "Titleist TruFeel",
+        "2-piece TruTouch + TruFlex",
+        "140–142 mph (Baseline)",
+        "Baseline (e.g., 150 yds)",
+        "376 dimples; ~$24.99–$29.99/doz"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-range-balls-fly-shorter-than-gamers",
+      "heading": "Why Driving-Range Rocks Lose 8% to 15% of Your Carry Distance",
+      "paragraphs": [
+        "Flushing a 7-iron on the practice tee only to watch it land 12 yards short of the 150-yard flag does not mean you lost swing speed overnight. Commercial driving-range balls are engineered to survive 1,000+ strikes, mechanical ball-picker blades, and daily mud washes rather than maximize Coefficient of Restitution (COR). Their priority is durability and perimeter safety, not matching the velocity of a fresh retail gamer.",
+        "Most public ranges stock either solid one-piece Surlyn balls or limited-flight two-piece balls that deliberately cap rebound. At a 95-mph driver swing, one-piece range rocks drop ball speed by 4 to 7 mph—and 80% limited-flight cores drop 10+ mph—cutting real carry distance by 8% to 15%, or 15 to 30 yards on a driver and 8 to 14 yards on mid-irons."
+      ],
+      "bullets": [
+        "Every 1 mph of lost ball speed trims roughly 2.0 to 2.5 yards of driver carry distance.",
+        "Limited-flight balls cap COR at 80% to 90% so big hitters cannot clear short range boundary nets.",
+        "Even clean 'Pro' range balls at private clubs lose 4% to 7% carry once covers collect micro-scratches."
+      ]
+    },
+    {
+      "id": "how-worn-dimples-distort-launch-and-spin",
+      "heading": "The Hidden Aerodynamic Trap: Knuckleballs and Early Drops",
+      "paragraphs": [
+        "Dimples create aerodynamic lift by delaying airflow separation behind a spinning ball. After hundreds of sand-coated range strikes and mechanical brush washes, range ball dimple edges wear flat, robbing the ball of lift during the back half of flight.",
+        "Instead of climbing cleanly, scuffed range balls produce erratic 'knuckleball' dips or exaggerated slices and hooks. Use the driving range to dial tempo, strike quality, and start-line direction—never trust worn range balls to measure true carry gaps."
+      ],
+      "proTip": "Wipe sand off range balls and your iron grooves every few swings; gritty range sand acts like sandpaper on fresh wedge faces."
+    },
+    {
+      "id": "why-you-should-never-play-range-balls-on-course",
+      "heading": "Why Playing Found Range Balls Costs You Strokes and Money",
+      "paragraphs": [
+        "Pocketing stray range balls found in the rough hurts your scorecard immediately. Aside from being facility property and violating USGA Rule 4.2a in handicap or tournament play, solid Surlyn range rocks carry 10 to 15 yards shorter than gamers and bounce unpredictably off greens on partial wedge shots. Mixing one range ball into a sleeve of real two-piece balls creates huge yardage guesswork on every approach inside 180 yards.",
+        "Do not confuse striped range rocks with retail 'Practice'-stamped Titleist Pro V1 or Callaway boxes sold at golf shops. Retail Practice balls are genuine conforming tour balls with minor cosmetic paint blemishes, whereas striped range balls are non-conforming durability models built strictly for practice tees."
+      ],
+      "subheading": "Why Sand-Coated Range Rocks Wear Grooves Faster",
+      "subParagraphs": [
+        "Even on the practice tee, dirty range balls coated in grit act like lapping compound against wedge faces. Carrying a damp towel and brushing sand off both the ball and your clubface every few shots preserves groove sharpness across the season."
+      ]
+    },
+    {
+      "id": "gapping-your-bag-accurately-on-a-budget",
+      "heading": "How to Dial True Stock Yardages Without Paid Simulators",
+      "paragraphs": [
+        "To learn your exact carry yardages without paying $60 an hour for an indoor TrackMan bay, drop three of your real gamers at a 150-yard twilight fairway stake and laser the landing spots. Most golfers discover a steady 10% offset against their local range—meaning a 135-yard range 7-iron really flies 150 yards on the course with a clean two-piece ball. If your range uses Toptracer or TrackMan Range screens, check whether 'range-ball normalization' is toggled on before recording carry numbers."
+      ]
+    },
+    {
+      "id": "best-real-golf-balls-for-range-ball-budgets",
+      "heading": "Affordable Real Golf Balls That Replace Found Range Rocks",
+      "paragraphs": [
+        "You do not need $55 tour urethane to outfly range balls by 20 yards. The TaylorMade Distance+ ($19.99/doz, or ~$1.67/ball) delivers full 2-piece REACT Speed Core velocity and 342 aerodynamic dimples for less than a small range bucket per half-dozen.",
+        "For softer putter feedback and tighter wind control under $30, step up to the Titleist TruFeel ($24.99–$29.99/doz), whose TruTouch core and 376 tetrahedral dimples give mid-to-high handicappers predictable distance gapping and durable TruFlex covers."
+      ],
+      "bullets": [
+        "TaylorMade Distance+ (~$19.99/doz): Full-COR 2-piece speed, 77 compression, best sub-$20 gamer.",
+        "Titleist TruFeel (~$24.99–$29.99/doz): Softer ~60 compression, 376 dimples, tightest quality control."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much shorter do driving-range balls fly?",
+      "answer": "Most one-piece and limited-flight range balls carry 8% to 15% shorter than real golf balls—roughly 15 to 30 yards less with a driver and 8 to 14 yards less with a 7-iron."
+    },
+    {
+      "question": "Is it illegal under USGA rules to play a range ball?",
+      "answer": "Most striped commercial range balls fail USGA velocity/symmetry limits or are absent from the Conforming List, violating Rule 4.2a in handicap or tournament rounds. Retail 'Practice' Pro V1s are legal."
+    },
+    {
+      "question": "Do range balls damage driver faces?",
+      "answer": "Clean range balls rarely crack healthy faces, though frozen winter balls or sand-coated rocks can scratch crowns and accelerate face wear."
+    },
+    {
+      "question": "What is the cheapest real golf ball worth playing instead of range rocks?",
+      "answer": "The TaylorMade Distance+ at $19.99 per dozen ($1.67 per ball) delivers full 2-piece COR speed and clean aerodynamics without range-rock guesswork."
+    }
+  ],
+  "amazonProductFocus": "budget distance golf balls",
+  "relatedSlugs": [
+    "recycled-vs-refurbished-golf-balls",
+    "used-golf-ball-grades-explained",
+    "are-expensive-golf-balls-worth-it",
+    "average-golf-balls-lost-per-round"
+  ]
+}

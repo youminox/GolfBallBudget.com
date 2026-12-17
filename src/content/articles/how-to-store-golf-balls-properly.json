@@ -1,0 +1,145 @@
+{
+  "id": 73,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "how-to-store-golf-balls-properly",
+  "primaryKeyword": "how to store golf balls properly",
+  "secondaryKeywords": [
+    "how to store golf balls properly",
+    "Samsonite Golf Trunk Locker",
+    "Callaway Supersoft",
+    "US golf ball guide"
+  ],
+  "title": "Where to Store Golf Balls (Car Trunk Heat Warning)",
+  "metaDescription": "Optimal 55°F–75°F storage tips explaining why freezing winters and 140°F summer trunks degrade polybutadiene core elasticity over time.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1164,
+  "readTimeMinutes": 5,
+  "directAnswer": "Store golf balls indoors between 55°F and 75°F at moderate humidity (35%–55%) inside original cardboard sleeves or a breathable organizer like a closet shelf. Never leave golf balls in a summer car trunk—where 140°F+ heat oxidizes polybutadiene cores and weakens layer adhesives—or in freezing winter garages below 32°F.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Samsonite Golf Trunk Locker",
+    "Callaway Supersoft"
+  ],
+  "comparisonTable": {
+    "caption": "Golf Ball Storage Locations: Temperature Range, Core Risk, and Shelf Life",
+    "headers": [
+      "Storage Location",
+      "Typical Temp Range",
+      "Core & Cover Impact",
+      "Estimated Fresh Lifespan"
+    ],
+    "rows": [
+      [
+        "Indoor Closet / Mudroom",
+        "60°F–74°F",
+        "Zero degradation; maintains peak COR",
+        "5–8+ years"
+      ],
+      [
+        "Dry Finished Basement",
+        "55°F–68°F",
+        "Stable elasticity if humidity < 60%",
+        "5–7 years"
+      ],
+      [
+        "Uninsulated Garage",
+        "15°F–105°F",
+        "Seasonal freeze-heat cycling stiffens rubber",
+        "2–3 years"
+      ],
+      [
+        "Summer Car Trunk",
+        "125°F–150°F",
+        "Accelerated thermal oxidation & seam stress",
+        "Months before measurable loss"
+      ],
+      [
+        "Submerged Pond / Water",
+        "35°F–80°F (wet)",
+        "Moisture ingress drops carry 5–12 yards",
+        "Weeks to months"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "trunk-heat-polybutadiene-science",
+      "heading": "Why a 140°F Car Trunk Quietly Kills Ball Speed",
+      "paragraphs": [
+        "Most golfers toss their golf bag and extra dozens into the back of an SUV in April and never pull them out until November. On a sunny 90°F afternoon in Texas, Arizona, or even Illinois, the inside of a closed car trunk easily hits 135°F to 150°F within an hour. Inside every modern golf ball sits a vulcanized cis-1,4-polybutadiene synthetic rubber core tuned to rebound inside strict USGA initial-velocity limits (250 feet per second plus a 5 ft/s tolerance).",
+        "Repeated daily heat baking accelerates thermal oxidation inside that polybutadiene elastomer, gradually tightening polymer cross-links and reducing energy return. Multi-layer urethane and low-compression ionomer balls—such as a 38-compression Callaway Supersoft—also experience differential thermal expansion between the rubber core, mantle casing, and thermoplastic shell. While one hot afternoon will not ruin a sleeve, baking balls through 100+ summer days softens outer adhesives and measurably dulls launch resilience."
+      ],
+      "bullets": [
+        "Trunk temperatures above 120°F soften thermoplastic ionomer and TPU covers, making them prone to cart-path flat spots.",
+        "Leaving driver clubheads in the same 145°F trunk also weakens shaft epoxy bonds near the hosel.",
+        "Playing a ball straight out of a 130°F trunk temporarily makes it feel overly spongy and raises driver spin slightly."
+      ],
+      "proTip": "Keep a zippered removable ball pouch inside your bag's side pocket—or carry a compact bin indoors—so you only bring balls and gloves inside after hot summer rounds without lugging the entire bag."
+    },
+    {
+      "id": "winter-freezing-and-condensation",
+      "heading": "Freezing Garages and the Cold-Weather Compression Trap",
+      "paragraphs": [
+        "Extreme winter cold damages performance differently than summer heat. When garage temperatures drop below 32°F in January, polybutadiene rubber stiffens rapidly toward its glass-transition zone. A 70-compression three-piece ball stored overnight at 25°F can play closer to 85 or 90 compression on the first tee, losing 1.5 to 2.5 mph of ball speed and shedding roughly 4 to 8 yards of carry purely from temperature.",
+        "Warming those balls back to 70°F inside your house before teeing off restores almost all temporary elasticity—provided they have not endured years of freeze-thaw humidity cycles. Unheated garages routinely collect condensation when damp spring air hits ice-cold cardboard sleeves, softening packaging and letting trace moisture seep into micro-scuffs on previously played balls."
+      ]
+    },
+    {
+      "id": "ideal-indoor-storage-setup",
+      "heading": "The Ideal 55°F–75°F Storage Setup (Including Trunk Lockers)",
+      "paragraphs": [
+        "The gold standard for unused dozens is dead simple: a dark bedroom closet, hallway cabinet, or dry finished basement kept steadily between 55°F and 75°F with 35% to 55% relative humidity. Keeping balls inside their factory cardboard boxes and three-ball sleeves shields white and matte-finish urethane covers from fluorescent or UV sunlight, which yellows clearcoat finishes over time even when core chemistry stays healthy.",
+        "Many golfers organize spares inside a Samsonite Golf Trunk Locker ($45–$55), which cleanly separates three sleeves of fresh Callaway Supersofts, tees, gloves, and shoes in ventilated compartments. That organizer works brilliantly for transporting gear to the course on Saturday morning—just treat the locker like a carry-on suitcase and bring it into your mudroom or climate-controlled garage alcove once you pull into the driveway."
+      ],
+      "bullets": [
+        "Keep balls out of direct window sunlight; UV rays yellow white polyurethane topcoats in months.",
+        "Store bulk 4-dozen or 5-dozen packs off concrete basement floors using a plastic shelf or bin.",
+        "Rotate stock first-in, first-out if you buy spring BOGO deals so sleeves never sit idle past five years."
+      ]
+    },
+    {
+      "id": "water-moisture-and-used-ball-sorting",
+      "heading": "Moisture, Pond Balls, and Sorting Gamers From Shag Balls",
+      "paragraphs": [
+        "Never store wet or mud-caked golf balls sealed inside an airtight plastic bag or waterproof cooler pocket. Trapped moisture encourages mildew on gloves and towels nearby while keeping tiny cover abrasions damp. After a rainy round, wipe played balls dry with a cotton towel and leave your bag's ball pocket unzipped overnight indoors.",
+        "Water exposure is also why 'mint' lake-recovered balls sold in 50-ball mesh bags rarely match fresh sleeve distance. Even though intact Surlyn and thermoset urethane resist water briefly, weeks submerged under hydrostatic pond pressure force trace moisture through paint pores and scuff fissures. Independent lab tests show waterlogged balls lose 5 to 12 yards of carry and fly unpredictably—making pond finds fit for backyard practice rather than tournament play."
+      ],
+      "subheading": "When to Retire Stored Balls to the Practice Bucket",
+      "subParagraphs": [
+        "Any new ball stored indoors at 65°F to 70°F stays tournament-ready for at least five to eight years. By contrast, discard—or demote to chipping practice—any ball left in a non-climate-controlled attic or trunk for two full seasons, as well as any ball displaying yellowed dimple valleys or visible cover cracks."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do golf balls expire if kept inside a house for five years?",
+      "answer": "Modern solid-core golf balls stored indoors between 55°F and 75°F retain virtually 100% of their original ball speed and spin for 5 to 8+ years. Unlike older liquid-center or wound balata balls from the 1990s that dried out quickly, modern polybutadiene cores age very slowly in stable room temperatures."
+    },
+    {
+      "question": "How long does it take for cold golf balls to warm back up?",
+      "answer": "Because a golf ball's dense rubber core insulates heat slowly, moving freezing 30°F balls into a 70°F room takes roughly 2 to 3 hours for the center core to reach full playing temperature. Placing balls in a warm pocket just 15 minutes before teeing off only warms the outer cover."
+    },
+    {
+      "question": "Is storing golf balls in a Ziploc bag bad for them?",
+      "answer": "Dry, brand-new balls store fine inside sealed plastic bags indoors. However, sealing damp, grass-stained, or scuffed balls inside an airtight Ziploc traps moisture against cover abrasions and can discolor paint coatings. Always air-dry used balls completely before binning them."
+    },
+    {
+      "question": "Does putting golf balls in a microwave or boiling water restore bounce?",
+      "answer": "No—and microwaving a golf ball is dangerous because dense rubber cores overheat unevenly and can rupture violently. Boiling water heats only the outer shell briefly while damaging topcoat paint and adhesives. Stick to normal 70°F room storage before your round."
+    }
+  ],
+  "amazonProductFocus": "golf ball storage",
+  "relatedSlugs": [
+    "epsom-salt-golf-ball-balance-test",
+    "red-vs-yellow-stakes-golf-rules",
+    "when-to-retire-a-scuffed-golf-ball",
+    "how-to-stop-losing-golf-balls"
+  ]
+}

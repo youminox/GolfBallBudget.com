@@ -1,0 +1,139 @@
+{
+  "id": 68,
+  "type": "informational",
+  "cluster": "golf-bags-mats-and-accessories",
+  "slug": "wooden-vs-plastic-golf-tees-distance",
+  "primaryKeyword": "wooden vs plastic golf tees",
+  "secondaryKeywords": [
+    "wooden vs plastic golf tees",
+    "Martini Step-Up Golf Tees",
+    "Pride PTS Evolution Tees",
+    "US golf ball guide"
+  ],
+  "title": "Wooden vs. Plastic Golf Tees: Friction & Cost Math",
+  "metaDescription": "Do low-friction plastic tees really add 5 yards? Launch-monitor data plus annual cost-per-round math comparing bulk wood vs. Martini and Pride PTS.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1059,
+  "readTimeMinutes": 5,
+  "directAnswer": "Low-friction plastic tees do not magically add 5 yards of carry—robotic launch-monitor tests consistently show less than a 0.5-mph ball-speed or 1-yard difference between classic birch wood and pronged plastic tees. Where plastic models like Pride PTS Evolution and Martini Step-Up Tees win is durability and cost: one pack outlasts 400 wooden tees per season.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Martini Step-Up Golf Tees",
+    "Pride PTS Evolution Tees"
+  ],
+  "comparisonTable": {
+    "caption": "Wooden vs. Plastic Golf Tees: Performance & Season Cost Math (40 Rounds/Year)",
+    "headers": [
+      "Tee Type & Model",
+      "Typical Pack Price",
+      "Avg. Rounds Per Tee",
+      "Est. Tees Used / 40 Rounds",
+      "Annual Cost"
+    ],
+    "rows": [
+      [
+        "Bulk Birch Wood (2.75\" / 3.25\")",
+        "$9 for 150",
+        "0.3 rounds (3–4 broken/round)",
+        "~140 tees",
+        "$8.40"
+      ],
+      [
+        "Bamboo Golf Tees (3.25\")",
+        "$11 for 100",
+        "0.7 rounds (1–2 broken/round)",
+        "~60 tees",
+        "$6.60"
+      ],
+      [
+        "Pride PTS Evolution Plastic (3.25\")",
+        "$9 for 30",
+        "10–15 rounds",
+        "~4 tees",
+        "$1.20"
+      ],
+      [
+        "Martini Step-Up Polymer Tees (3.25\")",
+        "$9 for 5",
+        "25–40 rounds (unless lost)",
+        "~2 tees",
+        "$3.60"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "the-5-yard-low-friction-myth",
+      "heading": "Testing the 5-Yard Low-Friction Tee Claim Under a Launch Monitor",
+      "paragraphs": [
+        "Flip over a blister pack of pronged plastic tees in a pro shop and you will often see bold promises of 4 to 7 extra yards via reduced surface friction. From a physics standpoint, that claim falls apart during the 450 microseconds a driver face compresses the golf ball. Once the titanium face strikes the equator of the ball, the ball launches forward and upward off the tee cup almost instantly—leaving the tee behind before meaningful sliding friction occurs.",
+        "Independent robot and TrackMan testing repeatedly confirms that a 3.25-inch hardwood tee and a multi-prong plastic tee produce identical launch angles, smash factors, and spin rates within a 1-yard statistical margin of error. What genuinely changes distance is tee height consistency, not cup friction: teeing the ball 0.25 inches higher with a step-up tee promotes an upward attack angle that easily adds 8 yards over a low tee."
+      ],
+      "bullets": [
+        "Classic wooden and plastic tees deliver virtually identical ball speed (within 0.3 mph) when set at the exact same height.",
+        "Height repeatability drives real yardage gains: setting half the ball above the driver crown yields +2° to +4° higher launch.",
+        "Pronged tops can occasionally encourage steeper misses if players feel reluctant to clip heavy plastic with expensive drivers."
+      ]
+    },
+    {
+      "id": "annual-cost-and-durability-math",
+      "heading": "The Real Math: Wood vs. Bamboo vs. Plastic Over 40 Rounds",
+      "paragraphs": [
+        "Most golfers assume bulk wooden tees are cheapest because a bag of 150 costs roughly $9. Yet birch tees snap on nearly every solid tee shot, especially on par-3 iron holes where players rarely salvage broken stubs. Burning four wooden tees per round across a 40-round season consumes 160 tees—nearly an entire bulk bag every year, plus constant splinters poking holes in trouser pockets.",
+        "Engineered polymer tees like Pride PTS Evolution ($9 for 30) bend cleanly at impact instead of snapping in half. Even accounting for the occasional tee launched into thick rough, four Evolution tees easily carry an average player through 40 rounds, dropping your true annual tee spend toward $1.20. Bamboo splits the difference nicely, offering roughly twice the tensile strength of birch while remaining 100 percent biodegradable."
+      ],
+      "proTip": "Keep two plastic Pride PTS tees strictly for driver holes and grab broken wooden stubs off par-3 tee boxes for iron and hybrid shots so you never snap a $2 Martini tee with a 7-iron."
+    },
+    {
+      "id": "martini-vs-pride-evolution",
+      "heading": "Martini Step-Up Tees vs. Pride PTS Evolution: Which Plays Better?",
+      "paragraphs": [
+        "Among plastic options, two models dominate American golf bags for opposite reasons. The oversized Martini Step-Up Golf Tee ($9 for 5) features a wide cupped rim and built-in depth stop collar that makes balancing a ball effortless for seniors or golfers with shaky hands, while virtually refusing to break under a 110 mph swing. Its drawback is bulk: the chunky head feels awkward in tight pockets and requires an extra swipe to push into dry summer clay.",
+        "Pride PTS Evolution tees ($9 for 30) mimic the slim silhouette of traditional wooden tees with painted color-coded depth bands—yellow for 2.75 inches, blue for 3.25 inches—so you set identical driver height in one second. Under USGA Equipment Rules, both conform for tournament play provided they measure 4 inches or shorter and do not indicate line of play."
+      ],
+      "subheading": "When Wooden Tees Still Make More Sense",
+      "subParagraphs": [
+        "For par-3 iron shots, fairway wood tee balls, and icy winter turf where plastic tips rebound wildly, cheap 2.125-inch wooden tees remain superior. Wooden pegs sink straight into frozen ground without deflecting your iron sole, and losing a 6-cent birch tee inside thick tee-box fescue hurts far less than losing a $1.80 Martini polymer peg."
+      ]
+    },
+    {
+      "id": "environmental-impact-and-course-rules",
+      "heading": "Course Maintenance and Mower Blades: Why Some Clubs Ban Plastic",
+      "paragraphs": [
+        "Before stocking up on 100 indestructible plastic tees, check local private-club policies. A growing number of superintendents quietly discourage thick polymer tees because shattered prongs and discarded bright-orange caps dull reel-mower bedknives costing thousands of dollars to regrind each summer.",
+        "Birch and bamboo tees decompose naturally into mulch within months, whereas snapped ABS plastic sticks around tee boxes for decades. Using one long-lasting Pride Evolution tee exclusively for driver shots—and slipping it back in your pocket after every drive—solves both environmental clutter and your wallet simultaneously."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do plastic golf tees scratch or crack carbon driver crowns?",
+      "answer": "No. Polypropylene and ABS plastic tees are far softer than titanium faces and aerospace carbon crowns. At most, brightly painted tees leave harmless colored smudges on the sole that wipe off easily with a damp towel or isopropyl alcohol."
+    },
+    {
+      "question": "Are Martini Step-Up golf tees legal under USGA rules?",
+      "answer": "Yes. Standard Martini 3.25-inch tees conform to USGA Rules of Golf because they measure under the 4-inch maximum length limit and do not feature an illegal directional aiming line."
+    },
+    {
+      "question": "Why do my wooden golf tees break on every single drive?",
+      "answer": "Traditional birch wood snaps easily when the downward shear force of the ball meets dry, compacted tee-box turf. Switching to denser bamboo tees or flexible Pride PTS Evolution plastic tees eliminates snapping almost completely."
+    },
+    {
+      "question": "What tee height adds the most driver distance?",
+      "answer": "Tee the ball so roughly half of its equator rises above the top edge of your driver crown—typically requiring a 3.25-inch tee pushed about 1 inch into the turf. This promotes an upward strike that lowers spin and maximizes carry."
+    }
+  ],
+  "amazonProductFocus": "Plastic Golf Tees",
+  "relatedSlugs": [
+    "how-to-pack-golf-clubs-for-air-travel",
+    "best-14-way-golf-cart-bags",
+    "best-sunday-golf-carry-bags",
+    "best-golf-hitting-mats-for-home"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": 28,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "do-golf-balls-expire-or-go-bad",
+  "primaryKeyword": "do golf balls expire or go bad",
+  "secondaryKeywords": [
+    "do golf balls expire or go bad",
+    "Callaway Supersoft",
+    "Samsonite Golf Trunk Locker",
+    "US golf ball guide"
+  ],
+  "title": "Do Golf Balls Go Bad or Lose Distance in Storage?",
+  "metaDescription": "Shelf-life truth for sealed 5- to 10-year-old boxes kept indoors vs. balls baked inside 140°F car trunks or frozen garages.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1294,
+  "readTimeMinutes": 6,
+  "directAnswer": "Modern solid-core golf balls stored indoors between 60°F and 75°F remain playable for 7 to 10 years with negligible distance loss. However, extreme heat inside a 140°F car trunk or sub-freezing winter garages breaks down polybutadiene core elasticity over multiple seasons, cutting ball speed by 2 to 4 mph and costing 5 to 12 yards of carry.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Callaway Supersoft",
+    "Samsonite Golf Trunk Locker"
+  ],
+  "comparisonTable": {
+    "caption": "Estimated Golf Ball Performance Retention by Storage Environment and Age",
+    "headers": [
+      "Storage Environment",
+      "Typical Temp Range",
+      "Safe Shelf Life",
+      "Expected Carry Loss",
+      "Primary Failure Mode"
+    ],
+    "rows": [
+      [
+        "Climate-Controlled Closet",
+        "65°F to 75°F",
+        "7–10+ years",
+        "0–2 yards",
+        "Minor surface dust or slight TPU tinting"
+      ],
+      [
+        "Dry Basement Shelf",
+        "55°F to 68°F",
+        "6–8 years",
+        "1–3 yards",
+        "Humidity box warping if unsealed"
+      ],
+      [
+        "Uninsulated Garage",
+        "15°F to 105°F",
+        "2–4 years",
+        "3–7 yards",
+        "Thermal cycling stiffening polybutadiene core"
+      ],
+      [
+        "Car Trunk (Summer/Winter)",
+        "10°F to 150°F",
+        "6–18 months",
+        "6–14 yards",
+        "Core hardening, seam stress, cover chalking"
+      ],
+      [
+        "Vintage Wound Balata (Closet)",
+        "65°F to 75°F",
+        "Expired (pre-2002)",
+        "15–25+ yards",
+        "Dry-rotted rubber windings & off-center liquid core"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "solid-core-chemistry-vs-vintage-wound-balls",
+      "heading": "Why Modern Solid-Core Balls Outlast Vintage Balata Models",
+      "paragraphs": [
+        "Most golfers asking whether golf balls expire are remembering stories from the 1980s and 1990s, when tour-caliber models relied on liquid-filled centers wrapped in tensioned rubber bands and thin natural balata covers. Those rubber windings dried out and snapped over time, turning a sleeve of Titleist Tour Balatas into dead, out-of-round rocks within three or four years on a pro shop shelf.",
+        "Every mainstream ball built today—from a $24.99 dozen of Callaway Supersoft (38 compression, 2-piece, hybrid ionomer cover) to a $54.99 dozen of Titleist Pro V1 (87 compression, 3-piece, cast thermoset urethane cover)—uses cross-linked polybutadiene synthetic rubber for its core. Once vulcanized at the factory, that polymer network is chemically stable at room temperature. Independent robotic testing on sealed sleeves kept in climate-controlled closets for five to eight years routinely shows ball speeds within 0.5 mph of brand-new production runs."
+      ],
+      "bullets": [
+        "Polybutadiene cores lose elasticity primarily through UV oxidation, sustained extreme heat, or severe moisture intrusion—not calendar age alone.",
+        "Ionomer and Surlyn covers (used on Top-Flite, Pinnacle, and Callaway Supersoft) resist yellowing and surface cracking better than cheap TPU covers.",
+        "Cast thermoset urethane covers on Titleist Pro V1, TaylorMade TP5, and Srixon Z-Star retain green-side shear durability for a decade if kept dark and dry."
+      ],
+      "proTip": "Check the dimple paint and side stamp on older sleeves. If a glossy white ionomer ball has turned chalky yellow inside a clear-window box, it likely sat near fluorescent store lights or a sunny garage window."
+    },
+    {
+      "id": "what-140-degree-car-trunks-do-to-compression",
+      "heading": "How Car Trunks and Freezing Garages Age a Golf Ball",
+      "paragraphs": [
+        "Heat is the silent distance killer for golf equipment. On an 88°F July afternoon in Phoenix, Dallas, or Atlanta, the interior of a dark sedan trunk easily climbs past 140°F within two hours. Leaving your golf bag in that oven day after day exposes the polybutadiene core and inner mantle layers to repeated thermal expansion and contraction.",
+        "Over one or two summers of trunk storage, the rubber cross-links stiffen slightly while the bond between the core and mantle weakens. You will not see a crack on the cover, yet the ball launches with lower initial velocity off the driver face—especially on softer low-compression models like the 38-compression Callaway Supersoft or 42-compression Wilson Duo Soft. Conversely, playing a ball straight out of a 25°F winter trunk drops carry distance by roughly 2 yards for every 10°F below 70°F because cold rubber compresses poorly at impact."
+      ],
+      "subheading": "Does Freezing Permanently Ruin Golf Balls?",
+      "subParagraphs": [
+        "A single cold snap in a northern garage will not permanently destroy a dry golf ball once it warms back up to 70°F for 24 hours. However, five winters of sub-zero freezes followed by 100°F July garage spikes accelerate microscopic embrittlement along the cover-to-mantle boundary, making older cast-urethane covers more prone to splitting on thin wedge strikes."
+      ]
+    },
+    {
+      "id": "cover-materials-and-uv-degradation",
+      "heading": "Cover Chemistry: Cast Urethane vs. TPU vs. Ionomer Over Time",
+      "paragraphs": [
+        "Not all outer shells age at the same rate. Budget three-piece urethane balls that rely on injection-molded thermoplastic urethane (TPU) rather than cast thermoset urethane tend to discolor faster when exposed to ambient humidity and ultraviolet light. Direct-to-consumer options and older warehouse stock often show faint cream-colored spotting long before the core loses rebound.",
+        "Harder two-piece ionomer covers—such as those on Titleist Velocity, TaylorMade Distance+, and Callaway Supersoft—are blended with zinc or sodium neutralized ethylene copolymers that shrug off UV rays and garage humidity. That is why a five-year-old sleeve of sealed Surlyn distance balls from the back of a closet usually performs identically to current-year stock, barring minor aerodynamic updates from newer dimple patterns like Callaway's 332-dimple HEX pattern."
+      ],
+      "bullets": [
+        "Cast thermoset urethane (Pro V1, Chrome Tour): Best long-term chemical stability among soft tour covers, though high-gloss clearcoats can scuff more easily after years of dry air.",
+        "Thermoplastic urethane / TPU (budget urethane models): More susceptible to mild yellowing in humid basements, though core rebound stays intact.",
+        "Surlyn / hybrid ionomer (Supersoft, TruFeel, Noodle): Virtually impervious to closet aging; ideal for buying 4-dozen bulk packs on seasonal clearance."
+      ]
+    },
+    {
+      "id": "smart-storage-and-testing-old-sleeves",
+      "heading": "How to Store Bulk Deals and Test Questionable Balls",
+      "paragraphs": [
+        "If you stock up during spring buy-three-get-one-free promotions or pick up winter clearance boxes, transfer spare sleeves into an indoor hallway closet or use an organized bag organizer indoors rather than leaving extra dozens in your trunk. Products like the Samsonite Golf Trunk Locker (~$69.99) work well for keeping tees, shoes, and a single round's worth of sleeves tidy when you drive to the course, provided you bring your gear inside during peak summer heatwaves.",
+        "Before putting a five-year-old sleeve into tournament play, run two quick checks. First, bounce a suspect ball from waist height onto a flat concrete garage floor alongside a brand-new ball of the exact same model; a severely heat-damaged core rebounds noticeably lower and emits a dull, flat clack instead of a crisp snap. Second, inspect the seam and logo for micro-crazing under bright light."
+      ],
+      "bullets": [
+        "Keep bulk backup boxes between 60°F and 75°F out of direct sunlight.",
+        "Rotate trunk balls into your shag bag at the end of every season instead of carrying last summer's baked leftovers into spring.",
+        "Warm cold winter balls indoors overnight before teeing off, and keep two spares rotating inside a warm fleece pocket during 40°F rounds."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are 10-year-old sealed Titleist Pro V1 balls still good to play?",
+      "answer": "If those 10-year-old Pro V1 sleeves stayed inside a climate-controlled house, their polybutadiene cores will still deliver nearly full ball speed. However, you will miss out on a decade of aerodynamic dimple refinements and casing-layer speed gains found in modern Pro V1 releases."
+    },
+    {
+      "question": "How long can I leave golf balls in my car trunk during summer?",
+      "answer": "An afternoon or single weekend in a hot trunk will not ruin your sleeves once they cool down. Leaving balls in a 130°F to 150°F trunk continuously for three or four summer months permanently stiffens the core and accelerates cover wear."
+    },
+    {
+      "question": "Does cold weather damage golf balls permanently or just temporarily?",
+      "answer": "Cold temperatures mostly cause temporary distance loss because stiff rubber compresses less at impact—roughly 2 yards lost per 10°F drop below 70°F. Returning the balls to room temperature restores normal elasticity unless they endured years of extreme freeze-thaw cycles."
+    },
+    {
+      "question": "Can you tell if an old golf ball has gone bad without cutting it open?",
+      "answer": "Yes. Drop the old ball next to a fresh ball of the same model from shoulder height onto smooth concrete. A dead or heat-cooked ball bounces visibly lower and produces a dull thud instead of a lively, sharp click."
+    }
+  ],
+  "amazonProductFocus": "Golf Ball Storage",
+  "relatedSlugs": [
+    "how-to-stop-losing-golf-balls",
+    "waterlogged-golf-balls-distance-loss",
+    "epsom-salt-golf-ball-balance-test",
+    "red-vs-yellow-stakes-golf-rules"
+  ]
+}

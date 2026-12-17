@@ -1,0 +1,145 @@
+{
+  "id": 36,
+  "type": "informational",
+  "cluster": "golf-ball-budget-and-economics",
+  "slug": "used-golf-ball-grades-explained",
+  "primaryKeyword": "used golf ball grades explained",
+  "secondaryKeywords": [
+    "used golf ball grades explained",
+    "LostGolfBalls 5A Mint Pro V1",
+    "LostGolfBalls 5A TruFeel",
+    "US golf ball guide"
+  ],
+  "title": "Used Golf Ball Grades Explained: 5A vs. 4A vs. 3A",
+  "metaDescription": "Decode AAAAA (Mint), AAAA (Near Mint), AAA (Good), and Hit-Away bulk grades so you know exactly what cosmetic marks affect—or don't affect—flight.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1205,
+  "readTimeMinutes": 5,
+  "directAnswer": "Used golf ball grades measure cosmetic appearance rather than model year: 5A (Mint) looks unplayed aside from occasional corporate logos, 4A (Near Mint) allows faint player pen marks and minor clearcoat wear with identical flight, 3A (Good) shows light scuffs or slight discoloration, and 2A/Hit-Away balls carry deeper cart-path abrasions best reserved for shag bags or water hazards.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "LostGolfBalls 5A Mint Pro V1",
+    "LostGolfBalls 5A TruFeel"
+  ],
+  "comparisonTable": {
+    "caption": "Used Golf Ball Grading Breakdown: Cosmetics, Flight, and Value",
+    "headers": [
+      "Grade Tier",
+      "Cosmetic Condition",
+      "Flight & Spin Impact",
+      "Typical Pro V1 / TruFeel Price",
+      "Best On-Course Use"
+    ],
+    "rows": [
+      [
+        "5A / AAAAA (Mint)",
+        "High gloss, zero scuffs; may have small logo or faint Sharpie dot",
+        "Negligible (within 1 yard of factory box)",
+        "$26–$31/doz (Pro V1) | $14–$17/doz (TruFeel)",
+        "Tournament, handicap & weekend money rounds"
+      ],
+      [
+        "4A / AAAA (Near Mint)",
+        "Light surface sheen wear, pen lines, minor wedge brush marks",
+        "Virtually identical unless cover dimples are dented",
+        "$20–$24/doz (Pro V1) | $11–$14/doz (TruFeel)",
+        "Casual 18-hole rounds & mid-handicap play"
+      ],
+      [
+        "3A / AAA (Good)",
+        "Visible scuffs, slight yellowing, mild cart-path rash",
+        "2–5 yards shorter; minor offline drift in crosswinds",
+        "$14–$18/doz (Pro V1) | $8–$11/doz (TruFeel)",
+        "High-hazard courses & beginner rounds"
+      ],
+      [
+        "2A / Practice / Hit-Away",
+        "Deep scrapes, heavy discoloration, worn stampings",
+        "Unpredictable launch, reduced carry, erratic roll",
+        "$6–$10/doz (Mixed lots)",
+        "Backyard nets, shag bags & over-water carries"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-industry-grading-has-no-universal-standard",
+      "heading": "Why No Single Rule Governs 5A, 4A, and 3A Labels",
+      "paragraphs": [
+        "Every major used-ball reseller prints AAAAA, AAAA, or AAA on its buckets, yet there is no federal or USGA grading board policing what separates one tier from another. One warehouse's 5A Mint means freshly struck one-hole losses pulled from dry tall fescue, whereas a smaller eBay seller's 'Mint' batch might include yellowed balls with noticeable wedge shear.",
+        "Large established recyclers like LostGolfBalls maintain tighter optical and hand-sorting tolerances because repeat customers notice immediately when a 5A Mint Pro V1 batch arrives scarred. Always judge a seller by their stated tolerance for ink marks, corporate logos, and cover gloss rather than the number of A's printed on the sticker."
+      ],
+      "bullets": [
+        "Most reputable recyclers define 5A Mint as playable as a new ball after one tee shot, permitting small company logos and tiny alignment dots.",
+        "Check whether the seller guarantees a specific model generation (e.g., 2023–2025 Pro V1) or mixes four to six production cycles together.",
+        "Never confuse 'Practice' grades with OEM factory X-Outs; in used bins, Practice usually equals 2A cosmetic rejects."
+      ],
+      "proTip": "When testing a new online seller, order a single 12-ball or 24-ball pack of 4A Near Mint alongside a 5A Mint sleeve so you can inspect their real grading floor before ordering a 96-ball bulk bucket."
+    },
+    {
+      "id": "deep-dive-5a-vs-4a-real-world-value",
+      "heading": "5A Mint vs. 4A Near Mint: Where Your Money Works Harder",
+      "paragraphs": [
+        "For golfers chasing tour urethane feel without paying $55 a dozen, LostGolfBalls 5A Mint Pro V1 offers the cleanest entry point at roughly $2.15 to $2.60 per ball. Dimple edges remain sharp, urethane covers feel tacky under wedges, and putting alignment stays crisp. Most players handed a clean 5A ball without packaging could not distinguish it from a fresh sleeve after hole one.",
+        "Even better pure dollar-per-stroke value hides one rung down in 4A Near Mint. A 4A batch knocks another 20% to 25% off the bill simply because previous owners drew a bold black putting line or nicked the clearcoat with a 58-degree wedge. Unless a scuff actually gouges into the urethane wall or flattens two adjacent dimples, wind-tunnel data shows zero meaningful loss in carry or greenside spin."
+      ],
+      "subheading": "When 5A TruFeel Makes More Sense Than 4A Pro V1",
+      "subParagraphs": [
+        "If you carry a 16+ handicap or swing under 90 mph, spending $23 on a dozen 4A Pro V1s rarely outperforms spending $15 on LostGolfBalls 5A TruFeel. The 2-piece 60-compression TruFeel features an ionomer cover that shrugs off cart-path bounces better than soft cast urethane, giving higher handicaps cleaner aesthetics and lower sidespin off the driver."
+      ]
+    },
+    {
+      "id": "3a-and-hit-away-balls-when-cosmetics-hurt-score",
+      "heading": "3A Good and Hit-Away Lots: When Scuffs Cost Shots",
+      "paragraphs": [
+        "Dropping below 4A crosses the aerodynamic boundary where wear starts stealing strokes. Grade 3A balls frequently carry multiple wedge abrasions, sun-baked yellow tinting from months in rough grass, or quarter-sized cart-path scrapes. Those roughened patches disrupt airflow asymmetrically—exactly the physics that turns a slight draw into a 25-yard snap hook into the trees.",
+        "Save 3A and Hit-Away buckets strictly for deliberate budget triage. Keep three 3A balls in your bag pocket for intimidating island greens or forced 200-yard water carries during casual rounds, and dump 2A Hit-Away lots into your shag bag for 60-yard wedge practice where carry precision takes a back seat to repetition."
+      ],
+      "bullets": [
+        "A rough cart-path scuff covering just 5% of a ball's surface can increase aerodynamic drag enough to drop driver distance by 4 to 7 yards.",
+        "Yellowing on white urethane covers signals prolonged UV exposure; if the gloss is completely gone, retire the ball to practice duty.",
+        "Sorting your own bucket takes five minutes: pull the sharpest dozen for competition and move scuffed outliers to your practice tube."
+      ]
+    },
+    {
+      "id": "storage-generation-mix-and-smart-bulk-buying",
+      "heading": "Model-Year Mixing and How to Buy Bulk Without Regrets",
+      "paragraphs": [
+        "The single biggest catch in graded used balls isn't scuff marks—it is generational drift. Unless a listing specifically filters by year, a 5A Pro V1 bucket can mix a 2019 ball with a 2023 ball that spins 250 rpm lower off the driver and launches a degree higher. For 12-to-20 handicaps, that slight launch delta blends into normal swing variance; for low-single-digit players dialing exact carry numbers, buying year-specific 5A packs eliminates surprises.",
+        "Watch out for seasonal pricing as well. Buying 48-ball or 96-ball recycled buckets in late winter trims cost per ball by another 10% to 15% compared to peak June demand—turning $1.25-per-ball TruFeels or $2.10 Pro V1s into a full season's supply stored neatly in a cool garage shelf."
+      ],
+      "proTip": "Store bulk recycled balls indoors between 55°F and 75°F rather than inside a sun-baked car trunk, where summer temperatures above 120°F gradually soften urethane covers and alter compression feel."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do Sharpie alignment lines on 4A golf balls affect performance?",
+      "answer": "No. Permanent marker ink adds negligible weight and does not fill dimples or alter aerodynamics. You can even wipe fresh Sharpie lines off most ionomer balls with a dab of rubbing alcohol, though ink tends to soak slightly deeper into soft cast urethane."
+    },
+    {
+      "question": "What is the difference between 5A Mint and Pearl grade?",
+      "answer": "They are two marketing names for the top used tier. UK and European sellers often label top-condition washed balls 'Pearl' or 'Grade A+', while US recyclers such as LostGolfBalls use '5A' or 'AAAAA Mint' for the same un-scuffed standard."
+    },
+    {
+      "question": "How can I tell if a used golf ball has a cracked core?",
+      "answer": "Bounce the ball onto concrete from waist height beside a fresh ball. A healthy solid-core ball rebounds crisp and high with a sharp click; a water-damaged or internally cracked core sounds dull and dead and bounces noticeably lower."
+    },
+    {
+      "question": "Are matte-finish used golf balls safe to buy in 4A or 3A grades?",
+      "answer": "Be selective with used matte finishes. Matte coatings hold dirt in micro-textures and scuff faster than glossy clearcoats, so matte reds or greens often look dirtier in 3A/4A batches than standard white balls. Stick to 5A Mint for matte colors."
+    }
+  ],
+  "amazonProductFocus": "5A mint used golf balls",
+  "relatedSlugs": [
+    "how-much-do-golfers-spend-on-golf-balls",
+    "recycled-vs-refurbished-golf-balls",
+    "are-expensive-golf-balls-worth-it",
+    "average-golf-balls-lost-per-round"
+  ]
+}

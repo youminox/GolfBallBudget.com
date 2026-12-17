@@ -1,0 +1,245 @@
+{
+  "id": 93,
+  "type": "transactional",
+  "cluster": "golf-ball-comparisons",
+  "slug": "vice-pro-vs-titleist-pro-v1",
+  "primaryKeyword": "vice pro vs pro v1",
+  "secondaryKeywords": [
+    "vice pro vs pro v1",
+    "Vice Pro",
+    "Titleist Pro V1",
+    "vice pro vs comparison"
+  ],
+  "title": "Vice Pro vs. Titleist Pro V1: Can DTC Beat Titleist?",
+  "metaDescription": "Save $18+ per dozen with Vice Pro—or lose durability? Side-by-side comparison of cast-urethane wedge bite, scuffing, and annual cost across 12 dozens.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1701,
+  "readTimeMinutes": 8,
+  "directAnswer": "The 3-piece cast-urethane Vice Pro matches Titleist Pro V1 within 1–2 mph of ball speed and roughly 250 rpm of wedge spin while saving $16 to $22 per dozen ($192 to $264 annually across 12 dozens). Titleist Pro V1 still wins decisively in cover durability, paint retention, and batch concentricity—making Vice Pro smarter for high-loss rounds and Pro V1 better for tournaments.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Vice Pro",
+    "Titleist Pro V1",
+    "Vice Pro Plus",
+    "Srixon Z-Star"
+  ],
+  "comparisonTable": {
+    "caption": "Vice Pro vs. Titleist Pro V1 and Key Cast-Urethane Rivals",
+    "headers": [
+      "Model",
+      "Layers",
+      "Compression",
+      "Dimples",
+      "12-Dozen Annual Cost",
+      "Durability Tier"
+    ],
+    "rows": [
+      [
+        "Vice Pro",
+        "3-Piece",
+        "~90",
+        "318",
+        "$396–$468 ($33–$39/dz)",
+        "Good (scuffs faster)"
+      ],
+      [
+        "Titleist Pro V1",
+        "3-Piece",
+        "~87–90",
+        "388 Tetrahedral",
+        "$660 ($55/dz)",
+        "Benchmark (36+ holes)"
+      ],
+      [
+        "Vice Pro Plus",
+        "4-Piece",
+        "~100",
+        "336",
+        "$396–$468 ($33–$39/dz)",
+        "Good (scuffs faster)"
+      ],
+      [
+        "Srixon Z-Star",
+        "3-Piece",
+        "~90",
+        "338 Speed Dimples",
+        "$456–$576 ($38–$48/dz)",
+        "High (Spin Skin+)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "math-across-12-dozens",
+      "heading": "The Real-World Annual Math Across 12 Dozens",
+      "paragraphs": [
+        "Most golfers evaluate ball pricing one $55 box at a time, which hides how much money leaves your wallet over an entire season. If you play 40 to 50 rounds per year and go through three balls per round—between water hazards, woods, and scuffed covers—you burn roughly 10 to 12 dozens annually. At $55 per dozen, a year of Titleist Pro V1s runs $660 before tax.",
+        "Switching to Vice Pro at $38.99 per individual dozen saves $16 per box, or $192 per year. Buy five dozens at once from Vice's direct-to-consumer tier around $32.99 per dozen, and your 12-dozen tab drops to $396—leaving $264 in your pocket, enough to fund a fresh wedge or a weekend green fee. The single catch is longevity: if Vice's thinner paint forces you to retire balls every 12 holes instead of 27, your true cost gap narrows slightly."
+      ],
+      "bullets": [
+        "Titleist Pro V1 (12 dz @ $55): $660 annual spend.",
+        "Vice Pro single-dozen price (12 dz @ $39): $468 annual spend ($192 saved).",
+        "Vice Pro 5-dozen bulk tier (12 dz @ $33): $396 annual spend ($264 saved)."
+      ]
+    },
+    {
+      "id": "performance-and-durability-gap",
+      "heading": "Wedge Bite, Ball Speed, and Cover Scuffing Side by Side",
+      "paragraphs": [
+        "On a launch monitor, the 3-piece Vice Pro and 3-piece Titleist Pro V1 look remarkably similar on paper. Both compress right around 87 to 90 points, carry 0.5 mm cast urethane covers, and produce nearly identical 1.48–1.49 smash factors off a driver face. Across 50-yard pitch shots with a fresh 56-degree sand wedge, Pro V1 typically averages 6,900 to 7,200 rpm of backspin while Vice Pro checks in around 6,650 to 6,950 rpm—a gap only scratch players notice on slick bentgrass greens.",
+        "Where Titleist earns its extra $18+ per dozen is cover chemistry and factory consistency. Acushnet's cast thermoset urethane shrugs off full lob-wedge grooves and wet bunker sand far better than Vice's softer paint-and-urethane topcoat, which shows gray wedge smudges and micro-peeling sooner. Similarly, Titleist's 388 tetrahedral dimples maintain tighter crosswind stability than Vice's older 318-dimple shell."
+      ],
+      "proTip": "Keep Vice Pro balls for casual weekend rounds, windy range-side holes, and wet winter golf, then pull out a sleeve of Titleist Pro V1 or Srixon Z-Star for club championships when holding tight pins matters most."
+    }
+  ],
+  "products": [
+    {
+      "rank": 1,
+      "brandModel": "Vice Pro",
+      "name": "Vice Pro",
+      "badge": "Best DTC Value",
+      "bestFor": "95–108 mph golfers wanting cast-urethane spin at $33–$39/dozen",
+      "priceTier": "$33–$39 / dozen",
+      "keySpecs": [
+        "~90 Compression",
+        "3-Piece Construction",
+        "0.5 mm Cast Urethane Cover",
+        "318 Dimples"
+      ],
+      "analysis": "Vice Pro was engineered to replicate the 3-piece blueprint of the Titleist Pro V1 without tour-pro endorsement overhead, and on course performance it gets startlingly close. At 90 compression, it compresses effortlessly for mid-to-fast swingers (95–108 mph) and produces a soft, responsive click off putter faces. On full 7-irons and 50-yard wedge pitches, its cast urethane cover grabs grooves cleanly enough to stop shots on a dime—delivering roughly 95 percent of Pro V1 greenside spin at nearly 40 percent lower bulk cost. Compared directly against the Titleist Pro V1, you give up marginal crosswind steadiness from the 318-dimple pattern and noticeable paint toughness: aggressive wedge grooves or a stray cart-path bounce leave Vice Pro looking chewed up several holes sooner. Still, for everyday value, nothing beats its price-to-spin ratio.",
+      "pros": [
+        "Saves $16 to $22 per dozen over Titleist Pro V1",
+        "True cast urethane cover delivers real one-hop-and-stop wedge spin",
+        "Bold Drip and Neon colorways for easy fairway tracking"
+      ],
+      "cons": [
+        "Cover scuffs and paint chips sooner after wedge or bunker contact",
+        "Slightly wider weight/concentricity variance than Titleist"
+      ],
+      "amazonQueryUS": "Vice Pro golf balls dozen",
+      "amazonQueryES": "pelotas golf Vice Pro docena"
+    },
+    {
+      "rank": 2,
+      "brandModel": "Titleist Pro V1",
+      "name": "Titleist Pro V1",
+      "badge": "Tour Benchmark & Durability King",
+      "bestFor": "Tournament players and low-loss golfers wanting 36-hole durability",
+      "priceTier": "$55 / dozen",
+      "keySpecs": [
+        "~87–90 Compression",
+        "3-Piece High-Gradient Core",
+        "Cast Thermoset Urethane",
+        "388 Tetrahedral Dimples"
+      ],
+      "analysis": "The Titleist Pro V1 justifies its $55 price tag not by hitting magically farther than Vice Pro—launch monitor carry numbers sit within 2 yards—but through relentless repeatability and cover longevity. Acushnet owns its own manufacturing plants and molds a proprietary cast thermoset urethane cover that resists wedge tearing far longer than Vice Pro or even Srixon Z-Star. One Pro V1 routinely survives 27 to 36 holes of wedge punishment without losing dimple integrity or yellowing. Its 388 tetrahedral dimple pattern flies on a slightly flatter, more predictable mid trajectory than Vice Pro, holding line better in 15 mph crosswinds. For players who lose fewer than one ball per round, that extra durability cuts real cost-per-hole closer to Vice than sticker price suggests, making Pro V1 the undisputed benchmark for competitive play.",
+      "pros": [
+        "Best-in-class cast thermoset urethane cover longevity",
+        "Tightest weight, seam, and core concentricity tolerances in golf",
+        "Penetrating 388-dimple flight holds steady in crosswinds"
+      ],
+      "cons": [
+        "Costs $55/dozen with rare retail discounts",
+        "Expensive mistake if you regularly lose 2+ balls into hazards"
+      ],
+      "amazonQueryUS": "Titleist Pro V1 golf balls dozen",
+      "amazonQueryES": "pelotas golf Titleist Pro V1 docena"
+    },
+    {
+      "rank": 3,
+      "brandModel": "Vice Pro Plus",
+      "name": "Vice Pro Plus",
+      "badge": "Best DTC Option for 105+ mph",
+      "bestFor": "Fast swingers (105+ mph) who over-spin the standard Vice Pro",
+      "priceTier": "$33–$39 / dozen",
+      "keySpecs": [
+        "~100 Compression",
+        "4-Piece Dual Casing",
+        "Cast Urethane Cover",
+        "336 Dimples"
+      ],
+      "analysis": "While the standard Vice Pro mirrors the Titleist Pro V1, the 4-piece Vice Pro Plus steps up to challenge the Titleist Pro V1x for golfers swinging 105 mph and above. Adding a second casing mantle pushes compression up near 100 and lowers driver spin by 200 to 300 rpm compared to the standard Vice Pro, preventing high-ball hitters from ballooning tee shots into headwinds. On approach shots, its 336-dimple pattern produces a slightly flatter flight than Pro V1x while retaining crisp urethane bite around the greens. Like its 3-piece sibling, the Vice Pro Plus trades away some outer paint durability to hit a $33–$39 dozen price point, so fast swingers with sharp Vokey or RTX wedge grooves will swap balls out sooner than with a Pro V1x.",
+      "pros": [
+        "Fewer ballooned drives for 105+ mph swingers than standard Vice Pro",
+        "Same $33–$39 bulk DTC savings",
+        "Crisp feedback on long irons and firm putts"
+      ],
+      "cons": [
+        "Feels noticeably clicky for 90–95 mph swingers",
+        "Paint marks up quickly off fresh wedge grooves"
+      ],
+      "amazonQueryUS": "Vice Pro Plus golf balls dozen",
+      "amazonQueryES": "pelotas golf Vice Pro Plus docena"
+    },
+    {
+      "rank": 4,
+      "brandModel": "Srixon Z-Star",
+      "name": "Srixon Z-Star",
+      "badge": "Best Mainstream Middle Ground",
+      "bestFor": "Golfers wanting Pro V1 durability near Vice Pro promotional pricing",
+      "priceTier": "$38–$48 / dozen",
+      "keySpecs": [
+        "~90 Compression",
+        "3-Piece FastLayer DG Core",
+        "0.5 mm Spin Skin+ Urethane",
+        "338 Speed Dimples"
+      ],
+      "analysis": "If you feel torn between Vice Pro's price and Titleist Pro V1's build quality, the Srixon Z-Star sits squarely in the sweet spot. Regularly discounted during Srixon's Father's Day 2-for-1 promotions to roughly $38 per dozen—and sold everyday around $48—this 3-piece tour ball matches the ~90 compression profile of both rivals while offering arguably the softest, most cushioned greenside feel of the trio. Srixon's Spin Skin+ urethane coating binds aggressively to wedge grooves on chip shots, producing spin numbers right alongside Titleist Pro V1 while resisting tearing far better than Vice Pro. Its 338 Speed Dimple pattern also handles breezy conditions admirably, making Z-Star a brilliant bridge for golfers tired of paying $55 without sacrificing tour-grade construction.",
+      "pros": [
+        "Softest greenside feel paired with Pro V1-grade wedge spin",
+        "Substantially tougher urethane paint than Vice Pro",
+        "Drops under $40/dozen during seasonal Srixon promos"
+      ],
+      "cons": [
+        "Full $48 retail price is still $9–$15 above bulk Vice Pro",
+        "Slightly higher launch than Pro V1 on windy days"
+      ],
+      "amazonQueryUS": "Srixon Z-Star golf balls dozen",
+      "amazonQueryES": "pelotas golf Srixon Z-Star docena"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Choosing Between Vice Pro and Titleist Pro V1 for Your Game",
+    "paragraphs": [
+      "Your handicap matters less in this matchup than two honest metrics: how many balls you lose per round and how picky you are about scuff marks. If you regularly drop two sleeves into water or thick rough every month, paying $55 a box for Titleist Pro V1 drains money on balls that vanish before their superior durability ever pays off.",
+      "Conversely, single-digit golfers who keep the same ball in play for 27 holes get genuine value from Pro V1 or promotional Srixon Z-Star boxes, because their tough thermoset covers stay tournament-clean long after a Vice Pro's paint starts dulling."
+    ],
+    "checklist": [
+      "Pick Vice Pro if you lose 2+ balls per round or buy 5-dozen bulk packs at $33/dz.",
+      "Pick Titleist Pro V1 if you play tournament golf and keep balls in play 27+ holes.",
+      "Step up to Vice Pro Plus if your driver swing speed exceeds 105 mph.",
+      "Stock up on Srixon Z-Star during 2-for-1 sales for tour durability near DTC pricing."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is the Vice Pro really as long as the Titleist Pro V1?",
+      "answer": "Yes. Launch-monitor testing at 95–105 mph shows Vice Pro and Titleist Pro V1 sitting within 1 to 2 mph of ball speed and 2 to 3 yards of carry off the driver. The real gap appears in crosswind stability and cover durability, not calm-air distance."
+    },
+    {
+      "question": "Why does Vice Pro scuff faster than Titleist Pro V1?",
+      "answer": "Titleist manufactures its own cast thermoset urethane covers in-house with a denser topcoat engineered specifically against sharp wedge shearing. Vice Pro uses a slightly softer cast urethane and paint layer that picks up wedge marks and bunker abrasion noticeably faster."
+    },
+    {
+      "question": "How many dozens of Vice Pro do you need to buy for the best price?",
+      "answer": "Vice's steepest direct-to-consumer discount kicks in at five dozens, dropping the price from roughly $38.99 down to $32.99 per dozen. Splitting a 5-dozen box with a playing partner is an easy way to lock in maximum savings."
+    },
+    {
+      "question": "Should slow swing speeds under 90 mph play Vice Pro or Pro V1?",
+      "answer": "Golfers swinging 80 to 88 mph generally gain more carry and softer feel from a lower-compression urethane option like the Vice Pro Air or Titleist Tour Soft, though either 90-compression ball still stops much better around greens than hard Surlyn distance balls."
+    }
+  ],
+  "amazonProductFocus": "Vice Pro vs Pro V1",
+  "relatedSlugs": [
+    "titleist-pro-v1-vs-avx",
+    "titleist-pro-v1-vs-callaway-chrome-tour",
+    "titleist-pro-v1-vs-taylormade-tp5",
+    "titleist-pro-v1-vs-pro-v1x"
+  ]
+}

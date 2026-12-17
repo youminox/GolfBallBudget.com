@@ -1,0 +1,139 @@
+{
+  "id": 128,
+  "type": "informational",
+  "cluster": "golf-ball-budget-and-economics",
+  "slug": "x-out-vs-practice-golf-balls-rules",
+  "primaryKeyword": "x out vs practice golf balls",
+  "secondaryKeywords": [
+    "x out vs practice golf balls",
+    "Titleist Pro V1",
+    "LostGolfBalls 5A Mint Pro V1",
+    "US golf ball guide"
+  ],
+  "title": "Practice vs. X-Out vs. Lake Balls: USGA Rules Guide",
+  "metaDescription": "Understand the exact USGA legality, cosmetic blemishes, and performance consistency differences between stamped Practice, X-Out, and recycled lake balls.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1214,
+  "readTimeMinutes": 6,
+  "directAnswer": "Under USGA Rule 4.2a, both Practice-stamped balls (like Titleist Pro V1 Practice) and X-Outs are legal for casual rounds and handicap posting. However, if a tournament committee adopts Model Local Rule G-3 (List of Conforming Golf Balls), X-Outs are prohibited, while unmodified 5A recycled lake balls remain fully tournament-legal.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist Pro V1",
+    "LostGolfBalls 5A Mint Pro V1"
+  ],
+  "comparisonTable": {
+    "caption": "USGA Legality, Manufacturing Quality & Value Breakdown by Ball Category",
+    "headers": [
+      "Ball Category",
+      "Typical Discount vs. New ($55 Pro V1)",
+      "Physical / Performance Variance",
+      "Legal for Handicap Posting?",
+      "Allowed Under USGA Local Rule G-3?"
+    ],
+    "rows": [
+      [
+        "Stamped 'PRACTICE' (e.g., Titleist Pro V1 Practice)",
+        "35%–45% off (~$30–$36/doz)",
+        "None—cosmetic paint or stamp blemish only",
+        "Yes (Rule 4.2a)",
+        "Restricted if One-Ball / strict stamp check applies; Titleist confirms model conforms"
+      ],
+      [
+        "Stamped 'X-OUT' (overprinted X's)",
+        "40%–55% off (~$25–$33/doz)",
+        "Possible minor weight, seam, or cover variance",
+        "Yes (unless strong evidence of non-conformance)",
+        "No—explicitly barred under Clarification 4.2a(1)/2"
+      ],
+      [
+        "Recycled / Lake Balls (e.g., LostGolfBalls 5A Mint Pro V1)",
+        "40%–55% off (~$25–$32/doz)",
+        "Minimal in 5A dry-recovered lots; 4–8 yds risk if waterlogged",
+        "Yes (Rule 4.2a)",
+        "Yes—retains original USGA-listed model stampings"
+      ],
+      [
+        "Refinished / Refurbished Balls",
+        "50%–65% off (~$19–$27/doz)",
+        "High—sanded dimples & repainted topcoat alter spin",
+        "Gray area / often non-conforming",
+        "No—altered cover voids original USGA listing"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-practice-and-x-out-stamps-actually-mean",
+      "heading": "What 'Practice' and 'X-Out' Stamps Actually Mean on the Factory Floor",
+      "paragraphs": [
+        "Major manufacturers like Titleist, TaylorMade, and Callaway run strict automated optical and X-ray inspections at the end of every production line. When a batch of Titleist Pro V1 balls passes every weight, core concentricity, compression, and aerodynamic check—yet suffers a minor cosmetic flaw such as a smeared alignment sidestamp, slight clearcoat bubble, or uneven paint tint—the factory overprints the word 'PRACTICE' along the equator and sells those dozens at roughly 40% off full retail.",
+        "An 'X-Out' ball fails a slightly tighter internal threshold. Instead of carrying a clean 'PRACTICE' stamp, rows of 'X's are stamped directly across the brand name to obscure the original model identity. While many X-Outs merely have cosmetic blemishes, factories also route spheres with slight weight anomalies (borderline near the 1.620-ounce USGA ceiling), minor urethane thickness shifts, or subtle seam flash into X-Out bins."
+      ],
+      "bullets": [
+        "Titleist confirms Pro V1 Practice balls share the exact 3-piece core, casing layer, 388-dimple cast urethane cover, and 87 compression as standard retail Pro V1 boxes",
+        "X-Out boxes frequently mix multiple models or slightly off-spec batches from the same production plant",
+        "Neither Practice nor X-Out balls are 'range balls'—driving-range spheres use lower-spin limited-flight cores built to survive thousands of hits"
+      ],
+      "proTip": "Look closely at a Pro V1 Practice box before assuming it matches your gamer—boxes often mix standard Pro V1 and higher-spinning Pro V1x models unless explicitly labeled by single model."
+    },
+    {
+      "id": "usga-rule-4-2a-and-local-rule-g-3",
+      "heading": "Decoding USGA Rule 4.2a and Model Local Rule G-3",
+      "paragraphs": [
+        "Confusion around tournament legality stems from mixing up the baseline Rules of Golf with optional tournament Local Rules. Under standard USGA Rule 4.2a, any ball is permitted in casual play, club leagues, and World Handicap System score posting as long as it satisfies the physical Equipment Rules (minimum 1.680-inch diameter, maximum 1.620-ounce weight, 250 feet per second initial velocity cap plus tolerance, and 317-yard Overall Distance Standard). Because Practice and X-Out balls rarely violate those physical limits, Clarification 4.2a(1)/2 grants them the benefit of the doubt in everyday play.",
+        "The rules tighten immediately when a Championship Committee adopts Model Local Rule G-3 (Conforming Golf Balls). That local rule requires every ball put in play to appear by exact brand and markings on the current USGA List of Conforming Golf Balls. Because manufacturers never submit blemished X-Out batches for formal list certification—and stamping 'X's alters the registered identification markings—X-Outs become illegal the moment G-3 is active, carrying a disqualification penalty."
+      ],
+      "subheading": "What About Practice Balls Under the One-Ball Rule (Model Local Rule G-4)?",
+      "subParagraphs": [
+        "Even though Acushnet certifies that Titleist Pro V1 Practice balls conform mechanically to the retail Pro V1, tour events and state amateur qualifiers enforcing both Model Local Rule G-3 and G-4 (the One-Ball Rule) routinely require players to use unmarked retail model stamps. Always check your tournament Notice to Players sheet before teeing up a Practice-stamped ball in a scratch event."
+      ]
+    },
+    {
+      "id": "recycled-lake-balls-vs-refinished-traps",
+      "heading": "Recycled Lake Balls vs. The Refinished Golf Ball Trap",
+      "paragraphs": [
+        "Recycled lake balls—such as a 5A Mint batch of LostGolfBalls Pro V1s—offer a smart middle path for budget-focused competitors. Because authentic recycled balls are simply retrieved from course ponds or roughs, washed in gentle enzymatic baths, and sorted by scuff level, they retain their original factory markings and exact USGA Conforming List status. As long as you buy 5A (Mint) or 4A (Near Mint) grades rather than beaten 2A pond-stained balls, independent robot tests show carry distance within one to two yards of fresh $55 retail dozens.",
+        "Refinished or refurbished balls are a completely different product and should be avoided by any serious golfer. Reconditioning shops strip worn urethane or Surlyn covers with abrasive tumblers, spray on thick aftermarket polyurethane paint, and stamp counterfeit 'Pro V1' logos on top. Sanding flattens dimple edges, changing lift coefficients and ruining spin predictability while quietly voiding USGA conformance."
+      ]
+    },
+    {
+      "id": "budget-decision-matrix-for-weekend-players",
+      "heading": "Which Discount Option Saves the Most Money Without Costing Strokes?",
+      "paragraphs": [
+        "Matching your discounted ball choice to how you actually play prevents wasted money and unexpected rules headaches. A 14-handicap weekend golfer posting Saturday handicap scores or playing $5 skins matches can play stamped Pro V1 Practice balls or 5A Mint recycled Pro V1s with complete confidence, trimming roughly $20 per dozen off retail pro-shop pricing.",
+        "If you enter city amateurs, member-guest invitationals, or USGA qualifiers where Model Local Rule G-3 is printed on the hard card, skip X-Outs and Practice stamps altogether. Instead, stock up on 5A Mint recycled urethane balls for practice rounds and save fresh retail sleeves—or direct-to-consumer tour balls like Vice Pro or Maxfli Tour—for competitive tournament tee times."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I post a handicap score using X-Out or Practice golf balls?",
+      "answer": "Yes. For general play and World Handicap System score posting where Model Local Rule G-3 is not in effect, USGA Rule 4.2a allows both Practice-stamped balls and X-Outs unless there is strong evidence a specific ball violates size, weight, or velocity limits."
+    },
+    {
+      "question": "Are Titleist Pro V1 Practice balls shorter than regular Pro V1s?",
+      "answer": "No. Titleist states directly that Pro V1 Practice balls undergo the same core, casing, and cast thermoset urethane molding as retail $55 dozens. They are flagged solely for cosmetic paint or stamp flaws and perform identically on launch monitors."
+    },
+    {
+      "question": "Why are recycled lake balls legal in tournaments when X-Outs are banned?",
+      "answer": "Unmodified recycled balls like 5A Mint Pro V1s retain their exact original factory identification markings listed on the USGA Conforming Golf Ball List. X-Outs have rows of 'X's stamped over the model name, removing them from official list recognition under Model Local Rule G-3."
+    },
+    {
+      "question": "How can I tell if a used bulk bucket contains refinished balls?",
+      "answer": "Check the product listing carefully for words like 'Refurbished,' 'Refinished,' or 'Repainted,' and inspect the ball's sheen and stamp edges. Refinished balls often look overly glossy, show fuzzy or thick lettering, and feel slicker off a wedge face than genuine cast urethane."
+    }
+  ],
+  "amazonProductFocus": "Practice & Recycled Pro V1",
+  "relatedSlugs": [
+    "used-golf-ball-grades-explained",
+    "are-expensive-golf-balls-worth-it",
+    "average-golf-balls-lost-per-round",
+    "how-much-do-golfers-spend-on-golf-balls"
+  ]
+}

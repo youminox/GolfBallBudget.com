@@ -1,0 +1,152 @@
+{
+  "id": 90,
+  "type": "informational",
+  "cluster": "golf-ball-physics-and-fitting",
+  "slug": "usga-golf-ball-rules-size-weight",
+  "primaryKeyword": "usga golf ball rules size weight",
+  "secondaryKeywords": [
+    "usga golf ball rules size weight",
+    "Titleist Pro V1",
+    "Callaway Chrome Tour",
+    "US golf ball guide"
+  ],
+  "title": "USGA Golf Ball Conformance: Size, Weight & Speed",
+  "metaDescription": "Exact official limits: 1.620 oz max weight, 1.680 in min diameter, 250 ft/s initial velocity, spherical symmetry, and 317-yard overall distance test.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1237,
+  "readTimeMinutes": 6,
+  "directAnswer": "Under USGA Equipment Rules Appendix III, a conforming golf ball cannot weigh more than 1.620 ounces (45.93 grams) or measure less than 1.680 inches (42.67 mm) in diameter. It must also remain spherically symmetrical, stay within a 250 ft/s initial velocity cap, and travel no farther than 317 yards (plus a 3-yard tolerance) in the Overall Distance Standard test.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist Pro V1",
+    "Callaway Chrome Tour"
+  ],
+  "comparisonTable": {
+    "caption": "USGA Conformance Standards vs. Popular Conforming and Non-Conforming Golf Balls",
+    "headers": [
+      "Standard / Ball Model",
+      "Weight Spec",
+      "Diameter Spec",
+      "Velocity / Distance Cap",
+      "USGA Status"
+    ],
+    "rows": [
+      [
+        "USGA Official Limit",
+        "1.620 oz (45.93 g) max",
+        "1.680 in (42.67 mm) min",
+        "250 ft/s (+2%) / 317 yds (+3)",
+        "Governing Standard"
+      ],
+      [
+        "Titleist Pro V1",
+        "1.605–1.615 oz (45.5–45.8 g)",
+        "1.682 in (42.72 mm)",
+        "Passes IV & ODS indoor tests",
+        "Conforming"
+      ],
+      [
+        "Callaway Chrome Tour",
+        "1.605–1.615 oz (45.5–45.8 g)",
+        "1.680–1.683 in",
+        "Passes IV & ODS indoor tests",
+        "Conforming"
+      ],
+      [
+        "Polara Ultimate Straight",
+        "1.610 oz (45.6 g)",
+        "1.680 in (42.67 mm)",
+        "Fails spherical symmetry test",
+        "Non-Conforming"
+      ],
+      [
+        "Oversized Practice / Magna",
+        "1.610–1.620 oz",
+        "1.710–1.720 in",
+        "Passes size/weight, slower carry",
+        "Conforming (oversized)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "weight-and-diameter-ceilings",
+      "heading": "The 1.620-Ounce Weight Ceiling and 1.680-Inch Diameter Floor",
+      "paragraphs": [
+        "Every USGA conforming golf ball starts with two strict physical boundaries codified in Appendix III of the Equipment Rules: a maximum weight of 1.620 ounces (45.93 grams) and a minimum diameter of 1.680 inches (42.67 millimeters). Notice the direction of those limits. Manufacturers cannot make a ball heavier to punch through headwinds, nor can they shrink it below 1.680 inches to reduce aerodynamic drag.",
+        "Before the USGA and R&A unified around the larger 1.680-inch American ball in 1990, British golfers could tee up the smaller 1.620-inch ball that cut effortlessly through coastal gales. Modern tour models like the Titleist Pro V1 and Callaway Chrome Tour sit tight against the legal edge, typically weighing 45.5 to 45.8 grams—leaving just enough manufacturing margin so paint thickness and urethane curing variations never push a batch into illegal territory."
+      ],
+      "bullets": [
+        "Maximum weight: 1.620 oz (45.93 g) — heavier balls store greater momentum at impact.",
+        "Minimum diameter: 1.680 in (42.67 mm) — smaller balls create less wind resistance.",
+        "Oversized balls (1.70+ in) are legal because there is no maximum diameter rule.",
+        "Every ball is tested across multiple axes using precision ring gauges in the USGA Research and Test Center."
+      ],
+      "proTip": "When checking questionable bargain balls at home, use a 0.01-gram digital scale. Authentic Titleist Pro V1 balls cluster tightly between 45.4 g and 45.8 g, whereas counterfeits regularly swing past 46.2 g or drop under 44.0 g."
+    },
+    {
+      "id": "initial-velocity-and-ods-tests",
+      "heading": "Initial Velocity and the 317-Yard Overall Distance Standard",
+      "paragraphs": [
+        "Limiting size and mass alone will not cap distance if chemists build an ultra-elastic core. That is why the USGA enforces two dynamic performance limits: the Initial Velocity (IV) test and the Overall Distance Standard (ODS). During the Initial Velocity test, a ball is fired off a standardized flywheel striker at 143.8 feet per second, and its rebound speed cannot exceed 250.0 feet per second, plus a 2 percent testing tolerance (255.0 ft/s absolute maximum).",
+        "Once a ball clears velocity testing, the Indoor Test Range measures total carry plus roll using a robotic swing calibrated to 120 mph clubhead speed, a 10-degree launch angle, and 2,520 rpm (42 revolutions per second) of backspin. Under current rules, total distance cannot exceed 317.0 yards, with a 3.0-yard manufacturing tolerance permitting up to 320.0 yards."
+      ],
+      "subheading": "What Changes Under the Revised 2028 Distance Rollback?",
+      "subParagraphs": [
+        "In late 2023, the USGA and R&A announced an updated ODS testing protocol taking effect for elite competition in January 2028 and recreational play in January 2030. The 317-yard (+3-yard tolerance) cap remains identical, but the swing robot speed increases from 120 mph to 125 mph at an 11-degree launch angle and 2,220 rpm spin—forcing tour-level balls to give back roughly 13 to 15 yards for the fastest tour swings while costing 95 mph amateurs closer to 3 to 5 yards."
+      ]
+    },
+    {
+      "id": "spherical-symmetry-explained",
+      "heading": "Why Spherical Symmetry Bans Anti-Slice Dimple Tricks",
+      "paragraphs": [
+        "Section 5 of Appendix III mandates that a golf ball must not be designed or manufactured to have aerodynamic properties that differ significantly depending on how it is oriented on the tee. To verify spherical symmetry, USGA technicians launch each submitted model along two distinct pole-to-seam axes and compare carry distance and flight time.",
+        "This rule exists specifically to outlaw anti-slice and anti-hook balls such as the Polara Ultimate Straight. Polara molds shallower dimples along an equator band and deeper dimples on the poles; when aimed down the fairway, that asymmetric drag forces the ball to self-correct mid-flight and cut sidespin by up to 75 percent. While fun for casual scramble outings, asymmetric balls fail USGA conformance immediately and cannot be used for handicap posting under World Handicap System rules."
+      ],
+      "bullets": [
+        "Pole-axis vs. seam-axis carry cannot diverge beyond strict statistical limits.",
+        "Asymmetric dimple belts artificially suppress slice and hook curvature.",
+        "Standard tour patterns—like Titleist's 388 tetrahedral dimples or Callaway's 332 Seamless Tour Aero—maintain uniform lift from any tee alignment."
+      ]
+    },
+    {
+      "id": "checking-usga-conforming-list",
+      "heading": "How to Verify If Your Ball Is Legal for Tournament Play",
+      "paragraphs": [
+        "The USGA and R&A jointly publish an updated Conforming Golf Ball List on the first Wednesday of every month. Every listed entry specifies the exact pole marking, side stamp, color, construction type, and dimple count submitted by the manufacturer. Even minor visual changes—such as switching from white to matte red or printing a different alignment track—require separate testing and listing because surface coatings alter spin rates and aerodynamic drag.",
+        "If you play in member-guest tournaments, state amateur qualifiers, or post scores for an official GHIN handicap, sticking with mainstream models from Titleist, Callaway, TaylorMade, Srixon, Bridgestone, Wilson, or Vice guarantees legal status. Be cautious with unbranded range balls, novelty double-core distance balls sold on social media ads, and heavily repainted lake balls whose thick aftermarket clear coats can alter both diameter and spin."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is there a USGA compression limit on golf balls?",
+      "answer": "No. The USGA does not regulate golf ball compression ratings. Whether a ball measures 35 compression like a Wilson Duo Soft or 100 compression like a Titleist Pro V1x, it is legal as long as it satisfies weight, diameter, spherical symmetry, initial velocity, and overall distance rules."
+    },
+    {
+      "question": "Are painted or refurbished golf balls legal under USGA rules?",
+      "answer": "While a refurbished ball is not automatically banned, aftermarket sanding and repainting can alter dimple depth, seam thickness, and weight. Because the USGA tests original factory specifications, tournament committees can disqualify altered balls under the Local Rule for One-Ball or Conforming Balls if paint buildup noticeably changes flight."
+    },
+    {
+      "question": "Why are 1.72-inch oversized golf balls conforming?",
+      "answer": "Appendix III sets a minimum diameter of 1.680 inches but imposes no maximum size ceiling. Larger-diameter balls like older Top-Flite Magna designs stay well below the 317-yard distance cap because their extra cross-sectional area increases air resistance."
+    },
+    {
+      "question": "Can I use a non-conforming ball for my GHIN handicap rounds?",
+      "answer": "No. Under Rule 4.2a of the Rules of Golf, any round played with equipment that fails USGA conformance standards is invalid for tournament scoring and should not be posted to an official handicap index."
+    }
+  ],
+  "amazonProductFocus": "USGA conforming golf balls",
+  "relatedSlugs": [
+    "how-golf-ball-dimples-work",
+    "low-vs-high-compression-golf-balls",
+    "driver-swing-speed-to-golf-ball-guide",
+    "golf-ball-compression-chart-by-swing-speed"
+  ]
+}

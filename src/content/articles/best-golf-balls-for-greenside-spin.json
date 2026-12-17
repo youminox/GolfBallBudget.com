@@ -1,0 +1,284 @@
+{
+  "id": 97,
+  "type": "transactional",
+  "cluster": "tour-and-urethane-golf-balls",
+  "slug": "best-golf-balls-for-greenside-spin",
+  "primaryKeyword": "best golf balls for greenside spin",
+  "secondaryKeywords": [
+    "best golf balls for greenside spin",
+    "TaylorMade TP5",
+    "Titleist Pro V1x",
+    "best golf balls comparison"
+  ],
+  "title": "Best Golf Balls for Greenside Spin & Wedge Control",
+  "metaDescription": "Stop chips on firm greens. Compare TaylorMade TP5, Titleist Pro V1x, Bridgestone Tour B XS, Srixon Z-Star, and Kirkland Signature V3 on 50-yard wedge bite.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1994,
+  "readTimeMinutes": 9,
+  "directAnswer": "The Titleist Pro V1x and Bridgestone Tour B XS set the benchmark for 50-yard wedge bite, routinely topping 7,000 rpm with low launch that grabs firm greens on the second bounce. Golfers prioritizing greenside grab without spending $55 a dozen should test the $48 Srixon Z-Star or the $28-per-24-pack Kirkland Signature V3 cast urethane ball.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "TaylorMade TP5",
+    "Titleist Pro V1x",
+    "Bridgestone Tour B XS",
+    "Srixon Z-Star",
+    "Kirkland Signature V3"
+  ],
+  "comparisonTable": {
+    "caption": "2026 Urethane Golf Ball Greenside Spin & Launch Comparison",
+    "headers": [
+      "Model",
+      "Layers & Cover",
+      "Compression",
+      "50-Yard Wedge Spin Profile",
+      "Driver Spin / Flight",
+      "Typical US Price"
+    ],
+    "rows": [
+      [
+        "Titleist Pro V1x",
+        "4-Piece Cast Thermoset Urethane",
+        "~98",
+        "Maximum (~7,300+ rpm)",
+        "Mid-High / High",
+        "$54.99 / dozen"
+      ],
+      [
+        "Bridgestone Tour B XS",
+        "3-Piece REACTIV iQ Urethane",
+        "~85",
+        "Maximum (~7,200+ rpm)",
+        "Mid / Mid-High",
+        "$49.99 / dozen"
+      ],
+      [
+        "TaylorMade TP5",
+        "5-Piece Cast Urethane",
+        "~83",
+        "Very High (~7,000 rpm)",
+        "Mid / Mid-High",
+        "$54.99 / dozen"
+      ],
+      [
+        "Srixon Z-Star",
+        "3-Piece Spin Skin+ TPU Urethane",
+        "~90",
+        "High (~6,900 rpm)",
+        "Low-Mid / Mid",
+        "$47.99 / dozen"
+      ],
+      [
+        "Kirkland Signature V3",
+        "3-Piece Cast Urethane",
+        "~93",
+        "High (~6,800 rpm)",
+        "High / High",
+        "$27.99 / 24-pack (~$14/doz)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-creates-real-wedge-bite-under-60-yards",
+      "heading": "Why Cover Chemistry and Mantle Stiffness Drive Wedge Spin",
+      "paragraphs": [
+        "Generating 6,800 to 7,500 rpm on a half-swing 56-degree wedge depends on a precise mechanical sandwich: a thin, tacky cast urethane outer shell backed by a noticeably firmer mantle layer directly underneath. During a 50-yard pitch, clubhead speed drops near 50 to 58 mph—too slow to compress the inner core deeply. Instead, the grooves pinch the pliable urethane cover against the rigid mantle beneath it, maximizing friction and lowering the ball's launch angle down the clubface.",
+        "When launch angle drops from 33 degrees to 28 degrees while spin climbs above 7,000 rpm, players get the coveted one-hop-and-stop flight favored on slick tournament greens. Cheap ionomer distance balls slide up the wedge face at impact, launching higher with 2,000 fewer rpm and releasing unpredictably past tight pins. That friction gap widens dramatically whenever morning dew or Bermuda rough sneaks between grooves and ball."
+      ],
+      "bullets": [
+        "Cast thermoset urethane recovers instantly and offers the highest coefficient of friction on dry grooves.",
+        "A stiffer inner mantle prevents the cover from slipping during low-speed greenside chips.",
+        "Dirty or worn wedge grooves erase up to 1,500 rpm of spin regardless of which $55 ball you play."
+      ],
+      "proTip": "Keep a brass-bristle groove brush and damp towel clipped to your bag; cleaning grass residue off your 58-degree wedge adds more stopping power than switching brands."
+    },
+    {
+      "id": "balancing-short-game-bite-with-driver-control",
+      "heading": "The Hidden Cost of Excess Spin Off Your Driver",
+      "paragraphs": [
+        "Adding wedge spin is easy if you do not care how wildly a ball curves off the tee, yet tour-grade designs must decouple short-game spin from driver spin. Multi-layer four- and five-piece constructions use progressive compression gradients so high-speed driver strikes deform the softer inner core and keep tee-shot spin around 2,200 to 2,600 rpm. Simpler three-piece budget urethane balls sometimes struggle to separate those two regimes, inflating driver spin toward 3,000 rpm and costing windy-day carry.",
+        "Choosing the right greenside spinner comes down to whether your game needs maximum trajectory (Pro V1x), softer feel around the cup (Tour B XS or TP5), or value-oriented urethane friction (Srixon Z-Star and Kirkland V3)."
+      ],
+      "subheading": "Cast Urethane vs. Thermoplastic Urethane (TPU) Durability",
+      "subParagraphs": [
+        "Cast thermoset urethane cured in liquid molds (Titleist, TaylorMade, Bridgestone, Kirkland) provides elite bite and resists heat yellowing, whereas Srixon's Spin Skin+ coated TPU focuses on tearing resistance against sharp milled grooves. Both deliver vastly superior short-game friction compared with any Surlyn ball."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "rank": 1,
+      "brandModel": "Titleist Pro V1x",
+      "name": "Titleist Pro V1x Golf Balls",
+      "badge": "Best Overall Greenside Spin",
+      "bestFor": "Golfers wanting maximum iron and wedge stopping power with higher flight",
+      "priceTier": "$54.99 / dozen",
+      "keySpecs": [
+        "~98 Compression",
+        "4-Piece Dual-Core",
+        "Cast Thermoset Urethane Cover",
+        "348 Tetrahedral Dimples"
+      ],
+      "analysis": "If holding elevated, firm greens is your primary goal, the four-piece Pro V1x remains the toughest target to beat. Its dual-core build sits firmer at ~98 compression than both the standard Pro V1 and the 83-compression TaylorMade TP5, pushing spin rates higher on full irons and half wedges alike. On 50-yard pitches from clean fairway lies, the Pro V1x consistently launches lower with sharp groove grab, stopping within feet of its pitch mark even on 12-Stimpmeter surfaces. Compared with the Bridgestone Tour B XS, the Pro V1x flies noticeably higher on mid-irons—adding steep descent angle as extra insurance—while keeping side-spin tighter in crosswinds than the Kirkland Signature V3. The tradeoff is firmer acoustic feedback off milled putters and a steep $55-per-dozen price tag, though Titleist's unmatched quality control ensures every sleeve performs identically.",
+      "pros": [
+        "Top-tier 50-yard wedge bite paired with steep iron descent angles",
+        "Industry-leading ball-to-ball concentricity and flight consistency",
+        "Slightly lower driver spin than cheaper three-piece urethane rivals"
+      ],
+      "cons": [
+        "Firmest feel on the list at ~98 compression",
+        "Top-shelf $55 retail pricing hurts on penalty-heavy courses"
+      ],
+      "amazonQueryUS": "Titleist Pro V1x golf balls",
+      "amazonQueryES": "Bolas golf Titleist Pro V1x"
+    },
+    {
+      "rank": 2,
+      "brandModel": "Bridgestone Tour B XS",
+      "name": "Bridgestone Tour B XS Golf Balls",
+      "badge": "Softest High-Spin Tour Ball",
+      "bestFor": "Players wanting Pro V1x wedge bite with softer putter feel",
+      "priceTier": "$49.99 / dozen",
+      "keySpecs": [
+        "~85 Compression",
+        "3-Piece Construction",
+        "REACTIV iQ Cast Urethane",
+        "330 Dual Dimple Pattern"
+      ],
+      "analysis": "Developed heavily with input from Tiger Woods, the Bridgestone Tour B XS pairs an 85-compression core with Bridgestone's REACTIV iQ urethane cover that acts differently depending on impact speed. On delicate 25-yard bunker shots and partial lob wedges, the cover lingers on the grooves to match—and occasionally beat—the Pro V1x in raw spin RPM while feeling markedly softer off the face. Unlike softer two-piece balls that go numb around the cup, the Tour B XS offers creamy yet responsive putter feedback. Compared against the five-piece TaylorMade TP5, the Tour B XS spins slightly more on both approach irons and half-wedges, which helps golfers fighting low-spin flyers but demands solid contact off the tee if you generate excessive slice spin. Priced $5 below Titleist and TaylorMade, it delivers legitimate tour bite with less harshness on thin strikes.",
+      "pros": [
+        "Elite greenside friction rivaling Pro V1x at 13 points lower compression",
+        "Soft, buttery response on chips and putts",
+        "Saves $5 per dozen versus Titleist and TaylorMade flagships"
+      ],
+      "cons": [
+        "Spins slightly more off driver than Pro V1 or Z-Star",
+        "Cover shows wedge scuffing faster than Srixon Spin Skin+"
+      ],
+      "amazonQueryUS": "Bridgestone Tour B XS golf balls",
+      "amazonQueryES": "Bolas golf Bridgestone Tour B XS"
+    },
+    {
+      "rank": 3,
+      "brandModel": "TaylorMade TP5",
+      "name": "TaylorMade TP5 Golf Balls",
+      "badge": "Best 5-Piece Driver-to-Wedge Separation",
+      "bestFor": "Golfers needing high wedge check without sacrificing driver stability",
+      "priceTier": "$54.99 / dozen",
+      "keySpecs": [
+        "~83 Compression",
+        "5-Piece Speed Wrapped Core",
+        "Cast Urethane Cover",
+        "322 Seamless Tour Flight Dimples"
+      ],
+      "analysis": "TaylorMade's latest five-piece TP5 utilizes a Speed Wrapped Core that strips harsh clack from impact while tightening driver dispersion against its four-piece competitors. At ~83 compression, TP5 feels softer than both the Pro V1x and Srixon Z-Star, yet its progressively firmer outer mantle layers give wedges plenty of backing to nip chips sharply on the second bounce. Launch-monitor testing typically shows TP5 within 200 to 300 rpm of the Pro V1x on 50-yard pitches while launching fractionally lower on full 7-irons—ideal for breezy afternoon rounds. Its Pix visual versions also double as built-in spin indicators, letting players immediately read roll quality on six-footers. Though full retail hits $55 per dozen, golfers who slice driver occasionally yet crave crisp tour-level green hold gain valuable tee-shot forgiveness from the five-layer architecture.",
+      "pros": [
+        "Five-layer build keeps driver spin down while wedges bite hard",
+        "Noticeably quieter, softer sound than Pro V1x",
+        "Pix clearpath pattern gives instant putting-roll feedback"
+      ],
+      "cons": [
+        "Full $55/dozen price puts it at the top of the market",
+        "Marginally lower iron peak height than Pro V1x for shallow hitters"
+      ],
+      "amazonQueryUS": "TaylorMade TP5 golf balls",
+      "amazonQueryES": "Bolas golf TaylorMade TP5"
+    },
+    {
+      "rank": 4,
+      "brandModel": "Srixon Z-Star",
+      "name": "Srixon Z-Star Golf Balls",
+      "badge": "Best Durable Premium Urethane Value",
+      "bestFor": "Mid-to-low handicappers seeking tour spin and tough covers under $50",
+      "priceTier": "$47.99 / dozen",
+      "keySpecs": [
+        "~90 Compression",
+        "3-Piece FastLayer DG Core",
+        "Spin Skin+ TPU Urethane",
+        "338 Speed Dimples"
+      ],
+      "analysis": "Srixon's standard Z-Star often goes overlooked beside Titleist and TaylorMade displays, yet its Spin Skin+ coating tackles one of tour urethane's biggest headaches: durability. Built around a 90-compression FastLayer DG core, the Z-Star delivers crisp short-game grab that sits just 200 to 400 rpm shy of the Bridgestone Tour B XS while holding up visibly longer after repeated full sand-wedge strikes. Its 338 Speed Dimples also slice cleanly through crosswinds with slightly lower driver spin than the Kirkland Signature V3, translating into better carry for moderate 95–105 mph swingers. At $47.99 retail—and frequently discounted below $40 during spring multi-buy promotions—the Z-Star narrows the cost gap between budget balls and tour flagships without surrendering predictable stopping power on hard summer greens.",
+      "pros": [
+        "Spin Skin+ coating resists wedge-groove shredding better than rivals",
+        "Strong wind penetration and controlled driver spin",
+        "Regular seasonal discounts push real street price near $35–$40/doz"
+      ],
+      "cons": [
+        "Pure 50-yard check sits slightly behind Pro V1x and Tour B XS",
+        "90 compression feels firmer than TP5 for slower swings"
+      ],
+      "amazonQueryUS": "Srixon Z-Star golf balls",
+      "amazonQueryES": "Bolas golf Srixon Z-Star"
+    },
+    {
+      "rank": 5,
+      "brandModel": "Kirkland Signature V3",
+      "name": "Kirkland Signature V3 Golf Balls",
+      "badge": "Best Budget Urethane Spin Per Dollar",
+      "bestFor": "Value-focused players wanting cast urethane bite at $1.17 per ball",
+      "priceTier": "$27.99 / 24-pack (~$14/doz)",
+      "keySpecs": [
+        "~93 Compression",
+        "3-Piece Construction",
+        "Cast Urethane Cover",
+        "338 Dimple Pattern"
+      ],
+      "analysis": "Costco's Version 3 Kirkland Signature fixes the peeling-cover durability issues that plagued earlier batches while preserving an astonishing $27.99 price for two dozen real cast-urethane balls. Around the greens, the V3's soft urethane shell locks onto wedge grooves well enough to generate roughly 6,700 to 7,000 rpm on 50-yard pitches—vastly out-spinning any $25 ionomer ball like Supersoft or TruFeel. The catch shows up at the top of the bag: its 93-compression three-piece build spins higher off the driver than the Titleist Pro V1x or TaylorMade TP5, often costing high-speed players 5 to 10 yards into a headwind and amplifying hooks or slices. Still, for golfers playing tree-lined public courses who refuse to pay $4.60 per ball yet refuse to give up checking pitch shots, Kirkland V3 delivers unmatched short-game economics.",
+      "pros": [
+        "Genuine cast urethane wedge spin at roughly $14 per dozen",
+        "V3 cover holds up significantly better than older V2 batches",
+        "Crisp putter acoustics comparable to traditional tour models"
+      ],
+      "cons": [
+        "Higher driver spin costs distance into wind for 100+ mph swings",
+        "Looser weight and concentricity tolerances than Titleist or Srixon"
+      ],
+      "amazonQueryUS": "Kirkland Signature V3 golf balls",
+      "amazonQueryES": "Bolas golf Kirkland Signature V3"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Match Greenside Spin to Your Course and Budget",
+    "paragraphs": [
+      "First, evaluate how firm your home greens actually play. On soft municipal tracks soaked by morning irrigation, a Srixon Z-Star or Kirkland V3 stops within a few feet at a fraction of Pro V1x cost. Save $55-per-dozen balls like Titleist Pro V1x or TaylorMade TP5 for fast, crowned greens running above 11 on the Stimpmeter where extra trajectory and 400 additional rpm separate an eight-foot birdie putt from rolling off the back collar.",
+      "Second, balance wedge bite against tee-box dispersion. If you lose three balls a round to hooks or slices, switching into a ultra-spinny tour model like the Tour B XS or Kirkland V3 can widen lateral driver miss patterns. Pairing a five-piece TaylorMade TP5 or lower-spinning Z-Star protects tee accuracy while keeping greenside check sharp."
+    ],
+    "checklist": [
+      "Confirm cast urethane or coated TPU on the box—skip ionomer covers if stopping wedges fast is priority one.",
+      "Match driver spin tolerance: pick TP5 or Z-Star over Kirkland V3 if you fight excess tee-shot curve.",
+      "Inspect wedge grooves before blaming the ball; worn grooves erase 20% of urethane spin.",
+      "Consider Srixon Z-Star multi-buy packs or Kirkland V3 if penalty losses exceed two balls per round."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Which golf ball spins the most on a 50-yard pitch shot?",
+      "answer": "In independent robotic and launch-monitor tests, the Titleist Pro V1x and Bridgestone Tour B XS routinely sit at the top, generating 7,100 to 7,400+ rpm on dry 50-yard pitches from clean fairway lies."
+    },
+    {
+      "question": "Do budget urethane balls like Kirkland V3 spin as much as a Pro V1x?",
+      "answer": "Within 60 yards, Kirkland Signature V3 comes remarkably close—usually within 400 to 600 rpm of a Pro V1x. The main performance gap appears with drivers and long irons, where Kirkland tends to spin higher and lose carry into headwinds."
+    },
+    {
+      "question": "Does a softer compression tour ball spin more around the greens?",
+      "answer": "Not automatically; greenside spin depends primarily on cover friction and mantle stiffness rather than core compression. A firmer Pro V1x (~98 compression) actually out-spins many softer 70-compression urethane balls on partial wedges."
+    },
+    {
+      "question": "How fast do cast urethane covers wear out from wedge shots?",
+      "answer": "A single cast urethane ball generally lasts 18 to 27 holes under normal play before sharp lob-wedge grooves rough up the paint. Srixon's Spin Skin+ coating stretches that lifespan slightly longer without sacrificing grip."
+    }
+  ],
+  "amazonProductFocus": "high spin urethane golf balls",
+  "relatedSlugs": [
+    "best-vice-golf-balls-compared",
+    "best-golf-balls-for-fast-swing-speed",
+    "best-affordable-urethane-golf-balls",
+    "best-pro-v1-alternatives"
+  ]
+}

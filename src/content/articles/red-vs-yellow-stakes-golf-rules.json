@@ -1,0 +1,151 @@
+{
+  "id": 31,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "red-vs-yellow-stakes-golf-rules",
+  "primaryKeyword": "red vs yellow stakes golf rules",
+  "secondaryKeywords": [
+    "red vs yellow stakes golf rules",
+    "Callaway 300 Pro Slope",
+    "Prowithlin 18ft Telescopic Retriever",
+    "US golf ball guide"
+  ],
+  "title": "Red vs. Yellow Penalty Area Stakes (Rule 17 Guide)",
+  "metaDescription": "Clear drop-option diagrams for water hazards after losing a ball—including lateral 2-club-length relief, back-on-the-line, and stroke-and-distance.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1310,
+  "readTimeMinutes": 6,
+  "directAnswer": "Under USGA Rule 17, both yellow and red penalty areas cost one penalty stroke and allow stroke-and-distance or back-on-the-line relief. Only red stakes add a third option: lateral relief within two club-lengths of the exact point where your ball last crossed the hazard edge, no closer to the hole.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Callaway 300 Pro Slope",
+    "Prowithlin 18ft Telescopic Retriever"
+  ],
+  "comparisonTable": {
+    "caption": "USGA Rule 17 Relief Options: Yellow vs. Red Penalty Area Stakes",
+    "headers": [
+      "Relief Option (1 Penalty Stroke)",
+      "Yellow Stakes",
+      "Red Stakes",
+      "Drop Area Measurement",
+      "When It Saves Strokes"
+    ],
+    "rows": [
+      [
+        "Play Ball As It Lies (0 Penalty)",
+        "Allowed",
+        "Allowed",
+        "Inside penalty area (can ground club)",
+        "Dry hazard bank with clean stance & swing"
+      ],
+      [
+        "Stroke-and-Distance (Rule 17.1d(1))",
+        "Allowed",
+        "Allowed",
+        "1 club-length from previous stroke spot",
+        "Crossing point is blocked behind water"
+      ],
+      [
+        "Back-on-the-Line (Rule 17.1d(2))",
+        "Allowed",
+        "Allowed",
+        "Drop ON line; 1 club-length roll zone",
+        "Need clean angle back behind pond/creek"
+      ],
+      [
+        "Lateral Relief (Rule 17.1d(3))",
+        "Not Allowed",
+        "Allowed",
+        "2 club-lengths from crossing point",
+        "Ball sliced sideways into creek or woods"
+      ],
+      [
+        "Provisional Ball (Rule 18.3a)",
+        "Not Allowed",
+        "Not Allowed",
+        "Must declare only if lost OUTSIDE hazard",
+        "Never play provisional solely for water"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "yellow-vs-red-stakes-core-difference",
+      "heading": "Yellow vs. Red Stakes: The Exact Rule 17 Breakdown",
+      "paragraphs": [
+        "Since the 2019 Rules modernization, the USGA and R&A replaced the phrase 'water hazards' with 'penalty areas'—covering ponds, creeks, desert washes, and thick woods marked with stakes or painted lines. The stakes belong to the penalty area itself and are treated as movable obstructions, meaning you may pull a stake out of the way if it interferes with your swing (just remember to put it back).",
+        "Yellow penalty areas usually cut directly across your line of play, such as a creek guarding the front of a par-5 green. Under Rule 17.1d, yellow stakes give you two one-stroke relief choices: stroke-and-distance (replay from where you last hit) or back-on-the-line relief (walk straight backward from the hole through the spot your ball last crossed the yellow edge, and drop as far back on that line as you want). Red penalty areas typically run parallel along the left or right side of a hole and add a crucial third choice: two-club-length lateral relief."
+      ],
+      "bullets": [
+        "Yellow Stakes (2 Relief Options): Stroke-and-distance OR back-on-the-line relief.",
+        "Red Stakes (3 Relief Options): Stroke-and-distance, back-on-the-line, OR 2 club-lengths laterally from the last crossing point, not nearer the hole.",
+        "The boundary edge is determined by the outside points of the stakes at ground level—or the outside edge of a painted line—if both exist, the painted line governs."
+      ],
+      "proTip": "Under the 2023 USGA Rule 14.3b update, when taking back-on-the-line relief, drop directly ON the chosen line; your ball is then in play as long as it comes to rest within one club-length in any direction (even slightly closer to the hole) from where it struck the ground."
+    },
+    {
+      "id": "how-to-measure-the-crossing-point-and-2-club-lengths",
+      "heading": "Measuring the Crossing Point and Two-Club-Length Drop Zone",
+      "paragraphs": [
+        "The single biggest mistake weekend golfers make with red stakes is dropping two club-lengths from where the ball splashed—or worse, walking all the way up level with the splash downrange. Rule 17 requires you to find the estimated point where the ball last crossed the edge of the red penalty area before entering it. If you hook a tee shot from the right side across a pond and it splashes 180 yards down the left bank, your crossing point is where it crossed into the red edge, not necessarily near the green.",
+        "To measure your relief area, always use the longest club in your bag other than a putter—typically your 45-inch driver—to stretch two full club-lengths from that crossing point, ensuring no part of the semicircular relief zone is closer to the flagstick. Drop from knee height inside that two-club-length arc. If the ball rolls outside the two-club-length boundary or closer to the hole than the reference point, re-drop once; if it rolls out a second time, place it where it hit the ground on the second drop."
+      ],
+      "subheading": "When a White Stake Out-of-Bounds Rule Overlaps",
+      "subParagraphs": [
+        "Do not confuse red stakes with white out-of-bounds stakes. White stakes carry stroke-and-distance only—you cannot take lateral relief. If you hit a drive toward woods lined with white stakes and are unsure whether it stayed in, hit a provisional ball immediately under Rule 18.3a. Conversely, you are strictly forbidden from hitting a provisional ball if your original shot is known or virtually certain to be inside a red or yellow penalty area."
+      ]
+    },
+    {
+      "id": "playing-from-inside-a-penalty-area",
+      "heading": "Playing As It Lies Inside Red or Yellow Stakes (Zero Penalty)",
+      "paragraphs": [
+        "Many golfers still assume you get penalized for grounding your wedge or moving a fallen twig inside a red-staked dry creek bed. That restriction was eliminated in 2019 under Rule 17.1b. Today, you may play a ball inside any penalty area using the exact same rules as the general area: you can ground your club lightly behind the ball, brush away loose leaves or stones, and take practice swings touching the grass or sand.",
+        "Before taking a heroic slash out of tall marsh grass, check your lie and target distance honestly. Use a laser rangefinder like the Callaway 300 Pro Slope (~$249; switch slope off for tournament rounds) to verify the exact carry needed to clear any remaining water or lip, and keep a Prowithlin 18ft Telescopic Retriever (~$29.99) tucked in your bag to rescue your $4 Pro V1 or Chrome Tour after you take your official drop—never spend five minutes fishing before declaring your relief."
+      ],
+      "bullets": [
+        "Ground your club and move loose impediments freely inside any red or yellow penalty area.",
+        "You still may NOT improve your intended swing path or lie by bending growing reeds or breaking live branches.",
+        "If you attempt a shot inside the hazard and miss—or advance it back into the water—you may then take Rule 17 relief using either the original crossing point or the new spot for one additional penalty stroke."
+      ]
+    },
+    {
+      "id": "fast-decision-checklist-after-a-water-splash",
+      "heading": "Quick On-Course Checklist After Hitting Into Water",
+      "paragraphs": [
+        "Pace of play slows to a crawl when foursomes debate where a slice crossed a pond edge five minutes after teeing off. Watch every tee shot all the way down until it crosses a tree, cart path, or bunker edge so you lock in an objective landmark for the crossing point before leaving the tee box.",
+        "If your course uses local dropping zones (marked with 'DZ' signs ahead of island greens or forced carries), check the scorecard: a drop zone is usually an optional extra relief spot for one penalty stroke, saving you from walking back 160 yards when yellow stakes block your line."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I hit a provisional ball if my shot might be in a red or yellow penalty area?",
+      "answer": "No. Under USGA Rule 18.3a, you may only hit a provisional ball if your original shot might be out of bounds or lost outside a penalty area. If your ball clearly went into a pond or red-staked creek, playing a second ball makes it your ball in play under penalty."
+    },
+    {
+      "question": "What happens if my ball bounces across a red line and rolls back out?",
+      "answer": "If your ball enters a red penalty area and then bounces back out into the fairway or rough, it is in play with zero penalty. The penalty only applies if your ball comes to rest inside the penalty area or is lost inside it."
+    },
+    {
+      "question": "Can I take lateral relief from yellow stakes if there is no room behind the pond?",
+      "answer": "No. Yellow stakes never allow two-club-length lateral relief. Your only options are playing it as it lies, dropping back-on-the-line behind the crossing point, using a marked local dropping zone if provided, or replaying from the previous spot."
+    },
+    {
+      "question": "Which club do I use to measure my two-club-length drop?",
+      "answer": "Measure with the longest club in your golf bag other than your putter—nearly always your driver—to give yourself the maximum legal semicircular drop zone."
+    }
+  ],
+  "amazonProductFocus": "Golf Rangefinders Retrievers",
+  "relatedSlugs": [
+    "epsom-salt-golf-ball-balance-test",
+    "how-to-stop-losing-golf-balls",
+    "do-golf-balls-expire-or-go-bad",
+    "waterlogged-golf-balls-distance-loss"
+  ]
+}

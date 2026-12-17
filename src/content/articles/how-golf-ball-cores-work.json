@@ -1,0 +1,140 @@
+{
+  "id": 114,
+  "type": "informational",
+  "cluster": "golf-ball-physics-and-fitting",
+  "slug": "how-golf-ball-cores-work",
+  "primaryKeyword": "how golf ball cores work",
+  "secondaryKeywords": [
+    "how golf ball cores work",
+    "Titleist Pro V1",
+    "Srixon Z-Star XV",
+    "US golf ball guide"
+  ],
+  "title": "How Golf Ball Cores & Mantle Layers Generate Speed",
+  "metaDescription": "Inside polybutadiene rubber chemistry: progressive-gradient single cores vs. dual cores and how casing layers act as an internal trampoline.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1110,
+  "readTimeMinutes": 5,
+  "directAnswer": "A golf ball's speed comes almost entirely from its vulcanized polybutadiene rubber core, while its inner mantle layers tune launch and spin separation. Single progressive-gradient cores (like the Titleist Pro V1) smoothly ramp firmness from center to edge, whereas dual-core designs (like the Srixon Z-Star XV) pair an ultra-soft inner center with a rigid outer core to crush driver spin for fast swingers.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist Pro V1",
+    "Srixon Z-Star XV"
+  ],
+  "comparisonTable": {
+    "caption": "Core Architectures, Layer Roles, and Spin Behavior",
+    "headers": [
+      "Core Architecture",
+      "Representative Model",
+      "Center vs. Edge Firmness",
+      "Mantle / Casing Role",
+      "Ideal Swing Speed & Flight"
+    ],
+    "rows": [
+      [
+        "Single Solid Core",
+        "Callaway Supersoft (2-pc)",
+        "Uniformly soft (~38 comp)",
+        "None (direct to ionomer cover)",
+        "70–95 mph; high launch, low spin"
+      ],
+      [
+        "Progressive-Gradient Single Core",
+        "Titleist Pro V1 (3-pc)",
+        "Soft center -> firmer rim (~88 comp)",
+        "High-flex ionomeric casing boosts COR",
+        "90–110+ mph; mid penetrating flight"
+      ],
+      [
+        "Dual Core + Casing",
+        "Srixon Z-Star XV (3-pc)",
+        "Soft inner pill + firm outer shell (~102 comp)",
+        "Thin outer layer + Spin Skin urethane",
+        "105+ mph; high launch, ultra-low driver spin"
+      ],
+      [
+        "Dual-Mantle 4/5-Piece",
+        "TaylorMade TP5 (5-pc)",
+        "Soft Speed-Layer core + progressive mantles",
+        "3 graduated HFMq mantles filter spin by loft",
+        "95–115+ mph; tuned wedge-to-driver gap"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "polybutadiene-rubber-chemistry",
+      "heading": "Inside Polybutadiene Chemistry and Energy Return",
+      "paragraphs": [
+        "Despite sleek dimples and marketing buzzwords on the box, 85 to 90 percent of a golf ball's ball speed originates inside its core. Modern cores start as synthetic cis-1,4-polybutadiene rubber mixed with zinc diacrylate (ZDA), zinc oxide, and organic peroxides, then cured in heated steel molds under extreme pressure. During vulcanization, ZDA forms rigid ionic cross-links between rubber polymer chains, turning raw putty into a high-rebound elastomer.",
+        "When a driver face moving at 105 mph slams into the ball for roughly 450 microseconds, the core flattens by nearly one-quarter of its 1.680-inch diameter before snapping back off the titanium. How efficiently that compressed sphere returns stored kinetic energy—measured as Coefficient of Restitution (COR)—dictates initial ball speed, capped strictly by the USGA's 250 feet-per-second initial velocity limit (255 ft/s including test tolerance) and 317-yard Overall Distance Standard."
+      ],
+      "bullets": [
+        "Higher ZDA ratios stiffen cross-linking, raising compression and boosting COR at fast clubhead speeds.",
+        "Cheap two-piece range balls lose rebound efficiency quickly because repeated strikes fracture ZDA cross-links.",
+        "Core diameters typically measure 1.45 to 1.58 inches—leaving thinner outer covers on 3-piece and 4-piece balls for higher energy volume."
+      ]
+    },
+    {
+      "id": "single-gradient-vs-dual-cores",
+      "heading": "Progressive Single Cores vs. Dual Cores: Why Both Hit the USGA Limit",
+      "paragraphs": [
+        "Golf engineers manipulate core stiffness gradients from center to perimeter to achieve what they call 'spin separation'—keeping driver spin near 2,300 RPM while letting sand wedges hit 10,000+ RPM. A progressive-gradient single core, exemplified by the Titleist Pro V1 and Srixon FastLayer core, uses precision-timed curing temperatures so the outer rim bakes stiffer than the squishy inner nucleus within one continuous piece of rubber.",
+        "Dual-core balls like the Srixon Z-Star XV and Titleist Pro V1x physically mold two separate rubber compounds: a small, pliable inner pill encased inside a substantially firmer outer shell. When a high-speed driver compresses the ball deeply, both layers deflect, and the stiffer outer shell rebounds sharply while resisting excessive tangential twist—cutting backspin for Tour-speed drivers without making the center feel concrete-hard."
+      ],
+      "proTip": "You do not need 110 mph swing speed to gain distance from modern high-gradient cores, yet crossing ~100 mph is where firmer dual-core shells noticeably prevent excessive driver spin."
+    },
+    {
+      "id": "how-mantle-layers-filter-spin",
+      "heading": "How Mantle Layers Act as a Frequency Filter Between Clubs",
+      "paragraphs": [
+        "If a soft cast urethane cover sat directly over a soft rubber core, full wedges would feel spongy and lose energy, while drivers would over-spin. Enter the casing or mantle layer—a 0.8mm to 1.5mm shell molded from rigid ionomer resins like Surlyn, HPF, or high-flex HFMq polymers positioned right between the core and cover.",
+        "Think of the mantle as a speed-preserving spring trampoline tuned to club impact depth. On a shallow, glancing 50-yard lob wedge strike, impact forces deform only the supple outer urethane cover against the hard mantle wall, pinching the cover cleanly into your grooves for high friction and bite. On a violent 112 mph driver blow, shockwaves punch straight through the thin cover and stiff mantle into the deep core, where the rigid casing actually restricts gear-effect spin while rebounding cleanly."
+      ],
+      "bullets": [
+        "2-piece balls skip the mantle entirely, merging core and hard ionomer cover for straight distance and durability.",
+        "3-piece balls add one high-modulus mantle to unlock urethane greenside spin without high driver spin.",
+        "4- and 5-piece balls split the mantle into two or three graduated hardness steps to fine-tune mid-iron launch windows."
+      ]
+    },
+    {
+      "id": "matching-core-architecture-to-your-swing",
+      "heading": "Matching Core Design to Your Actual Clubhead Speed",
+      "paragraphs": [
+        "Because USGA velocity rules keep every major Tour and distance ball operating near the exact same maximum COR ceiling at 120 mph robot speeds, switching core architectures rarely produces magic 15-yard driver jumps on center hits. What changes dramatically is spin stability, launch angle, and how hard you have to swing to activate that internal spring cleanly.",
+        "Players swinging 75 to 92 mph extract maximum carry from large single-piece low-compression cores or soft-gradient 3-piece balls like the Srixon Q-Star Tour. Golfers between 95 and 105 mph thrive in progressive single cores like the Titleist Pro V1, while 105+ mph hitters who fight high-spinning tee shots benefit most from dual-core shells like the Srixon Z-Star XV."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a 5-piece golf ball automatically fly farther than a 3-piece golf ball?",
+      "answer": "No. Under USGA distance and velocity caps, top 3-piece balls like the Titleist Pro V1 and Vice Pro match 5-piece balls like the TaylorMade TP5 within one or two yards at identical launch conditions. Extra layers exist primarily to separate mid-iron, wedge, and driver spin rates—not to break physics ceilings."
+    },
+    {
+      "question": "Can a slow swing speed still compress a 90-compression Tour core?",
+      "answer": "Modern test data proves even an 80 mph swing compresses a Pro V1 enough to produce solid ball speed—it does not 'drop out of the air.' However, slower swingers get slightly higher launch, lower driver spin, and much softer feel from 40-to-70-compression cores."
+    },
+    {
+      "question": "How long does a polybutadiene golf ball core hold its springiness?",
+      "answer": "Stored indoors at room temperature, a modern ZDA-cured core retains virtually 100% of its original COR for five to seven years. Leaving balls baking in a 140°F summer car trunk or submerged in pond water for months, however, gradually degrades elastic rebound."
+    },
+    {
+      "question": "Why are liquid-center golf balls no longer made?",
+      "answer": "Older wound balata balls used liquid-filled rubber centers wrapped in miles of stretched rubber thread, which went out of round easily and varied wildly in weight. Precision injection-molded solid polybutadiene cores delivered straighter aerodynamics, far tighter concentricity, and higher COR starting in the early 2000s."
+    }
+  ],
+  "amazonProductFocus": "tour golf balls",
+  "relatedSlugs": [
+    "cast-urethane-vs-tpu-golf-balls",
+    "golf-ball-driver-spin-vs-wedge-spin",
+    "do-anti-slice-golf-balls-work",
+    "golf-ball-compression-chart-by-swing-speed"
+  ]
+}
