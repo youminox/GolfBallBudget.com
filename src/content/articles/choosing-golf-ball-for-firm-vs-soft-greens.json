@@ -1,0 +1,151 @@
+{
+  "id": 162,
+  "type": "informational",
+  "cluster": "golf-ball-physics-and-fitting",
+  "slug": "choosing-golf-ball-for-firm-vs-soft-greens",
+  "primaryKeyword": "golf ball for firm vs soft greens",
+  "secondaryKeywords": [
+    "golf ball for firm vs soft greens",
+    "Srixon Q-Star Tour",
+    "Callaway Supersoft",
+    "US golf ball guide"
+  ],
+  "title": "Choosing a Golf Ball for Firm vs. Soft Greens",
+  "metaDescription": "Why lush spring parkland courses let you play cheaper 2-piece balls while baked-out August greens reward soft cast-urethane check.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1111,
+  "readTimeMinutes": 5,
+  "directAnswer": "On soft spring parkland greens, turf indentation absorbs landing energy so a $25 2-piece ionomer ball like the Callaway Supersoft stops nearly as fast as a $55 tour ball. Once summer dries greens past 10.5 on the Stimpmeter, you need a cast-urethane cover like the Srixon Q-Star Tour ($39.99) to produce 8,500+ RPM of friction-based check.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Srixon Q-Star Tour",
+    "Callaway Supersoft"
+  ],
+  "comparisonTable": {
+    "caption": "How Green Firmness Changes Optimal Ball Selection & Budget",
+    "headers": [
+      "Green Condition",
+      "Stimp / Moisture",
+      "Stopping Mechanism",
+      "Recommended Cover & Model",
+      "50-Yd Pitch Rollout"
+    ],
+    "rows": [
+      [
+        "Soft Spring Parkland",
+        "8.0–9.5 ft / Wet",
+        "Turf indentation & descent angle",
+        "2-Piece Ionomer (Callaway Supersoft, $24.99)",
+        "2–5 feet"
+      ],
+      [
+        "Standard Municipal",
+        "9.5–10.5 ft / Moderate",
+        "Balanced turf give + moderate spin",
+        "Hybrid or Value Urethane (Titleist TruFeel / Q-Star Tour)",
+        "4–8 ft (ionomer) / 2–4 ft (urethane)"
+      ],
+      [
+        "Firm Summer Bentgrass",
+        "11.0–12.0 ft / Dry",
+        "High backspin + steep land angle",
+        "Cast Urethane (Srixon Q-Star Tour, $39.99)",
+        "3–6 feet with check"
+      ],
+      [
+        "Tournament / Links",
+        "12.0+ ft / Baked",
+        "Maximum groove-to-cover shear friction",
+        "Tour Cast Urethane (Titleist Pro V1, $54.99)",
+        "2–5 ft urethane; 12+ ft Surlyn"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "turf-physics-soft-greens",
+      "heading": "Why Soft Greens Erase the Spin Advantage of $55 Tour Balls",
+      "paragraphs": [
+        "Every approach shot stops through a mix of soil deformation and surface friction. When April rains or morning irrigation leave greens soft, the top half-inch of rootzone acts like a cushion. An 8-iron arriving at a 47-degree descent angle dents the turf on impact, converting forward momentum directly into compressing the ground. Under those conditions, a $24.99 Callaway Supersoft or Titleist TruFeel sits down within a yard of its pitch mark.",
+        "Playing a high-spin cast-urethane ball on overly soft greens can actually hurt amateur scores. Full wedges spinning past 10,000 RPM routinely rip backward 12 to 18 feet out of deep craters, turning tight flags into long uphill putts. Moving to a lower-spinning 2-piece ionomer ball during spring keeps shots near their landing spot while saving $20 to $30 per dozen."
+      ],
+      "bullets": [
+        "Mid-iron descent angles above 45 degrees stop cleanly whenever greens hold a visible pitch mark.",
+        "Wet soil narrows the stopping gap between 5,800 RPM ionomer and 9,200 RPM urethane.",
+        "Lower-spin 2-piece balls prevent unwanted spin-back off false fronts."
+      ],
+      "proTip": "Drop a ball from waist height on the practice green before teeing off: if it barely bounces and leaves a dimple mark, keep expensive urethane in your bag and play a $25 ionomer sleeve."
+    },
+    {
+      "id": "baked-greens-cast-urethane",
+      "heading": "What Happens When August Heat Bakes Out the Putting Surfaces",
+      "paragraphs": [
+        "By late summer, superintendents cut water, double-mow, and roll greens past 11 on the Stimpmeter. The putting surface behaves like taut carpet over compacted sand, offering almost no downward cratering on first bounce. Without mechanical turf braking, horizontal velocity turns directly into forward skip unless high backspin grabs the grass blades.",
+        "On a 50-yard pitch, a slick ionomer cover slides across wedge grooves, yielding 5,500–6,400 RPM and releasing 15 to 20 feet past the pitch mark on firm greens. By contrast, a cast thermoset urethane cover—like the 0.5mm Spin Skin shell on the $39.99 Srixon Q-Star Tour or $54.99 Titleist Pro V1—deforms into sharp groove edges to generate 8,500–9,800 RPM, creating that reliable second-bounce check."
+      ],
+      "bullets": [
+        "Partial wedges (30–70 yards) show the biggest separation—often 12+ feet less rollout with cast urethane.",
+        "Value urethane models like Srixon Q-Star Tour ($39.99) or Vice Pro ($37.99) deliver tour-level check for $15+ less."
+      ],
+      "subheading": "Morning Dew vs. Afternoon Firmness",
+      "subParagraphs": [
+        "Course conditions often shift mid-round. Early morning dew lubricates the clubface and softens grass tips, temporarily muting spin on every ball. By afternoon, sun and breeze bake the surface hard—making a switch to cast urethane noticeably more valuable."
+      ]
+    },
+    {
+      "id": "descent-angle-and-loft",
+      "heading": "Descent Angle vs. Spin Rate: Fitting Ball Flight to Turf",
+      "paragraphs": [
+        "Cover chemistry always works alongside peak height and landing angle. A golfer hitting a low, running 7-iron at a 36-degree descent angle struggles on firm greens regardless of cover material. Ultra-low-compression 2-piece balls like the 38-compression Callaway Supersoft launch roughly 1 to 1.5 degrees higher for slower swingers, using steeper drop angles to hold receptive surfaces.",
+        "Conversely, fast swingers (105+ mph) already produce steep 48-to-52-degree landing angles with mid-irons. Combining high speed with a soft 2-piece ball on firm greens invites low-spin flyers out of light rough that bound over the back collar. Moving up to a 74–90 compression 3-piece urethane ball stabilizes both launch window and friction."
+      ],
+      "bullets": [
+        "Sub-85 mph swingers gain steeper landing angles from higher-launching 38–65 compression cores.",
+        "Clean wedge grooves matter as much as cover softness—wet grass or dirt kills spin on every model."
+      ]
+    },
+    {
+      "id": "seasonal-two-ball-budget-strategy",
+      "heading": "The Two-Ball Seasonal Strategy to Cut Your Annual Spend",
+      "paragraphs": [
+        "Playing one $55 ball from March through November wastes money whenever courses are wet or leaf-covered. Instead, adopt a two-ball seasonal rotation. From early spring through May—and again in wet autumn rounds—play a durable $22–$26 ionomer model like the Callaway Supersoft, Titleist TruFeel, or Srixon Soft Feel while soft turf naturally holds approaches.",
+        "From June through September, when fairways run out and greens bake firm, step into a mid-priced cast-urethane ball like the Srixon Q-Star Tour ($39.99) or Maxfli Tour (around $30/dozen in 48-packs). Summer turf makes lost balls less frequent right when urethane spin saves the most strokes."
+      ],
+      "bullets": [
+        "Spring and fall: $25 2-piece ionomer for plugged lies and soft greens.",
+        "Summer: $30–$40 cast urethane for firm approaches and tight pins."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do tour golf balls spin more on soft greens?",
+      "answer": "They spin just as fast off the clubface, but you rarely gain scoring value on soft turf. Soft greens absorb energy via pitch marks, stopping even 2-piece ionomer balls quickly—whereas high-spin urethane shots can zip backward off wet greens into worse positions."
+    },
+    {
+      "question": "What is the best budget golf ball for firm greens?",
+      "answer": "Under $40 per dozen, the Srixon Q-Star Tour ($39.99) and Maxfli Tour (around $30/dozen in 48-ball packs) feature genuine cast thermoset urethane covers. Both generate 8,500+ RPM on 50-yard wedges to hold baked summer greens without paying $55."
+    },
+    {
+      "question": "Does ball compression help stop shots on firm greens?",
+      "answer": "Only indirectly. Cover material controls wedge friction, while compression primarily tunes feel and driver speed. Still, softer 40–65 compression cores launch slightly higher for moderate swingers, creating a steeper descent angle alongside urethane check."
+    },
+    {
+      "question": "Should high handicappers switch to urethane on firm courses?",
+      "answer": "Only if tee shots stay mostly in play. If you lose four balls per round, spending $40–$55 per dozen drains your wallet without fixing driver misses. Play a $25 ball off the tee and land chips shorter to account for firm rollout."
+    }
+  ],
+  "amazonProductFocus": "Srixon Q-Star Tour",
+  "relatedSlugs": [
+    "how-golf-ball-cores-work",
+    "womens-vs-mens-golf-balls-difference",
+    "how-altitude-and-humidity-affect-distance",
+    "golf-ball-compression-chart-by-swing-speed"
+  ]
+}

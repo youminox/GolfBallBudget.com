@@ -1,0 +1,140 @@
+{
+  "id": 218,
+  "type": "informational",
+  "cluster": "golf-ball-physics-and-fitting",
+  "slug": "british-162-vs-american-168-golf-ball",
+  "primaryKeyword": "small vs large golf ball rules",
+  "secondaryKeywords": [
+    "small vs large golf ball rules",
+    "Titleist Pro V1",
+    "Titleist Velocity",
+    "US golf ball guide"
+  ],
+  "title": "Why Are Golf Balls 1.68 Inches? (History & Aerodynamics)",
+  "metaDescription": "The quick story behind the old 1.62-inch 'small' British ball vs. the unified 1.68-inch USGA standard—and why larger balls sit higher in rough.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1163,
+  "readTimeMinutes": 5,
+  "directAnswer": "For nearly 60 years, golf split between the 1.62-inch British ball and the USGA's 1.68-inch American ball introduced in 1931. Although the smaller 1.62-inch sphere cut wind better due to higher sectional density, the 1.68-inch standard sat higher in rough and stayed fairer off wedges. The R&A banned the 1.62-inch ball worldwide in 1990.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist Pro V1",
+    "Titleist Velocity"
+  ],
+  "comparisonTable": {
+    "caption": "Historical 1.62-Inch British Spec vs. Modern 1.68-Inch USGA/R&A Rules",
+    "headers": [
+      "Specification",
+      "Old British Ball (Pre-1990)",
+      "Modern Tour Ball (Titleist Pro V1)",
+      "Modern Distance Ball (Titleist Velocity)"
+    ],
+    "rows": [
+      [
+        "Minimum Diameter",
+        "1.620 inches (41.15 mm)",
+        "1.680 inches (42.67 mm)",
+        "1.680 inches (42.67 mm)"
+      ],
+      [
+        "Maximum Weight",
+        "1.620 ounces (45.93 g)",
+        "1.620 ounces (45.93 g)",
+        "1.620 ounces (45.93 g)"
+      ],
+      [
+        "Aerodynamic Drag",
+        "Lower cross-sectional drag",
+        "Higher drag, stabilized by 388 dimples",
+        "High-launch 350-dimple pattern"
+      ],
+      [
+        "Lie in Fairway & Rough",
+        "Sank deeper into grass",
+        "Sits higher for cleaner wedge contact",
+        "Sits higher for easier launch"
+      ],
+      [
+        "USGA / R&A Status",
+        "Non-conforming (banned 1990)",
+        "Conforming",
+        "Conforming"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "sixty-year-split-162-vs-168",
+      "heading": "How Golf Wound Up With Two Official Ball Sizes",
+      "paragraphs": [
+        "In 1921, the R&A and USGA agreed on a unified standard limiting golf balls to 1.620 inches in minimum diameter and 1.620 ounces in maximum weight. Within a decade, American golf courses were drying out, driving distances climbed, and USGA officials worried classic layouts were becoming obsolete. In 1931, the USGA mandated a larger 1.680-inch ball (initially paired with a lighter weight that quickly reverted to 1.620 ounces) to increase air drag and keep drives shorter.",
+        "The R&A declined to follow, creating a famous six-decade split across the Atlantic. British and European amateurs—along with Open Championship competitors—continued teeing up the smaller 1.62-inch ball, famously nicknamed the 'small ball,' while PGA Tour pros and U.S. club golfers played the 1.68-inch 'American' ball. The R&A finally required the 1.68-inch ball for The Open Championship in 1974 before retiring the 1.62-inch spec from the Rules of Golf entirely on January 1, 1990."
+      ],
+      "bullets": [
+        "USGA adopted the 1.680-inch minimum diameter in 1931 to curb distance on firm American fairways.",
+        "R&A mandated the 1.680-inch ball for The Open Championship in 1974 after years of debate among top pros.",
+        "January 1, 1990 marked the final global unification at 1.680 inches and 1.620 ounces."
+      ]
+    },
+    {
+      "id": "aerodynamics-of-the-smaller-sphere",
+      "heading": "Why the 1.62-Inch Ball Cut Through Coastal Wind",
+      "paragraphs": [
+        "Even though both balls weighed the exact same 1.620 ounces, shrinking the diameter by 0.060 inches reduced the 1.62-inch ball's frontal cross-sectional area by roughly 7 percent. Packing identical mass into a smaller volume gave the British ball noticeably higher sectional density—the same ballistic principle that helps a sleeker rifle bullet resist wind drift.",
+        "On blustery links courses at St Andrews or Carnoustie, that extra density was huge. The 1.62-inch ball bored through heavy crosswinds with less lateral drift and rolled farther down firm fairways. Conversely, the 1.68-inch ball caught more breeze at apex, forcing players like Jack Nicklaus and Tom Watson to shape lower punch shots during Open Championships once the larger ball became mandatory."
+      ]
+    },
+    {
+      "id": "why-larger-balls-sit-higher-in-rough",
+      "heading": "Why 1.68 Inches Actually Helps Amateur Contact in Rough",
+      "paragraphs": [
+        "If the 1.62-inch ball flew farther into headwinds, why did touring pros like Jack Nicklaus and Gary Player push so hard to make 1.68 inches the sole global standard? The answer sits on the turf, not in the air. Because a 1.68-inch sphere has a larger radius, its equator rests 0.030 inches higher off the ground than the old small ball.",
+        "In tight fairway lies and thick primary rough, that extra height makes clean clubface contact far easier. A 1.62-inch ball nestled down among thick blades of fescue or Bermuda grass, inviting clubheads to trap grass between the grooves and the cover. With the 1.68-inch standard used by modern models from the Titleist Pro V1 to the Titleist Velocity, more of the ball's lower hemisphere stays exposed, giving weekend golfers cleaner iron strikes and more reliable spin out of light rough."
+      ],
+      "proTip": "While every modern conforming ball must measure at least 1.680 inches, manufacturers still tune trajectory aggressively through dimple geometry. Moving from a mid-flight Titleist Pro V1 (388 dimples) to a higher-launching Titleist Velocity (350 dimples) changes wind performance far more than any 0.002-inch manufacturing variance."
+    },
+    {
+      "id": "modern-usga-and-ra-equipment-limits",
+      "heading": "Modern USGA Rules and Oversized Novelty Exceptions",
+      "paragraphs": [
+        "Notice the phrasing inside Equipment Rules Appendix III: 1.680 inches is a strict minimum diameter, not a ceiling. Nothing stops a manufacturer from molding a 1.70-inch or 1.72-inch legal golf ball as long as weight stays at or below 1.620 ounces and initial velocity stays within the 250-foot-per-second USGA limit (255 fps including test tolerance) and 317-yard overall distance cap.",
+        "During the 1990s and 2000s, brands briefly experimented with oversized 1.72-inch balls—most famously Top-Flite's Magna—to help high handicappers sweep drivers cleanly off the tee. Those oversized designs sat high on tight turf, yet higher aerodynamic drag cost 6 to 10 yards into any headwind, so the entire industry converged right back onto the 1.680-to-1.685-inch sweet spot."
+      ],
+      "subheading": "Beware Non-Conforming 'Small' Practice Balls",
+      "subParagraphs": [
+        "Vintage 1.62-inch collector balls still surface in estate sales and garage buckets, and a handful of novelty 'anti-slice' or small-diameter balls remain sold online as gag gifts. Teeing one up in a club tournament or handicap-posted round violates USGA Rule 4.2a and results in immediate disqualification, so always verify a conforming stamp before putting found oddities in play."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you still play a 1.62-inch golf ball under USGA rules?",
+      "answer": "No. The USGA retired the 1.62-inch ball in 1931, and the R&A abolished it globally on January 1, 1990. Playing any ball narrower than 1.680 inches in a regulated round or for handicap posting violates Rule 4.2a and carries a penalty of disqualification in competition."
+    },
+    {
+      "question": "Did the smaller 1.62-inch British ball really go farther?",
+      "answer": "Into headwinds and crosswinds, yes. Because it squeezed the same 1.620-ounce weight into a smaller cross-section, it suffered roughly 7% less aerodynamic drag than a 1.68-inch ball. However, modern multilayer cores and 350-to-388 dimple patterns on balls like the Titleist Velocity easily outdrive vintage small balls."
+    },
+    {
+      "question": "Are all modern golf balls the exact same size?",
+      "answer": "Almost. Every conforming ball—whether a $55 Titleist Pro V1 or a $23 distance model—must measure at least 1.680 inches in diameter. Most manufacturers build within a tight 1.680-to-1.685-inch window because going noticeably larger increases wind drag without adding carry distance."
+    },
+    {
+      "question": "Why did larger 1.72-inch 'Magna' balls disappear from stores?",
+      "answer": "Oversized balls sat slightly higher in fairway grass, which helped beginners avoid thin shots, but the wider profile created extra air resistance that slowed drives down into the wind. Modern 460cc drivers and tall tees solved the same launch problem without sacrificing aerodynamics."
+    }
+  ],
+  "amazonProductFocus": "Titleist Pro V1",
+  "relatedSlugs": [
+    "wedge-groove-wear-and-golf-ball-spin",
+    "do-dirty-grooves-reduce-golf-ball-spin",
+    "are-glow-golf-balls-bad-for-drivers",
+    "2-piece-vs-3-piece-vs-4-piece-golf-balls"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": 180,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "carry-distance-vs-total-distance-hazards",
+  "primaryKeyword": "carry vs total distance water hazards",
+  "secondaryKeywords": [
+    "carry vs total distance water hazards",
+    "Callaway 300 Pro Slope",
+    "Garmin Approach S12",
+    "US golf ball guide"
+  ],
+  "title": "Carry vs. Total Yardage Over Forced Water Carries",
+  "metaDescription": "Always plan water clears with your average 70% carry distance—not your best downhill roll—to stop donating $4 balls to pond hazards.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1129,
+  "readTimeMinutes": 5,
+  "directAnswer": "To stop losing $4 golf balls in ponds and creeks, measure the far edge of the water hazard—never the flagstick—and choose a club whose repeatable 70% carry yardage clears that bank by 10 yards. Total distance includes dry-fairway rollout that vanishes over water, where any strike short of airborne carry results in an instant penalty.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Callaway 300 Pro Slope",
+    "Garmin Approach S12"
+  ],
+  "comparisonTable": {
+    "caption": "Best Total Yardage vs. Realistic Water-Clear Carry (90 mph Driver Swing)",
+    "headers": [
+      "Club",
+      "Best Fairway Total",
+      "Solid Flush Carry",
+      "70% Average Carry",
+      "Safe Water-Clear Target"
+    ],
+    "rows": [
+      [
+        "Driver (10.5°)",
+        "245 yds",
+        "215 yds",
+        "196 yds",
+        "185 yds max carry"
+      ],
+      [
+        "3-Wood (15°)",
+        "222 yds",
+        "198 yds",
+        "182 yds",
+        "172 yds max carry"
+      ],
+      [
+        "4-Hybrid (22°)",
+        "195 yds",
+        "180 yds",
+        "168 yds",
+        "158 yds max carry"
+      ],
+      [
+        "7-Iron (32°)",
+        "160 yds",
+        "150 yds",
+        "141 yds",
+        "132 yds max carry"
+      ],
+      [
+        "9-Iron (42°)",
+        "134 yds",
+        "128 yds",
+        "121 yds",
+        "112 yds max carry"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-total-yardage-traps-golfers",
+      "heading": "Why Your '245-Yard Driver' Drops Into a 200-Yard Pond",
+      "paragraphs": [
+        "Ask an average 15-handicapper how far they hit their driver or 7-iron, and almost everyone quotes their Sunday career shot—the one that caught a firm downhill fairway in August and bounced 30 extra yards. On dry turf, a 90 mph driver swing carrying 212 yards easily rolls out to 240 or 245 yards total. Over a forced water hazard, however, every single yard of roll equals zero.",
+        "To stay dry, your golf ball has to cross the bank entirely in the air, and most amateur swings produce two different carry distances: a center-face flush carry and a realistic 70% stock carry that accounts for slight heel or thin contact. When a par-4 tee shot needs 200 yards of air to clear a creek, swinging with a 196-yard stock carry leaves zero margin. Even a tiny 5-mph breeze or slightly heavy strike drops your ball six feet short of the bulkhead—turning one swing into a two-stroke swing and a lost ball."
+      ],
+      "bullets": [
+        "Thin or low-face driver contact cuts launch by 3° and drops carry distance by 18 to 26 yards immediately.",
+        "Cold 50°F air reduces air carry by roughly 2 yards per 10°F temperature drop compared to 80°F summer rounds.",
+        "Shooting only the front edge of the green misses the true hazard bank when a false front or steep bank guards the water."
+      ]
+    },
+    {
+      "id": "how-to-measure-true-carry-bank",
+      "heading": "Measure the Bank and Front Fringe, Never Just the Flag",
+      "paragraphs": [
+        "Smart hazard management starts with knowing two exact numbers before pulling a headcover: the laser-measured carry to clear the far edge of the water and the safe carry to the center of the landing area. Using a laser with elevation compensation like the Callaway 300 Pro Slope lets you zap the top of the far bulkhead directly, instantly factoring uphill or downhill slope into the true carry demand.",
+        "A wrist-worn GPS watch such as the Garmin Approach S12 pairs well with that routine on blind doglegs or tee boxes by displaying front-of-green, center-of-green, and layup-to-hazard distances at a glance. Once you know the bank sits at 142 yards, compare it against your 70% average carry—not your maximum flush iron. Taking one extra club and swinging at 85% effort raises center-face contact rates dramatically and guarantees your miss still lands dry on the putting surface."
+      ],
+      "proTip": "Always check the far bank's elevation relative to your tee or fairway lie; a 25-foot uphill forced carry effectively adds 8 to 10 yards of required air distance on an iron."
+    },
+    {
+      "id": "headwinds-and-ball-construction",
+      "heading": "How Ball Spin and Wind Shrink Carry Margins Over Water",
+      "paragraphs": [
+        "Your golf ball's aerodynamics quietly shift carry margins whenever wind kicks up across a pond. High-spin, multi-layer urethane tour balls like a Titleist Pro V1x or TaylorMade TP5 climb higher and spin faster off irons, which makes them balloon sharply into a 15-mph headwind—often stealing 12 to 18 yards of airborne carry on a mid-iron compared to calm conditions.",
+        "By contrast, lower-spin two-piece ionomer balls such as the Titleist Velocity, Callaway Supersoft, or Srixon Soft Feel shed excess backspin and hold a flatter, more predictable carry corridor into wind. Even better, keeping a sleeve of $1.75 ionomer balls in your pocket for tight island-green par 3s or narrow water-lined tee shots protects both your scorecard and your wallet when conditions get gusty."
+      ],
+      "subheading": "When Laying Up Beats Hero Carry Math",
+      "subParagraphs": [
+        "If your 70% carry with a 3-wood or hybrid barely clears a 195-yard water carry on a par 5, laying up with a 7-iron to 95 yards changes the math entirely. A full wedge over the same hazard gives you an 85%-plus green hit rate compared to a 40% survival rate with a fairway metal off tight turf."
+      ]
+    },
+    {
+      "id": "build-your-personal-carry-card",
+      "heading": "Build a Realistic Yardage Card in One Range Session",
+      "paragraphs": [
+        "Guessing carry yardages from course sprinkler heads is the fastest way to donate fresh sleeves to ponds. Spend 20 minutes on a launch monitor—or pace out landing craters on a grass driving range with a rangefinder—and hit ten balls each with your wedge, 8-iron, 6-iron, hybrid, and driver. Throw out your two best bombs and your two worst tops, then average the middle six carry numbers.",
+        "Write those realistic carry figures on a small card clipped inside your bag alongside your total distances. The first time you stare down a 152-yard water carry and pull a smooth 6-iron instead of forcing a 7-iron, you will watch your ball land comfortably in the middle of the green—and keep the same $4 urethane ball in play all afternoon."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much carry distance do you lose into a 15-mph headwind?",
+      "answer": "Plan on losing roughly 1% of carry distance per mph of direct headwind—about 12% to 15% overall. A 150-yard 7-iron carry into a 15-mph breeze plays closer to 170–172 yards, meaning you need two extra clubs to safely clear front water hazards."
+    },
+    {
+      "question": "Should I use slope mode on my rangefinder for casual rounds over water?",
+      "answer": "Yes. Unless you are posting an official tournament round where USGA Rule 4.3a requires disabling slope, leaving slope active during casual rounds teaches you how uphill greens and downhill tee shots dramatically change real carry requirements over hazards."
+    },
+    {
+      "question": "Why does my ball carry shorter out of light rough over water?",
+      "answer": "Grass blades trapped between the clubface and ball reduce spin, which sounds like it should fly farther—but heavy rough also slows clubhead speed by 5% to 8% and forces steeper mishits. On high-lofted irons or fairway woods, expect 8 to 15 yards less carry from thick rough."
+    },
+    {
+      "question": "Is a softer or firmer golf ball safer over forced carries?",
+      "answer": "Pick whichever matches your swing speed for peak carry consistency. Slow-to-mid swings (under 90 mph) carry soft 50–70 compression balls farther and higher with less effort, while faster 100+ mph swingers get steadier, wind-resistant carry from firmer 85–102 compression balls."
+    }
+  ],
+  "amazonProductFocus": "Rangefinders And GPS",
+  "relatedSlugs": [
+    "how-uv-flashlight-finds-golf-balls",
+    "how-mud-affects-golf-ball-flight",
+    "why-wet-grass-reduces-golf-ball-spin",
+    "how-to-stop-losing-golf-balls"
+  ]
+}

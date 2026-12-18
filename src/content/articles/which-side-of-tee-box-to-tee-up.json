@@ -1,0 +1,138 @@
+{
+  "id": 188,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "which-side-of-tee-box-to-tee-up",
+  "primaryKeyword": "which side of tee box to tee up",
+  "secondaryKeywords": [
+    "which side of tee box to tee up",
+    "Martini Step-Up Golf Tees",
+    "Pride PTS Evolution Tees",
+    "US golf ball guide"
+  ],
+  "title": "Tee Box Strategy: Tee Up on the Trouble Side",
+  "metaDescription": "Simple geometry opens the widest landing angle away from water or OB on the right or left—immediately cutting lost-ball rates with zero swing change.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1219,
+  "readTimeMinutes": 6,
+  "directAnswer": "Always tee up on the same side as the hazard or out-of-bounds line. If water or OB borders the right side, peg your ball near the right tee marker and aim down the left-center fairway; that diagonal angle shoots your shot cone away from danger, cutting lost-ball penalties immediately without changing your swing.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Martini Step-Up Golf Tees",
+    "Pride PTS Evolution Tees"
+  ],
+  "comparisonTable": {
+    "caption": "Tee Marker Placement Matrix by Hazard Location and Stock Shot Shape",
+    "headers": [
+      "Primary Hazard / OB Side",
+      "Optimal Tee Marker Side",
+      "Target Aim Line",
+      "Geometry Advantage at 260 Yards"
+    ],
+    "rows": [
+      [
+        "Water or OB Right",
+        "Right Tee Marker (inside 2 club-lengths)",
+        "Left-center fairway edge",
+        "Angles miss cone ~5–7 yards away from right edge"
+      ],
+      [
+        "Water or OB Left",
+        "Left Tee Marker (inside 2 club-lengths)",
+        "Right-center fairway edge",
+        "Angles miss cone ~5–7 yards away from left edge"
+      ],
+      [
+        "No Major Trouble (Slicer)",
+        "Right Tee Marker",
+        "Left-third of fairway",
+        "Maximizes left-to-right room for fade/slice curve"
+      ],
+      [
+        "No Major Trouble (Hooker)",
+        "Left Tee Marker",
+        "Right-third of fairway",
+        "Maximizes right-to-left room for draw/hook curve"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-teeing-on-trouble-side-works",
+      "heading": "The Geometry Behind Teeing Up on the Trouble Side",
+      "paragraphs": [
+        "Most amateur golfers do the exact opposite of what geometry rewards: when they see a pond or white OB stakes lining the right side of a fairway, they instinctively walk to the far-left tee marker to put more grass between themselves and the water. Unfortunately, teeing up on the left marker forces your target line to point diagonally toward the right side of the fairway.",
+        "If you instead peg your ball beside the right tee marker and aim toward the left-center of the fairway, your ball launches diagonally away from the hazard from yard zero. Across a standard 14-yard-wide tee box aiming at a fairway 260 yards out, shifting from the left marker to the right marker tilts your starting angle enough to move a straight push roughly 5 to 7 yards closer to safety rather than closer to the stakes. Jack Nicklaus famously built his career on this principle, eliminating half the golf course before taking the club back."
+      ],
+      "bullets": [
+        "USGA Rule 6.2b allows you to tee up anywhere between the markers and up to two club-lengths behind them—your feet may even stand outside the markers.",
+        "Moving from the safe side to the trouble side gives your directional miss cone a wider effective landing target without demanding a single swing adjustment.",
+        "Shot-tracking databases like DECADE and Arccos show golfers lose 0.4 to 0.8 fewer penalty strokes per round simply by aligning away from penalty areas."
+      ],
+      "proTip": "When water guards the right side and trees crowd the left, walk to the right marker first, pick an intermediate spot three feet ahead of your ball aimed at the left-center fairway, and never look at the water again."
+    },
+    {
+      "id": "pairing-tee-position-with-shot-shape",
+      "heading": "Matching Tee Marker Side to Your Natural Shot Shape",
+      "paragraphs": [
+        "What if there is no water or OB, or hazards line both sides equally? Then let your stock curve dictate which marker you choose. A golfer who plays a reliable fade or misses right with a slice should tee up on the right side of the box and aim down the left third of the fairway. That setup lets the ball start over safe grass and work back toward the center rather than starting down the middle and drifting into right rough.",
+        "Conversely, a player who draws or hooks the ball gets maximum margin for error by teeing up near the left marker and aiming down the right edge. When your shot pattern matches your trouble-side geometry—such as a drawer facing water on the left—both rules agree completely: tee left, aim right-center, and swing freely."
+      ],
+      "subheading": "What If Your Curve Points Toward the Hazard?",
+      "subParagraphs": [
+        "The toughest hole for a slicer is OB right, and the toughest hole for a hooker is water left. Even here, teeing on the trouble side still wins: if a slicer tees up on the left marker and aims left to guard against a slice, any straight pull dives directly into the left trees while a normal slice still crosses toward the right hazard. Teeing on the right marker keeps your start line pointing safely left, giving your fade the full width of the fairway before it approaches the right boundary."
+      ]
+    },
+    {
+      "id": "reading-slope-and-divots-on-the-box",
+      "heading": "Checking Uneven Lies, Divots, and Footing",
+      "paragraphs": [
+        "Geometry works best when paired with clean footing. Municipal and high-traffic daily-fee tee boxes frequently slope slightly toward one side or collect chewed-up turf around the center. Before placing your tee right beside the trouble-side marker, check the two-club-length depth behind the line for a level stance and unblemished turf.",
+        "Standing on a sidehill slope where the ball sits above your feet promotes a right-to-left draw or hook, while the ball sitting below your feet encourages a left-to-right fade or slice. If the trouble-side marker sits on a severe sidehill tilt that exaggerates your bad miss—for example, ball below your feet when OB is right—drop back one to two club-lengths behind the marker to find a flat patch rather than sacrificing balance."
+      ],
+      "bullets": [
+        "Always check turf firmness under both heels; a soft spike slip costs 4–6 mph of clubhead speed and opens the face.",
+        "Never place your ball in a fresh divot just to stay close to the marker—use the full two-club-length depth behind the tee line."
+      ]
+    },
+    {
+      "id": "consistent-tee-height-reduces-misses",
+      "heading": "Locking In Tee Height to Reduce Big Curve Misses",
+      "paragraphs": [
+        "Tee-box alignment cuts lateral angle errors, while consistent tee height protects your vertical strike point—which directly controls gear-effect spin. Hitting a driver low on the heel with a low tee spikes backspin and slice curvature; teeing too high produces sky marks or wild high-toe hooks.",
+        "Using calibrated tees eliminates guesswork on pressure holes. Pride PTS Evolution Tees feature crisp color-coded depth stripes on durable 2-3/4 inch and 3-1/4 inch polymer shafts so half the ball always sits above your driver crown. For golfers who prefer zero depth guessing in cold or windy conditions, Martini Step-Up Golf Tees use a built-in polymer collar at 3-1/4 inches to lock in identical launch height every time you walk to the trouble-side marker."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "If OB is on the right, should I really tee up on the right side?",
+      "answer": "Yes. Teeing up near the right marker and aiming down the left-center fairway angles your entire dispersion cone away from the OB line. Teeing on the left marker points your line diagonally toward the right side, bringing OB closer into play on pushes."
+    },
+    {
+      "question": "How far behind the tee markers am I allowed to tee up?",
+      "answer": "Under USGA Rule 6.2b, the teeing area is a rectangle two club-lengths deep measured back from the front edges of the two tee markers. Your ball must be inside that rectangle, though your feet may stand outside it."
+    },
+    {
+      "question": "Does tee-box side matter with irons on par 3s?",
+      "answer": "Yes, though the angle difference is slightly subtler than with a driver. On a 175-yard par 3 guarded by a right-side bunker or pond, teeing near the right marker still opens a cleaner angle into the fat left half of the green."
+    },
+    {
+      "question": "Should you change tee height when playing into a headwind?",
+      "answer": "Dropping your tee height roughly a quarter-inch—such as switching from a 3-1/4 inch Pride PTS Evolution Tee to a lower stripe—helps catch the ball slightly lower on the face for a flatter, lower-launching flight in heavy wind."
+    }
+  ],
+  "amazonProductFocus": "step-up and striped golf tees",
+  "relatedSlugs": [
+    "how-uv-flashlight-finds-golf-balls",
+    "how-mud-affects-golf-ball-flight",
+    "why-wet-grass-reduces-golf-ball-spin",
+    "epsom-salt-golf-ball-balance-test"
+  ]
+}

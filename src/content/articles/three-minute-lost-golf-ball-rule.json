@@ -1,0 +1,151 @@
+{
+  "id": 164,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "three-minute-lost-golf-ball-rule",
+  "primaryKeyword": "3 minute lost golf ball rule",
+  "secondaryKeywords": [
+    "3 minute lost golf ball rule",
+    "Srixon Soft Feel Brite",
+    "Volvik Vivid",
+    "US golf ball guide"
+  ],
+  "title": "The 3-Minute Lost Ball Rule (Rule 18.2) & Tracking",
+  "metaDescription": "Use fixed horizon landmarks, watch the final bounce, and grid-search efficiently inside 180 seconds so you recover more playable tee shots.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1088,
+  "readTimeMinutes": 5,
+  "directAnswer": "Under USGA Rule 18.2a(1), a golf ball is lost if not found within 3 minutes after you or your caddie reach the search area and begin looking. You cannot pause the timer to grab clubs or wave groups through. Pairing horizon-landmark tracking with high-visibility matte models like Srixon Soft Feel Brite or Volvik Vivid saves wasted penalty strokes.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Srixon Soft Feel Brite",
+    "Volvik Vivid"
+  ],
+  "comparisonTable": {
+    "caption": "High-Visibility Ball Options & Tracking Performance Under USGA Rule 18.2",
+    "headers": [
+      "Model & Finish",
+      "Construction",
+      "Best Lighting / Rough",
+      "Worst Condition",
+      "Street Price"
+    ],
+    "rows": [
+      [
+        "Srixon Soft Feel Brite (Matte Green/Orange)",
+        "2-Piece / 60 Comp.",
+        "Overcast skies & deep fescue",
+        "Bright sun glare on dry yellow straw",
+        "$22.99 / doz"
+      ],
+      [
+        "Volvik Vivid (Matte Red / Lime)",
+        "3-Piece / 75 Comp.",
+        "Midday sun (Lime / Pink)",
+        "Dusk shadows & green grass (Matte Red)",
+        "$32.99 / doz"
+      ],
+      [
+        "Callaway Supersoft (Optic Yellow / Red)",
+        "2-Piece / 38 Comp.",
+        "Mixed cloud cover & light rough",
+        "Autumn oak and maple leaves (Orange/Red)",
+        "$24.99 / doz"
+      ],
+      [
+        "Standard Gloss White (Any Tour Model)",
+        "3- or 4-Piece",
+        "Dusk, deep shade & thick ryegrass",
+        "Overcast white sky & dandelion patches",
+        "$24–$55 / doz"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "how-rule-18-2-clock-works",
+      "heading": "How the 180-Second Clock Works Under USGA Rule 18.2",
+      "paragraphs": [
+        "When the USGA and R&A cut the lost-ball search limit from five minutes to three minutes in 2019, pace of play improved—yet many golfers still misunderstand when the timer starts. Under Rule 18.2a(1), the three-minute clock begins the exact moment you, your partner, or your caddie reach the area where the ball is likely resting and start searching. Walking down from the tee does not count against your 180 seconds.",
+        "Once looking begins, the clock runs nonstop. Waving a faster group through or walking back for a wedge does not pause the timer. However, if you spot a ball within three minutes, Rule 18.2 allows reasonable extra seconds to identify your Sharpie markings. Anytime a tee shot heads near thick woods, announce and hit a provisional ball under Rule 18.3 before leaving the tee box."
+      ],
+      "bullets": [
+        "Rule 18.2a(1): 3 minutes starts when the player or caddie reaches the search area.",
+        "Rule 18.3: Announce a provisional ball clearly before hitting; it is voided if the original turns up in bounds inside 3 minutes.",
+        "Rule 7.4: Accidentally moving your ball while searching in tall grass carries zero penalty—just replace it."
+      ],
+      "proTip": "Start your watch stopwatch the second your boots hit the rough; tracking elapsed seconds stops you from drifting 40 yards past the prime landing spot."
+    },
+    {
+      "id": "horizon-landmarking-technique",
+      "heading": "Fixed Horizon Landmarking: Never Trust Fairway Memory",
+      "paragraphs": [
+        "Most lost balls happen because players look away in frustration after a poor swing, or pick a generic tuft of grass as a mental marker from 220 yards back. Once you walk down undulating fairways, depth perception collapses—almost every amateur searches 20 to 35 yards short of where a tee shot actually rolled out.",
+        "Instead, lock onto the flight until the final bounce, then freeze and choose an unmistakable horizon landmark directly behind the line—a tall dead pine, a chimney, or a bunker edge. Pair that distant anchor with a foreground checkpoint like a 150-yard stake so you walk straight down the target ray."
+      ],
+      "bullets": [
+        "Watch the final bounce—firm summer turf kicks drives 15–25 yards deeper than peak height suggests.",
+        "Ask playing partners to watch blind corners; two pairs of eyes cut search times in half."
+      ]
+    },
+    {
+      "id": "three-minute-grid-search",
+      "heading": "Running an Efficient Grid Search Inside 180 Seconds",
+      "paragraphs": [
+        "Random wandering wastes precious seconds by repeatedly scanning the same turf while missing thick clumps just six feet away. Split your landing box into tight five-foot lanes perpendicular to the fairway, walking slowly and looking straight downward just three feet ahead of your shoes.",
+        "In 4-inch bluegrass or Bermuda rough, side-angle glances hide balls completely; peering straight down through vertical grass blades reveals bright dimples immediately. With a cart partner, have one player check the short carry zone while the other sweeps 25 yards deeper for roll-out."
+      ],
+      "bullets": [
+        "Look straight down into vertical rough blades rather than scanning horizontally.",
+        "Check behind tree trunks and low drainage troughs where kicked shots funnel."
+      ],
+      "subheading": "When to Stop Looking and Play Your Provisional",
+      "subParagraphs": [
+        "If two players grid the primary 25-yard zone cleanly and hit 2:45 empty-handed, call the search at 3:00. Under Rule 18.2b, finding your original at 3:10 makes it legally lost—putting your provisional in play protects both your score and group pace."
+      ]
+    },
+    {
+      "id": "ball-color-visibility-science",
+      "heading": "Choosing High-Visibility Colors That Pop in Rough",
+      "paragraphs": [
+        "Ball finish and color strongly influence search speed, though no single hue wins every season. Matte covers eliminate harsh sun glare, helping models like the $22.99 Srixon Soft Feel Brite and $32.99 Volvik Vivid jump out against dark soil or overcast winter grass.",
+        "Still, color contrast changes with lighting. Red-green color deficiency affects roughly 8% of male golfers, causing matte red balls to disappear into lush green rough or evening shadows. Matte orange and red also vanish inside autumn leaves. Optic yellow and matte neon green maintain the highest daylight contrast across tall grass, whereas classic gloss white remains easiest to spot during twilight."
+      ],
+      "bullets": [
+        "Optic yellow and matte lime green (Srixon Soft Feel Brite, Volvik Vivid Lime) offer top daylight contrast.",
+        "Skip matte red or orange during fall leaf season and late-evening rounds."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "When does the 3-minute timer officially start for a lost golf ball?",
+      "answer": "Under USGA Rule 18.2a(1), the three-minute clock starts as soon as you, your partner, or your caddie reach the area where the ball likely lies and begin looking. Walking down the fairway from the tee box does not count toward the 180 seconds."
+    },
+    {
+      "question": "What if I find my ball at 3 minutes and 10 seconds?",
+      "answer": "Once three full minutes pass without spotting the ball, it is officially lost under Rule 18.2a(1) even if someone finds it ten seconds later. You must continue with your provisional ball or take stroke-and-distance relief under a one-stroke penalty."
+    },
+    {
+      "question": "Can I pause my 3-minute search clock to let a group play through?",
+      "answer": "No. The Rules of Golf never pause the three-minute timer once searching begins. Stepping aside to wave a faster group through still burns your 180 seconds, which is why hitting a provisional ball before leaving the tee is always smart."
+    },
+    {
+      "question": "What golf ball color is easiest to find in deep rough?",
+      "answer": "Optic yellow and matte neon green—such as Srixon Soft Feel Brite Green or Volvik Vivid Lime—provide the highest daytime contrast against grass and straw. Traditional gloss white performs best at dusk, while matte red blends into shadows and fall leaves."
+    }
+  ],
+  "amazonProductFocus": "Srixon Soft Feel Brite",
+  "relatedSlugs": [
+    "how-uv-flashlight-finds-golf-balls",
+    "how-mud-affects-golf-ball-flight",
+    "why-wet-grass-reduces-golf-ball-spin",
+    "red-vs-yellow-stakes-golf-rules"
+  ]
+}

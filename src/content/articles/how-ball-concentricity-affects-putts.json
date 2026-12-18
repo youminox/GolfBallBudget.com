@@ -1,0 +1,151 @@
+{
+  "id": 210,
+  "type": "informational",
+  "cluster": "golf-ball-physics-and-fitting",
+  "slug": "how-ball-concentricity-affects-putts",
+  "primaryKeyword": "golf ball concentricity putting",
+  "secondaryKeywords": [
+    "golf ball concentricity putting",
+    "Titleist Pro V1",
+    "Wilson Triad",
+    "US golf ball guide"
+  ],
+  "title": "Golf Ball Concentricity: Off-Center Cores Explained",
+  "metaDescription": "Why microscopic thickness imbalances tilt putt roll offline by 1–3 inches over 10 feet—and which brands lead X-ray quality control.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1209,
+  "readTimeMinutes": 5,
+  "directAnswer": "Off-center cores shift a golf ball's center of gravity laterally, creating torque during roll that can push a dead-center 10-foot putt 1 to 3 inches offline—enough to miss the cup completely. Top-tier balls like Titleist Pro V1 (verified by dual-axis X-ray inspection) and Wilson Triad (engineered for balanced mantle-to-core mass) minimize these hidden density flaws.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist Pro V1",
+    "Wilson Triad"
+  ],
+  "comparisonTable": {
+    "caption": "Manufacturing Quality Control & Putting Roll Balance by Ball Tier",
+    "headers": [
+      "Model / Tier",
+      "Construction",
+      "Concentricity Control",
+      "Typical CG Offset Risk",
+      "10-Ft Putt Roll Stability"
+    ],
+    "rows": [
+      [
+        "Titleist Pro V1",
+        "3-Piece Cast Urethane",
+        "Dual-Axis X-Ray + Vision Check",
+        "Ultra-Low (< 0.1 mm)",
+        "Tour Benchmark (True roll)"
+      ],
+      [
+        "Wilson Triad",
+        "3-Piece Tri-Balanced Urethane",
+        "Equal-Density Layer Architecture",
+        "Very Low (~0.1–0.15 mm)",
+        "High-MOI Straight Roll"
+      ],
+      [
+        "Mid-Tier DTC Urethane ($30–$38)",
+        "3-Piece Cast Urethane",
+        "Weight / Single-X-Ray Sampling",
+        "Low-Moderate (0.15–0.3 mm)",
+        "Consistent on most sleeves"
+      ],
+      [
+        "Budget 2-Piece Ionomer ($15–$22)",
+        "2-Piece Injection Molded",
+        "Standard Weight & Size Sorting",
+        "Moderate (0.2–0.5 mm)",
+        "Occasional 1–2 in drift"
+      ],
+      [
+        "Unbranded / Discount Bulk Balls",
+        "2-Piece Low-Spec Surlyn",
+        "Minimal Post-Mold QC",
+        "High (0.4–0.8+ mm)",
+        "Noticeable wobble & pull"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-golf-ball-concentricity-actually-means",
+      "heading": "What Golf Ball Concentricity Means Inside the Cover",
+      "paragraphs": [
+        "Every golf ball appears perfectly round on the outside because final buffing and clear-coat painting trim the outer shell to USGA tolerances (minimum 1.680 inches diameter, maximum 1.620 ounces weight). Inside, however, a multi-layer ball consists of a polybutadiene core, one or two mantle layers, and an outer cover roughly 0.025 to 0.055 inches thick. True concentricity means the geometric center of the outer sphere aligns identically with the center of each internal layer.",
+        "When an internal core shifts even 0.3 millimeters off-center during injection molding—often because hot molten ionomer pushes the soft rubber core slightly toward one side of the cavity—one hemisphere of the ball ends up with a thicker cover wall and a different local density. Visually, you cannot spot that flaw by rolling the ball in your palm, yet its center of gravity now sits off-axis."
+      ],
+      "bullets": [
+        "Core-shift cause: Uneven mold clamping or injection pressure pushes cores toward the opposite mold pin.",
+        "Layer density matters: The heavier the density difference between core and mantle, the bigger the balance error.",
+        "Cast vs. injection molding: Cast thermoset urethane pours in liquid halves, reducing core displacement compared with high-pressure injection."
+      ]
+    },
+    {
+      "id": "why-off-center-cores-pull-putts-offline",
+      "heading": "How a Microscopic Shift Pushes a 10-Foot Putt 1 to 3 Inches Offline",
+      "paragraphs": [
+        "Off a 110 mph driver strike, a tiny center-of-gravity offset mostly adds a few dozen rpm of unpredictable spin tilt—rarely noticeable over a 10-yard dispersion circle. On a slow 10-foot putt decelerating from 5 mph down to zero over roughly 1.8 seconds, however, gravity owns the ball's path. Because the heavy side of an off-center ball resists upward rotation as it rolls over bentgrass blades, it generates a subtle lateral torque.",
+        "Putters and green-reading robots like Titleist's putting test rigs and independent golf laboratories have documented that an off-center core positioned perpendicular to your target line deflects a straight 10-foot putt by 1 to 3 inches. Given that a standard golf hole measures 4.25 inches across—leaving barely two inches of margin from dead center—a poor concentricity defect can lip out a perfectly struck, perfectly read putt."
+      ],
+      "proTip": "When drawing a putting alignment line on a budget ball, keep the line short or test the ball in a saltwater float bowl first—lining up an off-center ball sideways actually guarantees the weight pulls your putt left or right."
+    },
+    {
+      "id": "xray-inspection-and-tri-balanced-engineering",
+      "heading": "How Titleist Pro V1 and Wilson Triad Solve Core Imbalance",
+      "paragraphs": [
+        "Leading OEMs attack concentricity from two directions: precision manufacturing and aggressive post-production inspection. Acushnet famously inspects every Titleist Pro V1 and Pro V1x with automated dual-axis X-ray machines inside its New Bedford Ball Plant 3. If internal core alignment or layer thickness varies beyond tight millimeter fractions, the ball is rejected long before reaching a dozen box.",
+        "Wilson approached the exact same problem mechanically with the Wilson Triad. Rather than relying solely on X-rays to cull mistakes, Wilson's engineers calibrated the core, mantle, and cast-urethane cover to share equal specific density while shifting extra mass outward toward the perimeter. By equalizing layer density, even microscopic thickness variations barely move the ball's center of gravity—earning Triad strong independent marks for straight roll on putting robots at roughly $39.99 per dozen."
+      ],
+      "subheading": "Does Higher Quality Control Show Up in Budget Balls?",
+      "subParagraphs": [
+        "Budget 2-piece balls under $22 per dozen rarely undergo 100-percent X-ray screening because X-ray throughput slows lines and spikes rejection scrap costs. Instead, factories weigh and measure diameters on every ball while X-raying small hourly samples. Most balls in a $20 box roll cleanly enough for weekend golf, yet one or two balls per dozen often show noticeable wobble on smooth practice greens."
+      ]
+    },
+    {
+      "id": "how-to-test-your-own-balls-with-saltwater",
+      "heading": "Should You Float-Test Your Golf Balls at Home?",
+      "paragraphs": [
+        "Golfers have tested ball balance with the Epsom-salt float method for decades. Dissolve roughly half a cup of Epsom salt into a glass of warm water until a golf ball floats freely, spin the ball gently, and mark the top pole with a Sharpie. Repeat the spin three times; if the exact same spot rotates straight back to the top immediately every time, that hemisphere is measurably lighter while the opposite side carries excess mass.",
+        "Is float-testing practical for every 18-hole round? Probably not—and remember that multi-layer tour balls like Titleist Pro V1 or Wilson Triad pass factory tolerances tight enough that spinning them in salt water rarely reveals a consistent heavy pole. Save the salt test for checking bargain bulk balls or suspicious refurbished repaints before putting them in your tournament pocket."
+      ],
+      "bullets": [
+        "Spin test clue: A balanced ball stops randomly at different dimples across three float spins.",
+        "If you spot a heavy side on a bargain ball, draw your alignment line vertically along the equator of its spin plane—or demote it to shag-bag duty.",
+        "Avoid repainted 'refurbished' balls on fast greens: uneven clear-coat pooling adds real outer weight distortion."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much can an off-center core actually miss a 10-foot putt by?",
+      "answer": "Independent putting-robot tests show severe concentricity defects can deflect a dead-straight 10-foot putt by 1 to 3 inches depending on green speed. Because a standard hole radius is only 2.125 inches from center to edge, a 2-inch roll drift turns a pure stroke into a clean miss."
+    },
+    {
+      "question": "Does Titleist X-ray every single Pro V1 golf ball?",
+      "answer": "Yes. Titleist passes 100 percent of its Pro V1 and Pro V1x production through automated dual-axis X-ray and vision inspection systems to verify core centering and cover uniformity. Budget sub-$20 balls typically rely on weight/size sorting plus periodic batch sampling instead."
+    },
+    {
+      "question": "How does the Wilson Triad prevent putting wobble?",
+      "answer": "Wilson Triad uses a patented Tri-Balanced design where the rubber core, mantle layer, and cast-urethane cover share uniform density while shifting weight toward the outer layers. Equal density across boundaries ensures tiny manufacturing shifts create minimal center-of-gravity offset."
+    },
+    {
+      "question": "Does ball concentricity matter on driver and iron shots too?",
+      "answer": "Yes, though to a smaller degree than on putts. An off-center core on a driver shot creates slight random tilt in spin axis, widening left-right dispersion by a few yards at high swing speeds—whereas on slow-rolling putts, gravity magnifies the imbalance right next to the cup."
+    }
+  ],
+  "amazonProductFocus": "Wilson Triad Titleist Pro V1",
+  "relatedSlugs": [
+    "choosing-golf-ball-for-firm-vs-soft-greens",
+    "wedge-groove-wear-and-golf-ball-spin",
+    "do-dirty-grooves-reduce-golf-ball-spin",
+    "golf-ball-compression-chart-by-swing-speed"
+  ]
+}

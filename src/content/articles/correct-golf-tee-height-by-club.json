@@ -1,0 +1,153 @@
+{
+  "id": 196,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "correct-golf-tee-height-by-club",
+  "primaryKeyword": "correct golf tee height by club",
+  "secondaryKeywords": [
+    "correct golf tee height by club",
+    "Martini Step-Up Golf Tees",
+    "Pride PTS Evolution Tees",
+    "US golf ball guide"
+  ],
+  "title": "Correct Golf Tee Height Guide by Club (Exact Inches)",
+  "metaDescription": "Half the ball above the driver crown, 1/2 inch for 3-woods, and 1/4 inch for irons—exact setup tips to eliminate sky-marks and pop-ups.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1037,
+  "readTimeMinutes": 5,
+  "directAnswer": "Set your driver tee so half the golf ball (0.84 inches) sits above the driver crown—roughly 1.5 inches of tee exposed above turf. Tee 3-woods 1/4 to 1/2 inch high with the crown aligned near the ball's equator, hybrids 1/4 inch off the grass, and irons or wedges 1/8 to 1/4 inch high to catch lower grooves cleanly without pop-ups.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Martini Step-Up Golf Tees",
+    "Pride PTS Evolution Tees"
+  ],
+  "comparisonTable": {
+    "caption": "Exact Golf Tee Height and Ball Exposure Chart by Club",
+    "headers": [
+      "Club Type",
+      "Exposed Tee Height",
+      "Visual Reference vs. Head",
+      "Tee Length",
+      "Primary Strike Goal"
+    ],
+    "rows": [
+      [
+        "460cc Driver",
+        "1.40\" – 1.75\"",
+        "Half ball (0.84\") above crown",
+        "3.25\" or 2.75\"",
+        "Upward strike (+2° to +4°) high-center"
+      ],
+      [
+        "3-Wood / 5-Wood",
+        "0.25\" – 0.50\"",
+        "Crown aligns with ball equator",
+        "2.125\" or 2.75\"",
+        "Shallow sweep on grooves 2–3"
+      ],
+      [
+        "Hybrids (2H–5H)",
+        "0.20\" – 0.30\"",
+        "Ball sits just above grass tips",
+        "Broken tee or 2.125\"",
+        "Mild descending sweep without digging"
+      ],
+      [
+        "Mid/Long Irons (4I–7I)",
+        "0.15\" – 0.25\"",
+        "Grass touches lower quarter",
+        "Broken tee stub",
+        "Crisp ball-first divot after impact"
+      ],
+      [
+        "Short Irons & Wedges",
+        "0.10\" – 0.20\"",
+        "Mimics fluffy fairway lie",
+        "Broken tee stub",
+        "Trap ball cleanly on grooves 3–4"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "driver-tee-height-for-460cc-heads",
+      "heading": "Why Modern 460cc Drivers Demand a Higher Tee Than Old Woods",
+      "paragraphs": [
+        "Many recreational golfers still tee the ball too low to avoid sky-marks, yet modern 460cc titanium driver heads punish low tees severely. Because driver faces measure 2.1 to 2.3 inches tall, their hottest sweet spot sits slightly above geometric center. Teeing low forces low-face contact, spiking backspin above 3,400 rpm and costing 15 to 25 yards of carry.",
+        "Use a visual check behind the ball: rest the driver sole flat on the turf and confirm that half of the 1.68-inch ball (about 0.84 inches) sits above the crown. That typically exposes 1.40 to 1.75 inches of tee depending on face depth. Under USGA Equipment Rules, tees may measure up to 4.00 inches (101.6 mm), keeping standard 2.75-inch and 3.25-inch tees tournament-legal."
+      ],
+      "bullets": [
+        "High-center impact cuts backspin 400–600 rpm via vertical gear effect.",
+        "Half-ball exposure encourages a +2° to +4° upward angle of attack.",
+        "Into a 20 mph headwind, dropping the tee 1/4 inch creates a flatter, lower flight."
+      ],
+      "proTip": "Spray dry athlete's foot powder on your driver face during range practice. If impacts cluster low on the face, raise your tee 1/4 inch; if marks approach the crown paint, lower it slightly."
+    },
+    {
+      "id": "fairway-woods-and-hybrids-tee-height",
+      "heading": "Dialing In 3-Woods, 5-Woods, and Hybrids Without Pop-Ups",
+      "paragraphs": [
+        "Shallow-faced fairway woods leave minimal vertical margin for error. A modern 3-wood face stands barely taller than the 1.68-inch golf ball itself, so teeing it 3/4 inch off the turf lets a downward blow slide the crown straight underneath the equator, chipping paint and sending weak pop-ups.",
+        "Set fairway woods 1/4 to 1/2 inch above the grass—just enough for a clean lie while keeping the crown level with the ball's seam. Push hybrid tees down to 1/4 inch so the iron-like sole brushes turf naturally right after impact."
+      ],
+      "subheading": "Matching Tee Height to Steep vs. Sweeping Swings",
+      "subParagraphs": [
+        "Shallow sweepers can leave a 3-wood closer to 1/2 inch high to maximize launch off tight tee boxes. Players who take fuller divots with woods and hybrids perform much better at 1/4 inch to prevent sliding under the ball.",
+        "When needing extra carry over a par-3 bunker with a 5-wood or 4-hybrid, raise the tee just 1/8 inch rather than half an inch."
+      ]
+    },
+    {
+      "id": "par-3-iron-and-wedge-tee-setup",
+      "heading": "Par-3 Iron and Wedge Tee Heights: Copy a Perfect Fairway Lie",
+      "paragraphs": [
+        "Jack Nicklaus famously refused to pass up a free lie on par-3s, and launch monitors show why: even a 1/8-inch stub eliminates wet morning grass or sand trapped between clubface and cover, preventing unpredictable low-spin flyers.",
+        "Press a broken wooden tee deep until the ball hovers 1/8 to 1/4 inch above mowed tee turf. You still want a shallow divot starting past the ball, catching grooves two through four. Teeing an 8-iron or wedge half an inch high pushes strike onto thin upper grooves, hurting distance control."
+      ],
+      "bullets": [
+        "Use scavenged broken wood stubs on par-3s instead of snapping fresh 3.25\" driver tees.",
+        "Keep exposed tee height under 1/4 inch from 6-iron through lob wedge.",
+        "Lower the tee slightly when flighting knockdown shots under crosswinds."
+      ]
+    },
+    {
+      "id": "consistent-tee-tools-martini-vs-pride-pts",
+      "heading": "Repeatable Tee Tools: Martini Step-Up vs. Pride PTS Evolution Tees",
+      "paragraphs": [
+        "Even experienced single-digit players accidentally vary driver tee height by 3/8 inch from hole to hole when pushing plain wood tees into firm versus soft ground. Martini Step-Up Golf Tees eliminate guesswork using a durable polymer cup and flared collar fixed near 1.75 inches from the tip, lasting an entire 40-round season per 5-pack.",
+        "Golfers who prefer sleeker silhouettes like Pride Sports PTS Evolution Tees. Their 2.75-inch and 3.25-inch plastic tees print color-coded depth stripes along the shaft so you push down to the exact same band every hole."
+      ],
+      "proTip": "Check fixed-collar step-up tees with face spray first; shallower 52mm drivers often pair better with a 2.75-inch striped tee than a tall 3.25-inch step-up collar."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can teeing the ball higher fix my slice with the driver?",
+      "answer": "Teeing slightly higher helps some slicers by promoting a shallower, more upward swing path, yet tee height alone cannot square an open clubface. Pair half-ball crown exposure with a neutral grip check."
+    },
+    {
+      "question": "Are Martini Step-Up Golf Tees legal under USGA rules?",
+      "answer": "Yes. Standard 3.25-inch Martini tees sit well below the USGA's 4.00-inch maximum tee length, and their depth-stop collar complies fully with tournament equipment rules."
+    },
+    {
+      "question": "Why do I keep hitting sky-marks on top of my driver?",
+      "answer": "Sky-marks happen when the ball sits more than a full ball above the crown or when your upper body lunges downward through impact. Keep half the ball above the crown and stay behind the ball."
+    },
+    {
+      "question": "Should you use a tee with a wedge on short par-3 holes?",
+      "answer": "Yes—bury a broken tee so the ball rests just 1/8 inch above trimmed grass. Clean groove contact free of wet blades preserves full urethane spin on 100-yard wedges."
+    }
+  ],
+  "amazonProductFocus": "Martini Step-Up Golf Tees",
+  "relatedSlugs": [
+    "how-uv-flashlight-finds-golf-balls",
+    "how-mud-affects-golf-ball-flight",
+    "why-wet-grass-reduces-golf-ball-spin",
+    "do-golf-balls-expire-or-go-bad"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": 212,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "why-golf-balls-crack-in-simulator",
+  "primaryKeyword": "why golf balls crack in simulator",
+  "secondaryKeywords": [
+    "why golf balls crack in simulator",
+    "Titleist Pro V1 RCT",
+    "Spornia SPG-7",
+    "US golf ball guide"
+  ],
+  "title": "Why Golf Balls Crack in Half on Indoor Simulators",
+  "metaDescription": "Repeated 140+ mph strikes into tight impact screens fatigue seams after 100–250 hits. Rotate 6 balls per session and avoid refurbished cores.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1083,
+  "readTimeMinutes": 5,
+  "directAnswer": "Golf balls split in indoor simulators because hitting the same ball 100 to 250 times at 140+ mph into a tight screen 9 feet away induces severe cyclic fatigue along the molding seam. Cold garage air, sharp wedge grooves, and refurbished cores speed up failure. Rotating six fresh balls per session prevents sudden mid-flight cracking.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Titleist Pro V1 RCT",
+    "Spornia SPG-7"
+  ],
+  "comparisonTable": {
+    "caption": "Simulator Ball Lifespan by Construction Type and Temperature",
+    "headers": [
+      "Ball / Setup Factor",
+      "Typical Hits Before Split",
+      "Primary Failure Mode",
+      "Prevention Strategy"
+    ],
+    "rows": [
+      [
+        "Refurbished / Repainted Ball",
+        "25–75 hits",
+        "Core micro-fracture & seam split",
+        "Never use refurbished balls indoors"
+      ],
+      [
+        "Single 3-Piece Urethane (Cold Garage <50°F)",
+        "80–140 hits",
+        "Brittle mantle & equator crack",
+        "Store balls indoors at 68°F"
+      ],
+      [
+        "Rotated 6-Ball Pack (Titleist Pro V1 RCT)",
+        "180–260 hits per ball",
+        "Gradual urethane scuffing",
+        "Retire any ball with visible seam line"
+      ],
+      [
+        "2-Piece Range / Surlyn Ball",
+        "250–400+ hits",
+        "Loss of dimple crispness",
+        "Use only if wedge spin data isn't critical"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "cyclic-fatigue-and-short-impact-distance",
+      "heading": "Cyclic Core Fatigue at Nine Feet Instead of 260 Yards",
+      "paragraphs": [
+        "On an outdoor course, a golf ball endures one full-speed driver impact every four to five minutes, giving the polybutadiene core and thermoplastic mantle plenty of time to dissipate internal heat and relax back to spherical geometry. Inside a home simulator bay, a player hitting balls into a net or projection screen eight to ten feet away can compress the exact same ball 40 times in 15 minutes.",
+        "Every 145 to 170 mph ball-speed strike flattens the ball roughly 15 to 25 percent against the clubface, then slams it into taut polyester screen fibers barely 40 milliseconds later. That double shock wave creates internal hysteresis heat and microscopic shear stress where the two hemispheres of the cover and mantle bond together. After 100 to 250 rapid repetitions, those micro-fractures link along the equator seam and snap the ball cleanly in half."
+      ],
+      "bullets": [
+        "Two impact events occur per swing indoors: clubface compression followed immediately by high-velocity screen deceleration.",
+        "Tightly bungeed projection screens transfer harder rebound shock than looser hitting nets like the Spornia SPG-7.",
+        "Driver strikes above 150 mph ball speed age simulator balls roughly three times faster than 8-iron swings."
+      ]
+    },
+    {
+      "id": "why-refurbished-and-cold-balls-fail-first",
+      "heading": "Why Refurbished Balls and Cold Garages Accelerate Splits",
+      "paragraphs": [
+        "Budget golfers often toss cheap refurbished or refinished balls into a simulator tray assuming indoor practice does not warrant good golf balls. That habit causes most catastrophic mid-session splits. Refurbished balls are stripped with harsh abrasives or chemicals, repainted over compromised covers, and frequently come from pond recoveries whose cores absorbed moisture months earlier. Under indoor driver speeds, those weakened shells fracture in as few as 30 hits and can spray sharp urethane shards back toward the hitting mat.",
+        "Ambient temperature in unheated garages compounds the hazard. Polybutadiene rubber and cast urethane stiffen dramatically below 50 degrees Fahrenheit. Hitting a 40-degree golf ball removes elastic give from the outer mantle, turning routine off-center strikes into brittle shock loads that split seams before the cover even looks scuffed."
+      ],
+      "proTip": "Keep your simulator balls inside a heated room in a 6-ball tube and bring them out to the garage only when you start warming up."
+    },
+    {
+      "id": "screen-wear-and-spin-accuracy-risks",
+      "heading": "How Damaged Balls Destroy Impact Screens and Launch Data",
+      "paragraphs": [
+        "A cracked golf ball hurts more than your per-dozen budget—it shreds expensive hitting screens. Sharp burrs from fresh wedge grooves, dirt transferred from dirty clubfaces, or tiny splits in a urethane cover act like coarse sandpaper hitting woven screen threads at 150 mph. Even a single pinhole nick from a metallic alignment marker or sharpie bleed-through weakens polyester fibers over weeks of practice.",
+        "Spin readings suffer well before a ball breaks open. Radar units like TrackMan and FlightScope rely on clean dimple aerodynamics or internal metallic markers found in Titleist Pro V1 RCT balls ($65 per dozen). Once a ball develops a hairline seam crack or flattened side, internal weight symmetry shifts, producing erratic 400-rpm spin spikes and wild side-axis numbers on straight swings."
+      ],
+      "subheading": "Net vs. Screen Impact Stress",
+      "subParagraphs": [
+        "Freestanding nets such as the Spornia SPG-7 absorb kinetic energy across a slack impact target sheet rather than an anchored screen frame, extending ball lifespan noticeably. If you use a taut 4K projection screen, loosening corner bungees slightly—while keeping safe bounce-back clearance—cuts peak deceleration shock on every drive."
+      ]
+    },
+    {
+      "id": "six-ball-rotation-and-inspection-routine",
+      "heading": "A Six-Ball Rotation Routine That Doubles Lifespan",
+      "paragraphs": [
+        "Stopping simulator blowups requires zero fancy gear—just basic ball management. Instead of hitting one favorite ball until it cracks, place six fresh, non-refurbished balls in your tray and cycle through all six before collecting them. Rotating six balls allows internal core temperatures to normalize between hits and cuts cyclic fatigue per unit by more than 80 percent.",
+        "Inspect each ball whenever you wipe down your clubfaces. Run a thumb around the molding seam and look for hairline paint spiderwebbing, raised ridges, or dull thuds off the clubface. Retire any suspect ball immediately into an outdoor shag bag for chip shots rather than risking another 150 mph indoor driver strike."
+      ],
+      "bullets": [
+        "Use brand-new or clean Mint AAAAA used balls—never painted refurbished balls—inside a hitting bay.",
+        "Clean clubfaces before hitting; dried mud and sand grit tear both urethane covers and impact screens.",
+        "For radar monitors, choose Titleist Pro V1 RCT over foil stickers that peel off and abrade screens."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How many hits should a golf ball last on an indoor simulator?",
+      "answer": "A quality three-piece cast urethane ball like a Titleist Pro V1 RCT typically lasts 180 to 260 full driver and iron hits when rotated in a six-ball set at room temperature. Hitting one ball non-stop in a cold garage can crack it in under 100 swings."
+    },
+    {
+      "question": "Are Titleist Pro V1 RCT balls more durable for simulators?",
+      "answer": "The core and cast urethane cover share the same structural durability as a standard Pro V1, so they do not resist cracking indefinitely. However, embedding the radar marker inside the ball eliminates foil stickers that catch screen fibers and distort spin."
+    },
+    {
+      "question": "Can a cracked golf ball damage my driver face or launch monitor?",
+      "answer": "A splitting ball rarely damages a modern titanium driver face, though sharp jagged edges can tear projection screens and nets quickly. A ball with an unseen internal crack also creates distorted ball speed and spin readings on camera and radar units."
+    },
+    {
+      "question": "Why did my brand-new ball crack after 20 hits into a net?",
+      "answer": "Early failure on a new ball usually points to cold storage below 45°F, a pre-existing molding seam defect, or hitting off concrete-hard mats where pinched wedge strikes shear the mantle just above the equator."
+    }
+  ],
+  "amazonProductFocus": "Simulator Practice Golf Balls",
+  "relatedSlugs": [
+    "how-uv-flashlight-finds-golf-balls",
+    "how-mud-affects-golf-ball-flight",
+    "why-wet-grass-reduces-golf-ball-spin",
+    "waterlogged-golf-balls-distance-loss"
+  ]
+}

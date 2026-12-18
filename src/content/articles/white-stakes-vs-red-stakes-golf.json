@@ -1,0 +1,144 @@
+{
+  "id": 220,
+  "type": "informational",
+  "cluster": "ball-care-and-loss-prevention",
+  "slug": "white-stakes-vs-red-stakes-golf",
+  "primaryKeyword": "white stakes vs red stakes golf",
+  "secondaryKeywords": [
+    "white stakes vs red stakes golf",
+    "TaylorMade Distance+",
+    "Callaway Supersoft",
+    "US golf ball guide"
+  ],
+  "title": "White Stakes vs. Red Stakes: Penalty Differences",
+  "metaDescription": "Why crossing white OB stakes costs stroke-and-distance (2 strokes) while red lateral penalty areas cost 1—and how to play safely beside them.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "author": "GolfBallBudget Editorial Team",
+  "wordCount": 1356,
+  "readTimeMinutes": 6,
+  "directAnswer": "White stakes mark Out of Bounds (USGA Rule 18.2), requiring stroke-and-distance relief—one penalty stroke plus replaying from the previous spot, effectively costing two strokes of progress. Red stakes mark lateral penalty areas (Rule 17.1d), costing one penalty stroke while allowing you to drop within two club-lengths of where the ball last crossed the edge.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "TaylorMade Distance+",
+    "Callaway Supersoft"
+  ],
+  "comparisonTable": {
+    "caption": "USGA Course Stake Colors: Exact Rule, Penalty Cost, and Drop Options",
+    "headers": [
+      "Stake Color",
+      "USGA Designation",
+      "Penalty Cost",
+      "Primary Relief Options",
+      "Can You Play As It Lies?"
+    ],
+    "rows": [
+      [
+        "White",
+        "Out of Bounds (Rule 18.2)",
+        "1 Stroke + Distance",
+        "Must replay from previous spot (or Local Rule E-5 2-stroke drop)",
+        "No — ball is out of play"
+      ],
+      [
+        "Red",
+        "Red Penalty Area (Rule 17.1d)",
+        "1 Penalty Stroke",
+        "Stroke-and-distance, back-on-the-line, or 2 club-lengths lateral",
+        "Yes, if findable and playable"
+      ],
+      [
+        "Yellow",
+        "Yellow Penalty Area (Rule 17.1d)",
+        "1 Penalty Stroke",
+        "Stroke-and-distance or back-on-the-line only (no lateral drop)",
+        "Yes, if findable and playable"
+      ],
+      [
+        "Blue / Green-Tipped",
+        "GUR / No Play Zone (Rule 16.1 / 17.1e)",
+        "Free (GUR) or 1 Stroke (Penalty NPZ)",
+        "Nearest point of complete relief (free if GUR, 1 stroke if penalty area)",
+        "No — mandatory relief"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-white-stakes-destroy-scorecards",
+      "heading": "Why White Stakes Wreck Scorecards Twice as Fast as Red Stakes",
+      "paragraphs": [
+        "Recreational golfers frequently lump all colored course markers together, assuming any lost drive equals a casual one-stroke drop near the tree line. Under the USGA Rules of Golf, confusing white stakes with red stakes turns an innocent bogey into a triple bogey. White stakes define Out of Bounds (OB) under Rule 18.2—meaning the course boundary has ended, often bordering private backyards, roads, or adjacent holes. Even if your ball rests six inches past the imaginary line connecting the inside edges of two white stakes, you cannot hit it.",
+        "Because you must take stroke-and-distance relief, a tee shot sent OB costs one penalty stroke and forces you to hit your third shot back from the tee box. On a 400-yard par 4, hitting three off the tee puts you 200 yards behind where a red-stake lateral drop would leave you hitting three from the rough. That lost distance makes white stakes effectively a two-stroke penalty relative to advancing the ball down the fairway."
+      ],
+      "bullets": [
+        "The OB boundary is determined by the course-side points of the stakes at ground level; if any tiny fraction of the ball touches in-bounds grass, it is in bounds.",
+        "Under Rule 18.2, you may treat white stakes as movable obstructions? No—white boundary stakes are fixed boundary objects, so you receive zero free swing relief from them.",
+        "Red stakes, by contrast, count as movable obstructions inside or bordering a penalty area unless a Local Rule specifically declares them immovable."
+      ],
+      "proTip": "Ask the pro shop before teeing off whether the course uses Model Local Rule E-5 for casual rounds. When active, E-5 lets you drop in the fairway adjacent to where your ball crossed OB for a two-stroke penalty instead of walking back to the tee."
+    },
+    {
+      "id": "red-stakes-three-relief-options",
+      "heading": "How Red Stakes Work: Your Three Lateral Relief Choices",
+      "paragraphs": [
+        "Red stakes mark lateral penalty areas—typically creeks, ponds, or dense woods running parallel to the hole—governed by Rule 17.1d. Unlike OB, you are allowed to walk into a red penalty area, ground your club lightly, move loose impediments like leaves, and play the ball as it lies with zero penalty if you have a clear swing. If the ball sits underwater or buried in thick briars, you take a one-stroke penalty and choose among three relief options.",
+        "Most players use lateral relief: locate the exact spot where your ball last crossed the outer margin of the red line, measure two club-lengths with your longest non-putter club (usually your driver, roughly 90 inches), no closer to the hole, and drop from knee height. You can also go back-on-the-line—keeping the crossing point directly between you and the pin as far back as you want—or return to the spot of your previous stroke."
+      ],
+      "subheading": "When a Provisional Ball Is Legal (and Illegal)",
+      "subParagraphs": [
+        "Rule 18.3 lets you hit a provisional ball when your original shot might be lost outside a penalty area or might be Out of Bounds beside white stakes. However, you cannot hit a provisional ball if you are certain your ball went into a red or yellow penalty area. If your drive hooks straight into a red-staked pond and you hit a second tee shot, that new ball automatically becomes your ball in play under penalty—you lose the right to take a lateral drop near the water."
+      ]
+    },
+    {
+      "id": "course-management-strategy-near-stakes",
+      "heading": "Smart Course Management When Stakes Line Both Sides",
+      "paragraphs": [
+        "Good scoring relies on treating white stakes like concrete walls and red stakes like manageable hazards. When white OB stakes hug the right rough for a right-handed slicer, aiming down the center of the fairway puts a bad miss directly in two-stroke jail. Shift your target toward the left edge of the fairway or club down to a 3-wood or 3-hybrid that stops short of the widest bend—taking a 170-yard approach from the left rough easily beats hitting three from the tee.",
+        "If white stakes run down the left side while red stakes border the right, favor the red side aggressively. Crossing a red line with a 240-yard tee shot leaves you hitting your third shot from 140 yards out after a two-club-length drop. Meanwhile, crossing a white stake 20 yards shorter puts you right back on the tee box hitting three from 380 yards away."
+      ],
+      "bullets": [
+        "Always check the wind direction before choosing driver on an OB-lined hole; a 15 mph crosswind amplifies side-spin curvature by 10 to 18 yards.",
+        "When announcing a provisional ball near white stakes, say the exact words 'provisional ball' clearly to your playing partners before swinging."
+      ]
+    },
+    {
+      "id": "ball-selection-reducing-ob-curve",
+      "heading": "How Golf Ball Choice Shrinks Side-Spin Misses Near White Stakes",
+      "paragraphs": [
+        "Ball construction directly affects how far off-line an open-faced driver miss curves toward white stakes. High-spin three- and four-piece urethane balls maximize greenside grab, yet their firmer mantles and spin-hungry covers generate higher axis tilt on off-center heel or toe strikes. Switching to a low-compression, two-piece ionomer ball reduces driver side-spin by 300 to 500 RPM, often keeping a borderline slice inside the tree line instead of hopping past the white line.",
+        "Budget-friendly two-piece models also remove the mental tension that triggers tentative swings beside narrow boundaries. Playing an affordable 38-compression Callaway Supersoft ($24.99/dozen) or a lively 77-compression TaylorMade Distance+ ($19.99/dozen) means losing a sleeve over a tough layout costs roughly $5 rather than $14. That financial breathing room encourages committed, smooth swings—and less anxiety almost always lowers side-spin."
+      ],
+      "proTip": "Carry two brightly colored matte red or optic yellow sleeves of Callaway Supersoft or TaylorMade Distance+ specifically for tight, tree-lined holes bordered by white stakes so you spot borderline shots faster."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I pull out a white stake if it blocks my backswing?",
+      "answer": "No. Under USGA Rule 8.1a, white OB stakes are boundary objects, not obstructions, and you cannot move, bend, or remove them to improve your swing area. Moving a white stake incurs the general penalty of two strokes in stroke play (loss of hole in match play)."
+    },
+    {
+      "question": "What happens if my ball crosses over white stakes but bounces back in bounds?",
+      "answer": "If your ball lands out of bounds, hits a tree or cart path, and ricochets back onto the golf course inside the white stakes, it is completely in bounds with zero penalty. Only the ball's final resting position determines whether it is OB."
+    },
+    {
+      "question": "What is the difference between red stakes and yellow stakes?",
+      "answer": "Both mark penalty areas and cost one penalty stroke under Rule 17.1d, but red stakes allow a third relief option: dropping laterally within two club-lengths of where the ball last crossed the hazard edge. Yellow stakes allow only stroke-and-distance or back-on-the-line relief."
+    },
+    {
+      "question": "How long do I have to look for a ball near white or red stakes?",
+      "answer": "Under USGA Rule 18.2a, you have exactly three minutes to search once you or your caddie reach the area where the ball is likely to be. After three minutes, the ball is officially lost even if someone spots it seconds later."
+    }
+  ],
+  "amazonProductFocus": "Low-Spin Value Balls",
+  "relatedSlugs": [
+    "how-uv-flashlight-finds-golf-balls",
+    "how-mud-affects-golf-ball-flight",
+    "why-wet-grass-reduces-golf-ball-spin",
+    "how-to-stop-losing-golf-balls"
+  ]
+}
