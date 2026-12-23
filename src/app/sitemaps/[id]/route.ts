@@ -77,6 +77,7 @@ export async function GET(
     for (const staticPath of [
       "/about/",
       "/affiliate-disclosure/",
+      "/carlos-eden-lingan-borja/",
       "/privacy-policy/",
       "/terms-of-service/",
       "/contact/",

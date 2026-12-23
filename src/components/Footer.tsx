@@ -34,8 +34,14 @@ export default function Footer() {
               Bridgestone, Srixon, and top value brands.
             </p>
             <p className="mt-4 text-xs leading-relaxed text-[#71717a]">
-              Owned and operated by <strong className="font-semibold text-[#18181b]">{LEGAL_OWNER.name}</strong>,
-              domiciled in {LEGAL_OWNER.location}. Contact:{" "}
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-[#18181b] underline decoration-[#5f733a]/50 underline-offset-2 transition-colors hover:text-[#5f733a]"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              . Contact:{" "}
               <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-[#18181b]">
                 {LEGAL_OWNER.email}
               </a>
@@ -104,7 +110,7 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col gap-2 border-t border-[#e4e4e7] pt-6 text-xs text-[#71717a] sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN}. All rights reserved. {LEGAL_OWNER.name}.
+            © {new Date().getFullYear()} {SITE_DOMAIN}. All rights reserved.
           </p>
           <p>
             As an Amazon Associate, we earn from qualifying purchases (US: charlielingan-20 · ES: charlielingan-21).

@@ -7,7 +7,7 @@ export const LAUNCH_DATE = "2026-12-17";
 export const CARDS_PER_PAGE = 24;
 
 export const LEGAL_OWNER = {
-  name: "CARLOS LINGAN BORJA",
+  name: "CARLOS EDEN LINGAN BORJA",
   location: "Lima, Peru",
   email: "info@charlielingan.com",
 } as const;
