@@ -35,8 +35,7 @@ export default function AffiliateDisclosurePage() {
           purposes and may change on Amazon at any time.
         </p>
         <p>
-          All outbound affiliate links are marked with <code>rel=&quot;nofollow sponsored&quot;</code>{" "}
-          in compliance with Google Search Essentials. Questions regarding this disclosure may be
+          All outbound affiliate links are clearly disclosed in compliance with FTC endorsement guidelines. Questions regarding this disclosure may be
           directed to{" "}
           <a href={`mailto:${LEGAL_OWNER.email}`} className="font-medium text-[#18181b] underline">
             {LEGAL_OWNER.email}
